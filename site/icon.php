@@ -30,8 +30,11 @@ $use = fn(string $st, string $attrs = ' aria-hidden="true"') =>
     '<svg viewBox="0 0 ' . $glyphs[$st]['w'] . ' ' . $glyphs[$st]['h'] . '"' . $attrs . '><use href="#gl-' . $st . '"/></svg>';
 
 $title = "$label Icon – Free SVG & PNG in " . count($styles) . " Styles | " . SITE_NAME;
-$metaDesc = "Free $label icon (" . strtolower($label) . ") in " . count($styles) . " styles: " . implode(', ', array_slice($styles, 0, 4)) .
-    " and more. Pick a colour and background, then download SVG or PNG at any size, or copy the code.";
+if (mb_strlen($title) > 65) $title = "$label Icon – Free SVG & PNG | " . SITE_NAME;
+if (mb_strlen($title) > 65) $title = "$label Icon | " . SITE_NAME;
+$metaDesc = "Free $label icon in " . count($styles) . " styles, from thin to solid and duotone. Pick a colour and background, then download SVG or PNG at any size, or copy the code.";
+if (mb_strlen($metaDesc) > 158) $metaDesc = "Free $label icon in " . count($styles) . " styles. Download SVG or PNG in any colour and size, or copy the code.";
+if (mb_strlen($metaDesc) > 158) $metaDesc = "Free $label icon in " . count($styles) . " styles. Download SVG or PNG in any colour and size.";
 
 $faq = [
     ["Is the $label icon free to use?", "Yes. The $label icon is part of " . SITE_NAME . ', an AI-generated icon library shared as a gift to developers and designers. It is ' . strtolower(SITE_LICENSE_NAME) . '. No sign-up is needed. The licence only asks you to credit freeicons somewhere sensible, for example "Icons by freeicons".'],
@@ -49,6 +52,7 @@ $jsonld = [
         'name' => "$label icon",
         'description' => $d['summary'],
         'contentUrl' => $svgAbs,
+        'thumbnailUrl' => abs_url('og/icon/' . $name . '.png'),
         'url' => abs_url('icon/' . $name),
         'encodingFormat' => 'image/svg+xml',
         'width' => $stats[DEFAULT_STYLE]['w'] ?? null,
@@ -77,6 +81,8 @@ nn_header([
     'description' => $metaDesc,
     'canonical' => 'icon/' . $name,
     'og_type' => 'article',
+    'image' => 'og/icon/' . $name . '.png',
+    'image_alt' => "$label icon from " . SITE_NAME,
     'jsonld' => $jsonld,
     'body_class' => 'page-icon',
     'nav' => 'icons',
@@ -184,7 +190,7 @@ nn_header([
     <div class="styles-grid">
       <?php foreach ($glyphs as $st => $g): ?>
         <a class="style-card" href="<?= e(icon_url($name, $st)) ?>" data-style="<?= e($st) ?>">
-          <span class="g"><?= $use($st, ' role="img" aria-label="' . e("$label icon, $st style") . '"') ?></span>
+          <span class="g"><img src="<?= e(svg_url($name, $st)) ?>" alt="<?= e("$label icon, " . nn_style_label($st) . ' style') ?>" width="40" height="40" loading="lazy" decoding="async"></span>
           <strong><?= e(nn_style_label($st)) ?></strong>
           <small><?= e($notes[$st] ?? '') ?></small>
         </a>
@@ -251,7 +257,7 @@ nn_header([
       <h2>Choosing a style</h2>
       <dl class="style-notes">
         <?php foreach ($notes as $st => $n): if (!isset($glyphs[$st])) continue; ?>
-          <div><dt><span class="g"><?= $use($st) ?></span><?= e(nn_style_label($st)) ?></dt><dd><?= e($n) ?></dd></div>
+          <div><dt><span class="g"><?= $use($st) ?></span><a href="<?= e(url('style/' . $st)) ?>"><?= e(nn_style_label($st)) ?></a></dt><dd><?= e($n) ?></dd></div>
         <?php endforeach ?>
       </dl>
       <?php if ($d['keywords']): ?>

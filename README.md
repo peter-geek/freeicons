@@ -75,7 +75,7 @@ Stroke weights per style are in `LINE_STYLES` in `generate_icons.py`.
 | `/sitemap.xml`, `/robots.txt` | `sitemap.php`, `robots.php` | SEO |
 
 - Pretty URLs come from `site/.htaccess` (Apache, needs `AllowOverride All` + mod_rewrite).
-- Settings (site name, author, public URL, licence, gift note, npm package name): `site/inc/config.php`. **Set `SITE_URL` in production.**
+- Settings (site name, author, licence, gift note, npm package name): `site/inc/config.php`. The public URL comes from the `FREEICONS_SITE_URL` environment variable.
 - Data comes from `site/data/*.js` (written by `generate_icons.py`) and aliases from `catalog/icon-catalog.csv`.
   On the first request after they change, the site rebuilds `site/cache/` (~20 s for 911 icons). Warm it after deploys:
   `php -r "require 'site/inc/bootstrap.php'; nn_index();"`
@@ -85,3 +85,21 @@ Stroke weights per style are in `LINE_STYLES` in `generate_icons.py`.
 
 > Locally under XAMPP: http://localhost/freeicons/site/ . (Never name the folder `icons`: XAMPP's `Alias /icons/` hijacks that URL.)
 - The site code has no comments, by project rule. Keep it that way.
+
+## SEO: launch checklist
+
+What the site already does: one indexable page per icon (1,787), per category (28) and per style (10), unique titles and
+descriptions within Google's limits, canonical URLs (trailing-slash and `?style=` variants point to one URL), JSON-LD
+(WebSite, Organization, BreadcrumbList, ImageObject, CollectionPage, FAQPage), a 1200x630 social image for every page
+(`/og/...png`, generated with GD and cached), `<img>` tags with alt text for image search, an image sitemap, real favicon
+files and a web manifest.
+
+Before and after going live:
+
+1. Set the real domain (https) in the `FREEICONS_SITE_URL` environment variable, e.g. `https://icons.example.com/`.
+   It drives canonical URLs, social images and the sitemap. In the container the sitemap is generated live from it.
+2. Make sure the host has `mod_rewrite`, `mod_deflate`, `mod_expires` and `mod_headers` enabled (compression and caching
+   are configured in `site/.htaccess`; the home page is ~500 KB uncompressed).
+3. Add the site to Google Search Console and Bing Webmaster Tools and submit `/sitemap.xml`.
+4. Link to the site from the GitHub README, the npm package page and anywhere you share it; links are what get new sites
+   crawled and ranked.

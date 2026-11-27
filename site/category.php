@@ -16,6 +16,8 @@ nn_header([
     'title' => "{$c['name']} Icons – $n Free SVG & PNG Icons | " . SITE_NAME,
     'description' => "$n free {$c['name']} icons in " . count($styles) . " styles, including $sample. Download SVG or PNG in any colour and size.",
     'canonical' => 'category/' . $slug,
+    'image' => 'og/category/' . $slug . '.png',
+    'image_alt' => $c['name'] . ' icons from ' . SITE_NAME,
     'jsonld' => [
         nn_breadcrumb_ld([['Icons', ''], [$c['name'], 'category/' . $slug]]),
         [

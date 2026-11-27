@@ -6,10 +6,19 @@ DirectoryIndex index.php
 
   RewriteRule ^(cache|inc|content)(/|$) - [F,L]
 
-  RewriteRule ^icon/([a-z0-9-]+)/?$ icon.php?name=$1 [L,QSA]
-  RewriteRule ^category/([a-z0-9-]+)/?$ category.php?slug=$1 [L,QSA]
-  RewriteRule ^categories/?$ categories.php [L,QSA]
+  RewriteCond %{REQUEST_URI} ^(.+)/$
+  RewriteRule ^(icon|category|style)/[a-z0-9-]+/$ %1 [R=301,L]
+  RewriteCond %{REQUEST_URI} ^(.+)/$
+  RewriteRule ^(categories|styles)/$ %1 [R=301,L]
+
+  RewriteRule ^icon/([a-z0-9-]+)$ icon.php?name=$1 [L,QSA]
+  RewriteRule ^category/([a-z0-9-]+)$ category.php?slug=$1 [L,QSA]
+  RewriteRule ^categories$ categories.php [L,QSA]
+  RewriteRule ^style/([a-z-]+)$ style.php?style=$1 [L,QSA]
+  RewriteRule ^styles$ styles.php [L,QSA]
   RewriteRule ^svg/([a-z-]+)/([a-z0-9-]+)\.svg$ svg.php?style=$1&name=$2 [L,QSA]
+  RewriteRule ^og/(icon|category|style)/([a-z0-9-]+)\.png$ og.php?kind=$1&key=$2 [L]
+  RewriteRule ^og/site\.png$ og.php?kind=site [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^sitemap\.xml$ sitemap.php [L]
   RewriteRule ^robots\.txt$ robots.php [L]
@@ -20,7 +29,7 @@ DirectoryIndex index.php
 </IfModule>
 
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/json application/xml
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/json application/xml application/manifest+json
 </IfModule>
 
 <IfModule mod_expires.c>
@@ -28,4 +37,13 @@ DirectoryIndex index.php
   ExpiresByType text/css "access plus 7 days"
   ExpiresByType application/javascript "access plus 7 days"
   ExpiresByType text/javascript "access plus 7 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
 </IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+AddType application/manifest+json .webmanifest

@@ -19,9 +19,31 @@ $jsonld = [[
     ],
 ]];
 
+$homeFaq = [
+    ['Are these icons really free?', 'Yes. All ' . number_format($count) . ' icons are free for personal and commercial projects under the CC BY 4.0 licence. There is no sign-up and no paid tier. Please credit freeicons, for example with "Icons by freeicons".'],
+    ['Can I use the icons in commercial projects?', 'Yes. You can use them in client work, apps, websites, products, print and merchandise. CC BY 4.0 allows commercial use as long as you give credit.'],
+    ['What formats can I download?', 'Every icon downloads as SVG or PNG. SVGs can keep fill="currentColor" so they inherit your text colour, or you can bake in any colour and background. PNGs can be any size from 16 to 2048 pixels, transparent or on a background.'],
+    ['How do I use the icons in React?', 'Install the ' . PACKAGE_NAME . ' package and import icons by name from the style you want, for example import { House } from "' . PACKAGE_NAME . '/regular". Only the icons you import are bundled.'],
+    ['Which icon style should I use?', 'Regular is the best default for interfaces at 16 to 24 pixels. Use bold or solid for small sizes and active states, thin and extra thin for large display sizes, and the duotone styles for feature lists and illustrations.'],
+    ['Who made these icons?', 'freeicons is an AI-generated icon library, hosted by an individual as a way of giving back to the developer community and to designers. Every icon is original artwork drawn for this library.'],
+];
+$jsonld[] = [
+    '@context' => 'https://schema.org',
+    '@type' => 'Organization',
+    'name' => SITE_NAME,
+    'url' => abs_url(),
+    'logo' => abs_url('assets/icon-512.png'),
+    'sameAs' => ['https://github.com/peter-geek/freeicons', 'https://www.npmjs.com/package/' . PACKAGE_NAME],
+];
+$jsonld[] = [
+    '@context' => 'https://schema.org',
+    '@type' => 'FAQPage',
+    'mainEntity' => array_map(fn($q) => ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]], $homeFaq),
+];
+
 nn_header([
     'title' => SITE_NAME . ' – ' . number_format($count) . ' Free SVG & PNG Icons in ' . count($styles) . ' Styles',
-    'description' => number_format($count) . ' free, original SVG icons in ' . count($styles) . ' styles: ' . nn_style_list() . '. Customise colour and background, then download SVG or PNG at any size.',
+    'description' => number_format($count) . ' free, original icons in ' . count($styles) . ' styles, from thin to solid and duotone. Download SVG or PNG in any colour and size, or use them in React.',
     'canonical' => '',
     'jsonld' => $jsonld,
     'body_class' => 'page-home',
@@ -97,6 +119,30 @@ nn_header([
   <p class="empty" id="empty" hidden>No icons match that search.</p>
 </main>
 
+<section id="about" class="section">
+  <div class="wrap prose">
+    <h2>Free SVG icons for websites, apps and design</h2>
+    <p><?= e(SITE_NAME) ?> is a library of <?= number_format($count) ?> free icons, each drawn in <?= count($styles) ?> styles: <?= e(nn_style_list()) ?>. That is <?= number_format($count * count($styles)) ?> SVG files covering interface controls, arrows, files, devices, commerce, maps, weather, health, food, sports, animals, people and more, sorted into <?= count($cats) ?> categories.</p>
+    <p>Every icon is a clean vector with a tight viewBox, so it fills the box you give it and scales without blurring. Download any icon as an SVG or a PNG in the colour, background and size you need, copy the markup into your HTML, or use the <a href="https://www.npmjs.com/package/<?= e(PACKAGE_NAME) ?>"><?= e(PACKAGE_NAME) ?></a> package in React. The icons are free for personal and commercial use under CC BY 4.0.</p>
+  </div>
+</section>
+
+<section id="styles" class="section alt">
+  <div class="wrap">
+    <h2>Find the right style</h2>
+    <p class="sub">Each style has its own page listing every icon in it.</p>
+    <div class="style-cards">
+      <?php foreach ($styles as $st): [$heading, $intro] = nn_style_info($st); ?>
+        <a class="style-card-l" href="<?= e(url('style/' . $st)) ?>">
+          <span class="row"><?php foreach (['house', 'bell', 'heart', 'gear', 'user', 'star'] as $n) echo '<span class="g"><img src="' . e(svg_url($n, $st)) . '" alt="' . e(nn_label($n) . ' icon, ' . nn_style_label($st) . ' style') . '" width="26" height="26" loading="lazy" decoding="async"></span>'; ?></span>
+          <strong><?= e($heading) ?></strong>
+          <p><?= e($intro) ?></p>
+        </a>
+      <?php endforeach ?>
+    </div>
+  </div>
+</section>
+
 <section id="usage" class="section">
   <div class="wrap">
     <h2>Using the icons</h2>
@@ -145,6 +191,17 @@ svg { width: 1em; height: 1em; }</code></pre>
           <div class="dl-head"><?= nn_svg('star', $s, ' aria-hidden="true"') ?><div><strong><?= e(nn_style_label($s)) ?></strong><small><?= number_format($count) ?> icons</small></div></div>
           <button type="button" class="btn" data-zip="<?= e($s) ?>"><?= nn_svg('download', 'bold', ' aria-hidden="true"') ?><?= e($s) ?>.zip</button>
         </div>
+      <?php endforeach ?>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <div class="faq faq-home">
+      <?php foreach ($homeFaq as [$q, $ans]): ?>
+        <details><summary><?= e($q) ?></summary><p><?= e($ans) ?></p></details>
       <?php endforeach ?>
     </div>
   </div>

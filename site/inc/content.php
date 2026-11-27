@@ -1673,3 +1673,30 @@ function nn_style_notes(): array
         'duotone' => 'Regular outline over a 40% tinted fill in the same colour. Adds depth for feature lists, empty states and illustrations at any size.',
     ];
 }
+
+function nn_style_info(string $st): array
+{
+    $info = [
+        'extra-thin' => ['Extra thin icons', 'Hairline icons with the lightest possible stroke, made for large display sizes and refined, editorial layouts.',
+            ['hero sections and landing pages', 'large feature illustrations at 48px and up', 'luxury, fashion and editorial brands', 'print and presentation slides']],
+        'thin' => ['Thin icons', 'Fine-line icons with a delicate stroke that stays crisp on high-resolution screens and in marketing designs.',
+            ['marketing websites and feature grids', 'large app icons and empty states', 'minimal and Scandinavian design systems', 'slide decks and posters']],
+        'light' => ['Light icons', 'Light outline icons with a calm, open feel that work in spacious interfaces at medium sizes.',
+            ['dashboards with lots of white space', 'settings screens and side navigation', 'onboarding flows', 'documentation sites']],
+        'regular' => ['Regular icons', 'The balanced, default outline style. Regular icons read clearly at 16–24px, which makes them the safest choice for everyday interface work.',
+            ['toolbars, menus and buttons', 'form fields and inputs', 'tables, lists and data apps', 'web apps, admin panels and SaaS products']],
+        'bold' => ['Bold icons', 'Heavy outline icons that stay legible at small sizes, on busy backgrounds and in low-contrast situations.',
+            ['mobile tab bars and small buttons at 12–16px', 'icons over photos and coloured backgrounds', 'accessibility-focused interfaces', 'signage and wayfinding']],
+        'solid' => ['Solid icons', 'Filled glyph icons with the strongest visual weight, ideal for selected states and compact spaces.',
+            ['active and selected states in navigation', 'app tab bars and floating action buttons', 'badges, chips and status markers', 'favicons and small UI']],
+        'extra-thin-duotone' => ['Extra thin duotone icons', 'Hairline outlines over a soft 40% tinted fill in the same colour, for airy, illustrative large icons.',
+            ['hero graphics and feature illustrations', 'premium marketing pages', 'empty states at large sizes', 'pitch decks']],
+        'thin-duotone' => ['Thin duotone icons', 'Fine outlines layered over a 40% tinted fill, adding gentle depth without extra colours.',
+            ['marketing cards and feature lists', 'pricing tables and plan cards', 'onboarding illustrations', 'landing pages']],
+        'light-duotone' => ['Light duotone icons', 'Light outlines with a 40% tinted fill: a friendly, modern look for cards and grids at 24–48px.',
+            ['feature grids and benefit lists', 'dashboard cards and KPI tiles', 'onboarding screens', 'product websites']],
+        'duotone' => ['Duotone icons', 'Regular-weight outlines over a 40% tinted fill in the same colour. Two tones from one colour, so they recolour with a single CSS value.',
+            ['feature lists and service cards', 'empty states and illustrations', 'dashboards and navigation with personality', 'marketing and product sites']],
+    ];
+    return $info[$st] ?? [nn_style_label($st) . ' icons', '', []];
+}

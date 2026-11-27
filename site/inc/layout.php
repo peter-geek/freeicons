@@ -7,6 +7,8 @@ function nn_header(array $m): void
     $ogType = $m['og_type'] ?? 'website';
     $styleVer = @filemtime(__DIR__ . '/../styles.css') ?: 1;
     $nav = $m['nav'] ?? '';
+    $image = abs_url($m['image'] ?? 'og/site.png');
+    $imageAlt = $m['image_alt'] ?? SITE_NAME . ' icon library preview';
     ?><!doctype html>
 <html lang="en">
 <head>
@@ -17,21 +19,34 @@ function nn_header(array $m): void
   <link rel="canonical" href="<?= e($canonical) ?>">
 <?php if (!empty($m['noindex'])): ?>
   <meta name="robots" content="noindex,follow">
+<?php else: ?>
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <?php endif ?>
   <meta property="og:site_name" content="<?= e(SITE_NAME) ?>">
   <meta property="og:type" content="<?= e($ogType) ?>">
   <meta property="og:title" content="<?= e($title) ?>">
   <meta property="og:description" content="<?= e($desc) ?>">
   <meta property="og:url" content="<?= e($canonical) ?>">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="<?= e($image) ?>">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="<?= e($imageAlt) ?>">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="<?= e($title) ?>">
   <meta name="twitter:description" content="<?= e($desc) ?>">
+  <meta name="twitter:image" content="<?= e($image) ?>">
+  <meta name="twitter:image:alt" content="<?= e($imageAlt) ?>">
   <meta name="theme-color" content="#c2410c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="<?= e(url('styles.css')) ?>?v=<?= $styleVer ?>">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23ea580c'/%3E%3Cpath d='M7 12.5l3 3 7-7' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" href="<?= e(url('favicon.svg')) ?>" type="image/svg+xml">
+  <link rel="icon" href="<?= e(url('assets/favicon-48.png')) ?>" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="<?= e(url('assets/apple-touch-icon.png')) ?>">
+  <link rel="manifest" href="<?= e(url('manifest.webmanifest')) ?>">
   <link rel="sitemap" type="application/xml" href="<?= e(url('sitemap.xml')) ?>">
   <script>try{var t=localStorage.getItem('csi:theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <?php foreach (($m['jsonld'] ?? []) as $ld) echo '  ', nn_json_ld($ld); ?>
@@ -47,6 +62,7 @@ function nn_header(array $m): void
       <nav class="topnav" aria-label="Main">
         <a href="<?= e(url()) ?>#icons"<?= $nav === 'icons' ? ' aria-current="page"' : '' ?>>Icons</a>
         <a href="<?= e(url('categories')) ?>"<?= $nav === 'categories' ? ' aria-current="page"' : '' ?>>Categories</a>
+        <a href="<?= e(url('styles')) ?>"<?= $nav === 'styles' ? ' aria-current="page"' : '' ?>>Styles</a>
         <a href="<?= e(url()) ?>#usage">Usage</a>
         <a href="<?= e(url()) ?>#download">Download</a>
         <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">
@@ -76,6 +92,11 @@ function nn_footer(array $m = []): void
       <nav class="footer-cats" aria-label="Icon categories">
         <?php foreach ($cats as $c): ?>
           <a href="<?= e(category_url($c['slug'])) ?>"><?= e($c['name']) ?> <small><?= count($c['icons']) ?></small></a>
+        <?php endforeach ?>
+      </nav>
+      <nav class="footer-cats footer-styles" aria-label="Icon styles">
+        <?php foreach (nn_styles() as $st): ?>
+          <a href="<?= e(url('style/' . $st)) ?>"><?= e(nn_style_label($st)) ?> icons</a>
         <?php endforeach ?>
       </nav>
     </div>
