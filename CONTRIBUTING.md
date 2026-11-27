@@ -32,6 +32,8 @@ packages/react/              @freeicons/react
    python tools/compare.py your-icon-name        # -> tools/previews/compare.png
    ```
    Look at extra-thin, regular, bold and solid. Fix anything that clogs in bold or disappears in thin.
+   Optional: to show a market reference column, point `FREEICONS_REFERENCE_SVGS` at a local folder of reference SVGs
+   (with `solid/` and `regular/` inside). It is only rendered for comparison and never copied.
 3. `python tools/build_catalog.py` to update the catalog.
 4. If the website describes it oddly, add an entry to the glossary in `site/inc/content.php`
    (`'name' => ['what it shows', 'what it usually means']`, no apostrophes inside the strings).

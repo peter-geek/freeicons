@@ -11,6 +11,15 @@
     "duotone"
   ],
   "license": "(MIT AND CC-BY-4.0)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peter-geek/freeicons.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://github.com/peter-geek/freeicons#readme",
+  "bugs": {
+    "url": "https://github.com/peter-geek/freeicons/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",

@@ -12,7 +12,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageChops
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-FA = r"D:\window\svgs"
+# Optional local copy of Font Awesome Free SVGs, rendered only as a visual reference column.
+# Set FREEICONS_REFERENCE_SVGS to its folder (with solid/ and regular/ inside); otherwise the column is empty.
+FA = os.environ.get('FREEICONS_REFERENCE_SVGS', '')
 
 # ------------------------------------------------------------- minimal SVG path flattener
 _TOK = re.compile(r'[MmLlHhVvCcSsQqTtAaZz]|-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?')
@@ -138,6 +140,8 @@ def draw_svg_file(path, size):
 
 # ------------------------------------------------------------- comparison sheet
 def reference_for(name):
+    if not FA or not os.path.isdir(FA):
+        return None
     rows = {r['name']: r for r in csv.DictReader(open(os.path.join(ROOT, 'catalog', 'icon-catalog.csv'), encoding='utf-8'))}
     cands = [name] + (rows[name]['aliases'].split() if name in rows else [])
     for st in ('solid', 'regular'):

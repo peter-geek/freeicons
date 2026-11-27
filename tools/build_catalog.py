@@ -19,7 +19,9 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from icon_designs import ICONS
 
-FA_SOURCE = r"D:\window\svgs"
+# Optional local copy of Font Awesome Free SVGs (names only are read, never artwork).
+# Without it, the reference names are taken from the committed catalog/icon-catalog.csv.
+FA_SOURCE = os.environ.get('FREEICONS_REFERENCE_SVGS', '')
 OUT = os.path.join(ROOT, 'catalog')
 
 # ------------------------------------------------------------------ extra concepts
@@ -220,7 +222,17 @@ FIRST_TOKEN_COUNT = {}
 DUPLICATE_EXTRAS = set('''arrow-sync arrow-undo arrow-redo rotate-cw rotate-ccw skip-back skip-forward volume-one pin pin-slash flash flash-slash disc mail-unread banknote price-tag discount heart-monitor avatar team user-round key-round italic-text underline-text sidebar-left sidebar-right layout layout-columns layout-rows text-cursor loader loader-circle verified chat-ai coupon user-round-plus user-round-check check-check power-plug timer timer-reset timer-slash drafts outbox battery-low cellular file-music letter-case git-branch git-commit git-compare git-fork git-merge git-pull-request navigation navigation-slash locate locate-slash plane-landing brightness contrast pipette pen-tool ai-sparkles grid-2x2 grid-3x3 dot spline confetti building-2 pen-fountain factory haze square-code pulse kpi envelope-check plugin bot'''.split())   # same concept as an existing icon
 
 
+def load_fa_from_catalog():
+    path = os.path.join(OUT, 'icon-catalog.csv')
+    if not os.path.exists(path):
+        return {}
+    return {r['name']: r['aliases'].split() for r in csv.DictReader(open(path, encoding='utf-8'))
+            if r['source'] == 'fontawesome-free concept'}
+
+
 def load_fa():
+    if not FA_SOURCE or not os.path.isdir(FA_SOURCE):
+        return load_fa_from_catalog()
     groups = collections.defaultdict(set)
     for st in ('solid', 'regular'):
         for f in os.listdir(os.path.join(FA_SOURCE, st)):
