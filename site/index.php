@@ -45,6 +45,7 @@ nn_header([
     'title' => SITE_NAME . ' – ' . number_format($count) . ' Free SVG & PNG Icons in ' . count($styles) . ' Styles',
     'description' => number_format($count) . ' free, original icons in ' . count($styles) . ' styles, from thin to solid and duotone. Download SVG or PNG in any colour and size, or use them in React.',
     'canonical' => '',
+    'noindex' => trim((string)($_GET['q'] ?? '')) !== '',
     'jsonld' => $jsonld,
     'body_class' => 'page-home',
     'nav' => 'icons',

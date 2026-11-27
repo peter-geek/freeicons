@@ -9,13 +9,20 @@ DirectoryIndex index.php
   RewriteCond %{REQUEST_URI} ^(.+)/$
   RewriteRule ^(icon|category|style)/[a-z0-9-]+/$ %1 [R=301,L]
   RewriteCond %{REQUEST_URI} ^(.+)/$
-  RewriteRule ^(categories|styles)/$ %1 [R=301,L]
+  RewriteRule ^(categories|styles|about|license|react)/$ %1 [R=301,L]
 
   RewriteRule ^icon/([a-z0-9-]+)$ icon.php?name=$1 [L,QSA]
   RewriteRule ^category/([a-z0-9-]+)$ category.php?slug=$1 [L,QSA]
   RewriteRule ^categories$ categories.php [L,QSA]
   RewriteRule ^style/([a-z-]+)$ style.php?style=$1 [L,QSA]
   RewriteRule ^styles$ styles.php [L,QSA]
+  RewriteRule ^about$ about.php [L,QSA]
+  RewriteRule ^license$ license.php [L,QSA]
+  RewriteRule ^react$ react.php [L,QSA]
+  RewriteRule ^llms\.txt$ llms.php [L]
+  RewriteRule ^api/(hit|stats)$ api.php?a=$1 [L,QSA]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^([A-Za-z0-9-]{8,128})\.txt$ indexnow.php?key=$1 [L]
   RewriteRule ^svg/([a-z-]+)/([a-z0-9-]+)\.svg$ svg.php?style=$1&name=$2 [L,QSA]
   RewriteRule ^og/(icon|category|style)/([a-z0-9-]+)\.png$ og.php?kind=$1&key=$2 [L]
   RewriteRule ^og/site\.png$ og.php?kind=site [L]

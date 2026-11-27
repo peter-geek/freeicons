@@ -1,6 +1,6 @@
 <?php
 $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
-if (preg_match('#^/(icon|category|style)/[a-z0-9-]+/$#', $path) || preg_match('#^/(categories|styles)/$#', $path)) {
+if (preg_match('#^/(icon|category|style)/[a-z0-9-]+/$#', $path) || preg_match('#^/(categories|styles|about|license|react)/$#', $path)) {
     header('Location: ' . rtrim($path, '/'), true, 301);
     return true;
 }
@@ -8,6 +8,12 @@ $routes = [
     '#^/(cache|inc|content)(/|$)#' => null,
     '#^/style/([a-z-]+)$#' => ['style.php', ['style']],
     '#^/styles$#' => ['styles.php', []],
+    '#^/about$#' => ['about.php', []],
+    '#^/license$#' => ['license.php', []],
+    '#^/react$#' => ['react.php', []],
+    '#^/llms\.txt$#' => ['llms.php', []],
+    '#^/api/(hit|stats)$#' => ['api.php', ['a']],
+    '#^/([A-Za-z0-9-]{8,128})\.txt$#' => ['indexnow.php', ['key']],
     '#^/og/(icon|category|style)/([a-z0-9-]+)\.png$#' => ['og.php', ['kind', 'key']],
     '#^/og/(site)\.png$#' => ['og.php', ['kind']],
     '#^/icon/([a-z0-9-]+)/?$#' => ['icon.php', ['name']],

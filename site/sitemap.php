@@ -18,6 +18,9 @@ $u = function (string $path, string $prio, string $mod, array $images = []) {
 $u('', '1.0', $pageMod('index.php'), [abs_url('og/site.png')]);
 $u('categories', '0.7', $pageMod('categories.php'));
 $u('styles', '0.7', $pageMod('styles.php'));
+$u('react', '0.8', $pageMod('react.php'));
+$u('about', '0.5', $pageMod('about.php'));
+$u('license', '0.5', $pageMod('license.php'));
 foreach (nn_styles() as $st) $u('style/' . $st, '0.8', $pageMod('style.php'), [abs_url('og/style/' . $st . '.png')]);
 foreach (nn_categories() as $c) $u('category/' . $c['slug'], '0.8', $pageMod('category.php'), [abs_url('og/category/' . $c['slug'] . '.png')]);
 $iconMod = $pageMod('icon.php');

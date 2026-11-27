@@ -45,5 +45,37 @@
     store.set('theme', next);
   });
 
-  window.NN = { $, $$, store, toast, saveBlob, copyText };
+  function openDialog(d) {
+    if (!d) return;
+    if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+    document.documentElement.classList.add('dlg-open');
+  }
+  $$('dialog.dlg').forEach((d) => {
+    d.addEventListener('click', (ev) => {
+      if (ev.target === d || ev.target.closest('[data-close]')) d.close();
+    });
+    d.addEventListener('close', () => {
+      if (!$('dialog.dlg[open]')) document.documentElement.classList.remove('dlg-open');
+    });
+  });
+  document.addEventListener('click', (ev) => {
+    const open = ev.target.closest('[data-donate]');
+    if (open) { ev.preventDefault(); openDialog($('#donateDlg')); return; }
+    const cp = ev.target.closest('dialog [data-copy]');
+    if (cp) copyText(cp.dataset.copy, 'Copied ' + cp.dataset.copy);
+  });
+
+  const base = document.body.dataset.base || '/';
+  const ua = navigator.userAgent || '';
+  if (!navigator.webdriver && !/bot|crawl|spider|headless|lighthouse/i.test(ua)) {
+    const send = () => {
+      try {
+        fetch(base + 'api/hit', { method: 'POST', credentials: 'same-origin', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ p: location.pathname }) }).catch(() => {});
+      } catch {  }
+    };
+    if (document.visibilityState === 'prerender') document.addEventListener('visibilitychange', send, { once: true });
+    else send();
+  }
+
+  window.NN = { $, $$, store, toast, saveBlob, copyText, openDialog, base };
 })();

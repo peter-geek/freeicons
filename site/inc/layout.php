@@ -48,10 +48,16 @@ function nn_header(array $m): void
   <link rel="apple-touch-icon" href="<?= e(url('assets/apple-touch-icon.png')) ?>">
   <link rel="manifest" href="<?= e(url('manifest.webmanifest')) ?>">
   <link rel="sitemap" type="application/xml" href="<?= e(url('sitemap.xml')) ?>">
+<?php if (GOOGLE_VERIFICATION !== ''): ?>
+  <meta name="google-site-verification" content="<?= e(GOOGLE_VERIFICATION) ?>">
+<?php endif ?>
+<?php if (BING_VERIFICATION !== ''): ?>
+  <meta name="msvalidate.01" content="<?= e(BING_VERIFICATION) ?>">
+<?php endif ?>
   <script>try{var t=localStorage.getItem('csi:theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <?php foreach (($m['jsonld'] ?? []) as $ld) echo '  ', nn_json_ld($ld); ?>
 </head>
-<body class="<?= e($m['body_class'] ?? '') ?>">
+<body class="<?= e($m['body_class'] ?? '') ?>" data-base="<?= e(nn_base()) ?>">
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
@@ -63,8 +69,9 @@ function nn_header(array $m): void
         <a href="<?= e(url()) ?>#icons"<?= $nav === 'icons' ? ' aria-current="page"' : '' ?>>Icons</a>
         <a href="<?= e(url('categories')) ?>"<?= $nav === 'categories' ? ' aria-current="page"' : '' ?>>Categories</a>
         <a href="<?= e(url('styles')) ?>"<?= $nav === 'styles' ? ' aria-current="page"' : '' ?>>Styles</a>
-        <a href="<?= e(url()) ?>#usage">Usage</a>
+        <a href="<?= e(url('react')) ?>"<?= $nav === 'react' ? ' aria-current="page"' : '' ?>>React</a>
         <a href="<?= e(url()) ?>#download">Download</a>
+        <button class="donate-btn" type="button" data-donate><?= nn_svg('heart', 'solid', ' aria-hidden="true"') ?><span>Donate</span></button>
         <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">
           <span class="i-moon"><?= nn_svg('moon', 'regular', ' aria-hidden="true"') ?></span>
           <span class="i-sun"><?= nn_svg('sun', 'regular', ' aria-hidden="true"') ?></span>
@@ -79,6 +86,31 @@ function nn_footer(array $m = []): void
 {
     $cats = nn_categories();
     ?>
+  <section class="traffic" id="traffic" aria-labelledby="trafficTitle">
+    <div class="wrap">
+      <div class="traffic-head">
+        <div>
+          <h2 id="trafficTitle"><?= nn_svg('chart-column', 'duotone', ' aria-hidden="true"') ?>Site traffic</h2>
+          <p class="traffic-sub">Last 30 days<span data-t="alltime"></span></p>
+        </div>
+        <button class="btn sm" type="button" data-stats-open><?= nn_svg('calendar-days', 'regular', ' aria-hidden="true"') ?>Explore any date range</button>
+      </div>
+      <div class="traffic-grid">
+        <div class="kpis" data-t="kpis">
+          <div class="kpi"><span>Visits</span><strong>–</strong></div>
+          <div class="kpi"><span>New visitors</span><strong>–</strong></div>
+          <div class="kpi"><span>Returning visits</span><strong>–</strong></div>
+          <div class="kpi"><span>Countries</span><strong>–</strong></div>
+        </div>
+        <div class="traffic-chart" data-t="chart" role="button" tabindex="0" aria-label="Open the traffic explorer"></div>
+        <div class="traffic-countries">
+          <h3>Top countries</h3>
+          <ol data-t="countries"><li class="muted">Loading…</li></ol>
+        </div>
+      </div>
+      <div class="chart-legend"><span><i class="sw sw-new"></i>New visitors</span><span><i class="sw sw-ret"></i>Returning visits</span><button type="button" class="link-btn" data-stats-open>Open the full explorer</button></div>
+    </div>
+  </section>
   <footer class="footer">
     <div class="wrap footer-inner">
       <div class="footer-brand">
@@ -87,6 +119,8 @@ function nn_footer(array $m = []): void
           <span class="brand-name"><?= e(SITE_NAME) ?></span>
         </a>
         <p><?= number_format(count(nn_icons())) ?> icons in <?= count(nn_styles()) ?> styles. <?= e(SITE_LICENSE_NAME) ?>.</p>
+        <p class="footer-links"><a href="<?= e(url('about')) ?>">About</a> · <a href="<?= e(url('license')) ?>">Licence</a> · <a href="<?= e(url('react')) ?>">React</a> · <a href="<?= e(url('styles')) ?>">Styles</a> · <a href="<?= e(url('categories')) ?>">Categories</a> · <a href="https://github.com/peter-geek/freeicons">GitHub</a></p>
+        <p class="donate-note"><?= nn_svg('hand-holding-heart', 'duotone', ' aria-hidden="true"') ?><span>Like freeicons? Feel free to donate, every gift keeps it online. <button type="button" class="link-btn" data-donate>Donate</button></span></p>
         <p class="gift-mini"><?= nn_svg('gift', 'duotone', ' aria-hidden="true"') ?><span><?= e(GIFT_NOTE) ?> <strong><?= e(GIFT_QUOTE) ?></strong></span></p>
       </div>
       <nav class="footer-cats" aria-label="Icon categories">
@@ -101,8 +135,10 @@ function nn_footer(array $m = []): void
       </nav>
     </div>
   </footer>
+  <?php nn_dialogs(); ?>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="<?= e(url('common.js')) ?>?v=<?= @filemtime(__DIR__ . '/../common.js') ?: 1 ?>"></script>
+  <script src="<?= e(url('stats.js')) ?>?v=<?= @filemtime(__DIR__ . '/../stats.js') ?: 1 ?>" defer></script>
 <?php foreach (($m['scripts'] ?? []) as $src): ?>
   <script src="<?= e(preg_match('#^https?://#', $src) ? $src : url($src) . '?v=' . (@filemtime(__DIR__ . '/../' . $src) ?: 1)) ?>"></script>
 <?php endforeach ?>
@@ -143,4 +179,102 @@ function nn_tile(string $name, ?string $style = null, bool $quick = false): stri
     return '<div class="tile" data-name="' . e($name) . '">' . $q
         . '<div class="glyph">' . $glyph . '</div>'
         . '<a class="name" href="' . e(icon_url($name, $style)) . '">' . e($name) . '</a></div>';
+}
+
+function nn_dialogs(): void
+{
+    $digits = preg_replace('/\D/', '', DONATE_WHATSAPP);
+    $phone = preg_replace('/^\+(\d{3})(\d{3})(\d{3})(\d{3})$/', '+$1 $2 $3 $4', DONATE_WHATSAPP);
+    $wa = 'https://wa.me/' . $digits . '?text=' . rawurlencode("Hi! I'd like to donate to " . SITE_NAME . '.');
+    $mail = 'mailto:' . DONATE_EMAIL . '?subject=' . rawurlencode('Donation to ' . SITE_NAME);
+    ?>
+  <dialog class="dlg dlg-donate" id="donateDlg" aria-labelledby="donateTitle">
+    <button class="dlg-x" type="button" data-close aria-label="Close"><?= nn_svg('xmark', 'regular', ' aria-hidden="true"') ?></button>
+    <div class="donate-hero">
+      <span class="donate-badge"><?= nn_svg('hand-holding-heart', 'duotone', ' aria-hidden="true"') ?></span>
+      <h2 id="donateTitle">Support <?= e(SITE_NAME) ?></h2>
+      <p><?= e(SITE_NAME) ?> is free for everyone and it will stay that way. If these icons saved you time, feel free to donate. Any amount helps keep the site online and new icons coming.</p>
+    </div>
+    <div class="donate-ways">
+      <div class="way">
+        <span class="way-ic"><?= nn_svg('comment-dots', 'regular', ' aria-hidden="true"') ?></span>
+        <div class="way-txt"><span>WhatsApp</span><strong><?= e($phone) ?></strong></div>
+        <div class="way-act">
+          <a class="btn sm primary" href="<?= e($wa) ?>" target="_blank" rel="noopener">Chat<?= nn_svg('arrow-up-right-from-square', 'regular', ' aria-hidden="true"') ?></a>
+          <button class="btn sm icon-only" type="button" data-copy="<?= e($phone) ?>" aria-label="Copy the WhatsApp number"><?= nn_svg('copy', 'regular', ' aria-hidden="true"') ?></button>
+        </div>
+      </div>
+      <div class="way">
+        <span class="way-ic"><?= nn_svg('envelope', 'regular', ' aria-hidden="true"') ?></span>
+        <div class="way-txt"><span>Email</span><strong><?= e(DONATE_EMAIL) ?></strong></div>
+        <div class="way-act">
+          <a class="btn sm primary" href="<?= e($mail) ?>">Email<?= nn_svg('arrow-up-right-from-square', 'regular', ' aria-hidden="true"') ?></a>
+          <button class="btn sm icon-only" type="button" data-copy="<?= e(DONATE_EMAIL) ?>" aria-label="Copy the email address"><?= nn_svg('copy', 'regular', ' aria-hidden="true"') ?></button>
+        </div>
+      </div>
+    </div>
+    <p class="donate-foot"><?= nn_svg('heart', 'solid', ' aria-hidden="true"') ?>Thank you for supporting <?= e(SITE_NAME) ?>.</p>
+  </dialog>
+
+  <dialog class="dlg dlg-stats" id="statsDlg" aria-labelledby="statsTitle">
+    <div class="sx-head">
+      <div>
+        <h2 id="statsTitle">Traffic explorer</h2>
+        <p class="traffic-sub">Every visit since the site opened, by date and country.</p>
+      </div>
+      <div class="sx-tools">
+        <div class="rp" data-rp>
+          <button class="rp-btn" type="button" aria-expanded="false" data-rp-btn><?= nn_svg('calendar', 'regular', ' aria-hidden="true"') ?><span class="rp-label">Last 30 days</span><?= nn_svg('chevron-down', 'regular', ' aria-hidden="true"') ?></button>
+          <div class="rp-panel" data-rp-panel hidden>
+            <div class="rp-side">
+              <div class="rp-cap">Quick ranges</div>
+              <div data-rp-presets></div>
+              <div class="rp-cap">Open-ended</div>
+              <button type="button" class="rp-preset" data-rp-all><span>All time</span><small data-rp-allsince></small></button>
+            </div>
+            <div class="rp-main">
+              <label class="rp-type">
+                <?= nn_svg('magnifying-glass', 'regular', ' aria-hidden="true"') ?>
+                <input type="text" data-rp-text placeholder="Type a range, like “last 2 weeks”" aria-label="Type a range" autocomplete="off">
+                <span class="rp-parsed" data-rp-parsed hidden></span>
+              </label>
+              <p class="rp-try">Try <button type="button">last month</button><button type="button">since 1 Oct</button><button type="button">last 90 days</button><button type="button">january</button></p>
+              <div class="rp-cals">
+                <button type="button" class="rp-nav prev" data-rp-prev aria-label="Previous month"><?= nn_svg('chevron-left', 'regular', ' aria-hidden="true"') ?></button>
+                <button type="button" class="rp-nav next" data-rp-next aria-label="Next month"><?= nn_svg('chevron-right', 'regular', ' aria-hidden="true"') ?></button>
+                <div data-rp-m1></div>
+                <div class="rp-m2" data-rp-m2></div>
+              </div>
+              <div class="rp-foot">
+                <span class="rp-hint" data-rp-hint>Pick the first day, then the last.</span>
+                <button type="button" class="btn sm" data-rp-cancel>Cancel</button>
+                <button type="button" class="btn sm primary" data-rp-apply disabled>Apply</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="dlg-x static" type="button" data-close aria-label="Close"><?= nn_svg('xmark', 'regular', ' aria-hidden="true"') ?></button>
+      </div>
+    </div>
+    <div class="sx-body">
+      <div class="kpis kpis-5" data-x="kpis"></div>
+      <div class="sx-card">
+        <div class="sx-card-head">
+          <div class="chart-legend"><span><i class="sw sw-new"></i>New visitors</span><span><i class="sw sw-ret"></i>Returning visits</span></div>
+          <div class="seg" role="tablist" aria-label="View">
+            <button type="button" role="tab" aria-selected="true" data-view="chart">Chart</button>
+            <button type="button" role="tab" aria-selected="false" data-view="table">Table</button>
+          </div>
+        </div>
+        <div class="sx-chart" data-x="chart"></div>
+        <div class="sx-table table-wrap" data-x="table" hidden></div>
+      </div>
+      <div class="sx-card">
+        <h3>Countries</h3>
+        <div class="table-wrap" data-x="countries"></div>
+      </div>
+      <p class="sx-note">Visits are counted with a random first-party cookie; IP addresses are never stored. A new visit starts after 30 minutes away. Country data: <a href="https://db-ip.com" target="_blank" rel="noopener">IP Geolocation by DB-IP</a>.</p>
+    </div>
+  </dialog>
+<?php
 }
