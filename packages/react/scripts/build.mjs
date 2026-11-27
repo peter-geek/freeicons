@@ -1,4 +1,4 @@
-// Builds dist/ for @freeicons/react from the generated icon data in ../../site/data/*.js
+// Builds dist/ for freeicons-react from the generated icon data in ../../site/data/*.js
 // (written by tools/generate_icons.py). Run: npm run build
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';

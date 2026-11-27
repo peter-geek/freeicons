@@ -1,4 +1,4 @@
-# @freeicons/react
+# freeicons-react
 
 1,787 free icons in 10 styles as tree-shakeable React components.
 
@@ -7,13 +7,13 @@
 ## Install
 
 ```bash
-npm install @freeicons/react
+npm install freeicons-react
 ```
 
 ## Use
 
 ```jsx
-import { House, Bell, MagnifyingGlass } from "@freeicons/react/regular";
+import { House, Bell, MagnifyingGlass } from "freeicons-react/regular";
 
 export function Toolbar() {
   return (
@@ -30,24 +30,24 @@ Only the icons you import end up in your bundle.
 
 ### Styles
 
-Import from the style you want. `@freeicons/react` on its own is the same as `/regular`.
+Import from the style you want. `freeicons-react` on its own is the same as `/regular`.
 
 | Import path | Look |
 |---|---|
-| `@freeicons/react/extra-thin` | hairline outline |
-| `@freeicons/react/thin` | fine outline |
-| `@freeicons/react/light` | light outline |
-| `@freeicons/react/regular` | standard outline |
-| `@freeicons/react/bold` | heavy outline |
-| `@freeicons/react/solid` | filled |
-| `@freeicons/react/extra-thin-duotone` | hairline outline + 40% tinted fill |
-| `@freeicons/react/thin-duotone` | fine outline + 40% tinted fill |
-| `@freeicons/react/light-duotone` | light outline + 40% tinted fill |
-| `@freeicons/react/duotone` | regular outline + 40% tinted fill |
+| `freeicons-react/extra-thin` | hairline outline |
+| `freeicons-react/thin` | fine outline |
+| `freeicons-react/light` | light outline |
+| `freeicons-react/regular` | standard outline |
+| `freeicons-react/bold` | heavy outline |
+| `freeicons-react/solid` | filled |
+| `freeicons-react/extra-thin-duotone` | hairline outline + 40% tinted fill |
+| `freeicons-react/thin-duotone` | fine outline + 40% tinted fill |
+| `freeicons-react/light-duotone` | light outline + 40% tinted fill |
+| `freeicons-react/duotone` | regular outline + 40% tinted fill |
 
 ```jsx
-import { House as HouseSolid } from "@freeicons/react/solid";
-import { House as HouseDuotone } from "@freeicons/react/duotone";
+import { House as HouseSolid } from "freeicons-react/solid";
+import { House as HouseDuotone } from "freeicons-react/duotone";
 ```
 
 ### Props

@@ -22,7 +22,7 @@ An AI-generated icon library, hosted by an individual as a gift to the developer
 ```
 SVGs/<style>/<icon>-<style>.svg     e.g. SVGs/thin/clock-thin.svg
 site/                               the PHP website (see below)
-packages/react/                     @freeicons/react, the React component package
+packages/react/                     freeicons-react, the React component package
 tools/icon_designs.py               drawing helpers + first icons (24x24 grid)
 tools/batches/*.py                  all other icons, one file per batch
 tools/generate_icons.py             builds SVGs/ and site/data/
@@ -39,7 +39,7 @@ npm run build    # dist/ from site/data (run after generate_icons.py)
 npm test         # zero-dependency smoke test of all 17,870 components
 ```
 
-`import { House } from "@freeicons/react/regular"`. Not published to npm yet.
+`import { House } from "freeicons-react/regular"`. Not published to npm yet.
 
 ## Licence
 

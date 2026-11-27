@@ -19,7 +19,7 @@ tools/build_catalog.py       rebuilds catalog/ (what is drawn and what is still 
 tools/compare.py             preview sheet next to a market reference (compare only, never copy)
 SVGs/<style>/<name>-<style>.svg
 site/                        the PHP website (freeicons)
-packages/react/              @freeicons/react
+packages/react/              freeicons-react
 ```
 
 ## Adding or changing an icon
