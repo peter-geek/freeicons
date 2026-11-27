@@ -1,0 +1,8 @@
+site/cache/
+node_modules/
+packages/react/dist/
+tools/previews/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

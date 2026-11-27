@@ -1,0 +1,1874 @@
+# Icon checklist
+
+1787 unique icons. [x] = drawn (all 9 styles), [ ] = to do. P1 = everyday core, P2 = common, P3 = long tail.
+
+## Accessibility (11/11)
+
+- [x] `assistive-listening-systems` P2  _(also: ear-listen)_
+- [x] `audio-description` P2
+- [x] `braille` P2
+- [x] `ear` P2
+- [x] `ear-slash` P2
+- [x] `eye-low-vision` P2  _(also: low-vision)_
+- [x] `hard-of-hearing` P2  _(also: deaf, deafness, ear-deaf)_
+- [x] `sign-language` P2  _(also: hands, signing)_
+- [x] `universal-access` P2
+- [x] `wheelchair-move` P2  _(also: wheelchair-alt)_
+- [x] `person-cane` P3
+
+## Alerts & Status (35/35)
+
+- [x] `badge` P1
+- [x] `badge-alert` P1
+- [x] `badge-check` P1
+- [x] `badge-info` P1
+- [x] `badge-minus` P1
+- [x] `badge-percent` P1
+- [x] `badge-plus` P1
+- [x] `badge-xmark` P1
+- [x] `ban` P1  _(also: cancel)_
+- [x] `ban-smoking` P1  _(also: smoking-ban)_
+- [x] `check` P1
+- [x] `check-double` P1
+- [x] `circle-check` P1  _(also: check-circle)_
+- [x] `circle-exclamation` P1  _(also: exclamation-circle)_
+- [x] `circle-info` P1  _(also: info-circle)_
+- [x] `circle-minus` P1  _(also: minus-circle)_
+- [x] `circle-nodes` P1
+- [x] `circle-plus` P1  _(also: plus-circle)_
+- [x] `circle-question` P1  _(also: question-circle)_
+- [x] `circle-xmark` P1  _(also: times-circle, xmark-circle)_
+- [x] `exclamation` P1
+- [x] `id-badge` P1
+- [x] `info` P1
+- [x] `octagon` P1
+- [x] `octagon-alert` P1
+- [x] `octagon-xmark` P1
+- [x] `question` P1
+- [x] `spinner` P1
+- [x] `square-check` P1  _(also: check-square)_
+- [x] `square-minus` P1  _(also: minus-square)_
+- [x] `square-plus` P1  _(also: plus-square)_
+- [x] `square-xmark` P1  _(also: times-square, xmark-square)_
+- [x] `triangle-exclamation` P1  _(also: exclamation-triangle, warning)_
+- [x] `xmark` P1  _(also: close, multiply, remove, times)_
+- [x] `check-to-slot` P2  _(also: vote-yea)_
+
+## Animals (49/49)
+
+- [x] `bat` P3
+- [x] `bear` P3
+- [x] `bee` P3
+- [x] `bird` P3
+- [x] `bugs` P3
+- [x] `butterfly` P3
+- [x] `camel` P3
+- [x] `cat` P3
+- [x] `chicken` P3
+- [x] `cow` P3
+- [x] `crab` P3
+- [x] `crow` P3
+- [x] `deer` P3
+- [x] `dog` P3
+- [x] `dolphin` P3
+- [x] `dove` P3
+- [x] `dragon` P3
+- [x] `duck` P3
+- [x] `elephant` P3
+- [x] `feather` P3
+- [x] `feather-pointed` P3  _(also: feather-alt)_
+- [x] `fox` P3
+- [x] `frog` P3
+- [x] `giraffe` P3
+- [x] `hippo` P3
+- [x] `horse` P3
+- [x] `horse-head` P3
+- [x] `kiwi-bird` P3
+- [x] `lion` P3
+- [x] `locust` P3
+- [x] `monkey` P3
+- [x] `mosquito` P3
+- [x] `mosquito-net` P3
+- [x] `octopus` P3
+- [x] `otter` P3
+- [x] `owl` P3
+- [x] `paw` P3
+- [x] `penguin` P3
+- [x] `pig` P3
+- [x] `rabbit` P3
+- [x] `rat` P3
+- [x] `shark` P3
+- [x] `sheep` P3
+- [x] `snail` P3
+- [x] `spider` P3
+- [x] `squirrel` P3
+- [x] `turtle` P3
+- [x] `whale` P3
+- [x] `worm` P3
+
+## Arrows & Navigation (129/129)
+
+- [x] `angle-down` P1
+- [x] `angle-left` P1
+- [x] `angle-right` P1
+- [x] `angle-up` P1
+- [x] `angles-down` P1  _(also: angle-double-down)_
+- [x] `angles-left` P1  _(also: angle-double-left)_
+- [x] `angles-right` P1  _(also: angle-double-right)_
+- [x] `angles-up` P1  _(also: angle-double-up)_
+- [x] `arrow-down` P1
+- [x] `arrow-left` P1
+- [x] `arrow-right` P1
+- [x] `arrow-up` P1
+- [x] `arrows-rotate` P1  _(also: refresh, sync)_
+- [x] `arrows-spin` P1
+- [x] `caret-down` P1
+- [x] `caret-left` P1
+- [x] `caret-right` P1
+- [x] `caret-up` P1
+- [x] `chevron-down` P1
+- [x] `chevron-left` P1
+- [x] `chevron-right` P1
+- [x] `chevron-up` P1
+- [x] `circle-down` P1  _(also: arrow-alt-circle-down)_
+- [x] `circle-left` P1  _(also: arrow-alt-circle-left)_
+- [x] `circle-right` P1  _(also: arrow-alt-circle-right)_
+- [x] `circle-up` P1  _(also: arrow-alt-circle-up)_
+- [x] `compress` P1
+- [x] `currency-exchange` P1
+- [x] `delete-left` P1  _(also: backspace)_
+- [x] `down-long` P1  _(also: long-arrow-alt-down)_
+- [x] `eject` P1
+- [x] `expand` P1
+- [x] `left-long` P1  _(also: long-arrow-alt-left)_
+- [x] `left-right` P1  _(also: arrows-alt-h)_
+- [x] `maximize` P1  _(also: expand-arrows-alt)_
+- [x] `minimize` P1  _(also: compress-arrows-alt)_
+- [x] `repeat` P1
+- [x] `repeat-one` P1
+- [x] `reply` P1  _(also: mail-reply)_
+- [x] `reply-all` P1  _(also: mail-reply-all)_
+- [x] `resize` P1
+- [x] `retweet` P1
+- [x] `right-left` P1  _(also: exchange-alt)_
+- [x] `right-long` P1  _(also: long-arrow-alt-right)_
+- [x] `rotate` P1  _(also: sync-alt)_
+- [x] `rotate-left` P1  _(also: rotate-back, rotate-backward, undo-alt)_
+- [x] `rotate-right` P1  _(also: redo-alt, rotate-forward)_
+- [x] `share` P1  _(also: mail-forward)_
+- [x] `share-nodes` P1  _(also: share-alt)_
+- [x] `shuffle` P1  _(also: random)_
+- [x] `sort` P1  _(also: unsorted)_
+- [x] `sort-down` P1  _(also: sort-desc)_
+- [x] `sort-up` P1  _(also: sort-asc)_
+- [x] `turn-down` P1  _(also: level-down-alt)_
+- [x] `turn-up` P1  _(also: level-up-alt)_
+- [x] `up-down` P1  _(also: arrows-alt-v)_
+- [x] `up-long` P1  _(also: long-arrow-alt-up)_
+- [x] `arrow-down-1-9` P2  _(also: sort-numeric-asc, sort-numeric-down)_
+- [x] `arrow-down-9-1` P2  _(also: sort-numeric-desc, sort-numeric-down-alt)_
+- [x] `arrow-down-a-z` P2  _(also: sort-alpha-asc, sort-alpha-down)_
+- [x] `arrow-down-long` P2  _(also: long-arrow-down)_
+- [x] `arrow-down-short-wide` P2  _(also: sort-amount-desc, sort-amount-down-alt)_
+- [x] `arrow-down-up-across-line` P2
+- [x] `arrow-down-up-lock` P2
+- [x] `arrow-down-wide-short` P2  _(also: sort-amount-asc, sort-amount-down)_
+- [x] `arrow-down-z-a` P2  _(also: sort-alpha-desc, sort-alpha-down-alt)_
+- [x] `arrow-left-long` P2  _(also: long-arrow-left)_
+- [x] `arrow-left-rotate` P2  _(also: arrow-rotate-back, arrow-rotate-backward, arrow-rotate-left, undo)_
+- [x] `arrow-right-arrow-left` P2  _(also: exchange)_
+- [x] `arrow-right-from-bracket` P2  _(also: sign-out)_
+- [x] `arrow-right-from-file` P2  _(also: file-export)_
+- [x] `arrow-right-long` P2  _(also: long-arrow-right)_
+- [x] `arrow-right-rotate` P2  _(also: arrow-rotate-forward, arrow-rotate-right, redo)_
+- [x] `arrow-right-to-bracket` P2  _(also: sign-in)_
+- [x] `arrow-right-to-city` P2
+- [x] `arrow-right-to-file` P2  _(also: file-import)_
+- [x] `arrow-trend-down` P2
+- [x] `arrow-trend-up` P2
+- [x] `arrow-turn-down` P2  _(also: level-down)_
+- [x] `arrow-turn-up` P2  _(also: level-up)_
+- [x] `arrow-up-1-9` P2  _(also: sort-numeric-up)_
+- [x] `arrow-up-9-1` P2  _(also: sort-numeric-up-alt)_
+- [x] `arrow-up-a-z` P2  _(also: sort-alpha-up)_
+- [x] `arrow-up-from-bracket` P2
+- [x] `arrow-up-from-ground-water` P2
+- [x] `arrow-up-from-water-pump` P2
+- [x] `arrow-up-long` P2  _(also: long-arrow-up)_
+- [x] `arrow-up-right-dots` P2
+- [x] `arrow-up-right-from-square` P2  _(also: external-link)_
+- [x] `arrow-up-short-wide` P2  _(also: sort-amount-up-alt)_
+- [x] `arrow-up-wide-short` P2  _(also: sort-amount-up)_
+- [x] `arrow-up-z-a` P2  _(also: sort-alpha-up-alt)_
+- [x] `arrows-down-to-line` P2
+- [x] `arrows-left-right` P2  _(also: arrows-h)_
+- [x] `arrows-left-right-to-line` P2
+- [x] `arrows-split-up-and-left` P2
+- [x] `arrows-to-circle` P2
+- [x] `arrows-to-dot` P2
+- [x] `arrows-to-eye` P2
+- [x] `arrows-turn-right` P2
+- [x] `arrows-turn-to-dots` P2
+- [x] `arrows-up-down` P2  _(also: arrows-v)_
+- [x] `arrows-up-down-left-right` P2  _(also: arrows)_
+- [x] `arrows-up-to-line` P2
+- [x] `circle-arrow-down` P2  _(also: arrow-circle-down)_
+- [x] `circle-arrow-left` P2  _(also: arrow-circle-left)_
+- [x] `circle-arrow-right` P2  _(also: arrow-circle-right)_
+- [x] `circle-arrow-up` P2  _(also: arrow-circle-up)_
+- [x] `circle-chevron-down` P2  _(also: chevron-circle-down)_
+- [x] `circle-chevron-left` P2  _(also: chevron-circle-left)_
+- [x] `circle-chevron-right` P2  _(also: chevron-circle-right)_
+- [x] `circle-chevron-up` P2  _(also: chevron-circle-up)_
+- [x] `down-left-and-up-right-to-center` P2  _(also: compress-alt)_
+- [x] `group-arrows-rotate` P2
+- [x] `right-from-bracket` P2  _(also: sign-out-alt)_
+- [x] `right-to-bracket` P2  _(also: sign-in-alt)_
+- [x] `share-from-square` P2  _(also: share-square)_
+- [x] `square-arrow-up-right` P2  _(also: external-link-square)_
+- [x] `square-caret-down` P2  _(also: caret-square-down)_
+- [x] `square-caret-left` P2  _(also: caret-square-left)_
+- [x] `square-caret-right` P2  _(also: caret-square-right)_
+- [x] `square-caret-up` P2  _(also: caret-square-up)_
+- [x] `square-share-nodes` P2  _(also: share-alt-square)_
+- [x] `square-up-right` P2  _(also: external-link-square-alt)_
+- [x] `up-down-left-right` P2  _(also: arrows-alt)_
+- [x] `up-right-and-down-left-from-center` P2  _(also: expand-alt)_
+- [x] `up-right-from-square` P2  _(also: external-link-alt)_
+- [x] `arrows-down-to-people` P3
+- [x] `jet-fighter-up` P3
+
+## Charts & Data (32/32)
+
+- [x] `activity` P2
+- [x] `calculator` P2
+- [x] `chart-area` P2  _(also: area-chart)_
+- [x] `chart-bar` P2  _(also: bar-chart)_
+- [x] `chart-bubble` P2
+- [x] `chart-candlestick` P2
+- [x] `chart-column` P2
+- [x] `chart-diagram` P2
+- [x] `chart-donut` P2
+- [x] `chart-funnel` P2
+- [x] `chart-gantt` P2
+- [x] `chart-histogram` P2
+- [x] `chart-line` P2  _(also: line-chart)_
+- [x] `chart-pie` P2  _(also: pie-chart)_
+- [x] `chart-radar` P2
+- [x] `chart-scatter` P2
+- [x] `chart-simple` P2
+- [x] `chart-spline` P2
+- [x] `chart-waterfall` P2
+- [x] `diagram-next` P2
+- [x] `diagram-predecessor` P2
+- [x] `diagram-project` P2  _(also: project-diagram)_
+- [x] `diagram-successor` P2
+- [x] `function-square` P2
+- [x] `gauge` P2  _(also: dashboard, gauge-med, tachometer-alt-average)_
+- [x] `gauge-high` P2  _(also: tachometer-alt, tachometer-alt-fast)_
+- [x] `gauge-simple` P2  _(also: gauge-simple-med, tachometer-average)_
+- [x] `gauge-simple-high` P2  _(also: tachometer, tachometer-fast)_
+- [x] `pi-symbol` P2
+- [x] `sigma` P2
+- [x] `timeline` P2
+- [x] `variable` P2
+
+## Commerce & Money (111/111)
+
+- [x] `bag-shopping` P1  _(also: shopping-bag)_
+- [x] `barcode` P1
+- [x] `basket-shopping` P1  _(also: shopping-basket)_
+- [x] `bitcoin-sign` P1
+- [x] `box` P1
+- [x] `box-check` P1
+- [x] `box-minus` P1
+- [x] `box-open` P1
+- [x] `box-plus` P1
+- [x] `box-tissue` P1
+- [x] `box-unarchive` P1
+- [x] `box-xmark` P1
+- [x] `cart-check` P1
+- [x] `cart-minus` P1
+- [x] `cart-plus` P1
+- [x] `cart-shopping` P1  _(also: shopping-cart)_
+- [x] `cart-xmark` P1
+- [x] `cash-register` P1
+- [x] `cent-sign` P1
+- [x] `coins` P1
+- [x] `contactless` P1
+- [x] `credit-card` P1  _(also: credit-card-alt)_
+- [x] `dollar-sign` P1  _(also: dollar, usd)_
+- [x] `dolly-box` P1  _(also: dolly)_
+- [x] `dolly-flatbed` P1  _(also: cart-flatbed)_
+- [x] `euro-sign` P1  _(also: eur, euro)_
+- [x] `gift` P1
+- [x] `landmark` P1
+- [x] `landmark-dome` P1  _(also: landmark-alt)_
+- [x] `landmark-flag` P1
+- [x] `money-bill` P1
+- [x] `money-bills` P1
+- [x] `money-check` P1
+- [x] `naira-sign` P1
+- [x] `parachute-box` P1
+- [x] `piggy-bank` P1
+- [x] `qrcode` P1
+- [x] `receipt` P1
+- [x] `receipt-refund` P1
+- [x] `rupee-sign` P1  _(also: rupee)_
+- [x] `sack-dollar` P1
+- [x] `sack-xmark` P1
+- [x] `scan-barcode` P1
+- [x] `scan-line` P1
+- [x] `shilling-sign` P1
+- [x] `shop` P1  _(also: store-alt)_
+- [x] `shop-lock` P1
+- [x] `shop-slash` P1  _(also: store-alt-slash)_
+- [x] `sign-hanging` P1  _(also: sign)_
+- [x] `sterling-sign` P1  _(also: gbp, pound-sign)_
+- [x] `store` P1
+- [x] `store-slash` P1
+- [x] `tag` P1
+- [x] `tags` P1
+- [x] `ticket` P1
+- [x] `ticket-simple` P1  _(also: ticket-alt)_
+- [x] `truck` P1
+- [x] `truck-droplet` P1
+- [x] `truck-fast` P1  _(also: shipping-fast)_
+- [x] `truck-field` P1
+- [x] `truck-front` P1
+- [x] `truck-monster` P1
+- [x] `truck-moving` P1
+- [x] `truck-plane` P1
+- [x] `vault` P1
+- [x] `wallet` P1
+- [x] `wallet-cards` P1
+- [x] `warehouse` P1
+- [x] `yen-sign` P1  _(also: cny, jpy, rmb, yen)_
+- [x] `bangladeshi-taka-sign` P2
+- [x] `cart-arrow-down` P2
+- [x] `cart-flatbed-suitcase` P2  _(also: luggage-cart)_
+- [x] `circle-dollar-to-slot` P2  _(also: donate)_
+- [x] `credit-card-slash` P2
+- [x] `indian-rupee-sign` P2  _(also: indian-rupee, inr)_
+- [x] `money-bill-1` P2  _(also: money-bill-alt)_
+- [x] `money-bill-1-wave` P2  _(also: money-bill-wave-alt)_
+- [x] `money-bill-transfer` P2
+- [x] `money-bill-trend-up` P2
+- [x] `money-bill-wave` P2
+- [x] `money-bill-wheat` P2
+- [x] `money-check-dollar` P2  _(also: money-check-alt)_
+- [x] `qr-code-scan` P2
+- [x] `truck-arrow-right` P2
+- [x] `truck-field-un` P2
+- [x] `truck-ramp-box` P2  _(also: truck-loading)_
+- [x] `austral-sign` P3
+- [x] `baht-sign` P3
+- [x] `brazilian-real-sign` P3
+- [x] `cedi-sign` P3
+- [x] `colon-sign` P3
+- [x] `cruzeiro-sign` P3
+- [x] `dong-sign` P3
+- [x] `florin-sign` P3
+- [x] `franc-sign` P3
+- [x] `guarani-sign` P3
+- [x] `hryvnia-sign` P3  _(also: hryvnia)_
+- [x] `kip-sign` P3
+- [x] `lari-sign` P3
+- [x] `lira-sign` P3
+- [x] `litecoin-sign` P3
+- [x] `manat-sign` P3
+- [x] `mill-sign` P3
+- [x] `peseta-sign` P3
+- [x] `peso-sign` P3
+- [x] `ruble-sign` P3  _(also: rouble, rub, ruble)_
+- [x] `rupiah-sign` P3
+- [x] `shekel-sign` P3  _(also: ils, shekel, sheqel, sheqel-sign)_
+- [x] `tenge-sign` P3  _(also: tenge)_
+- [x] `turkish-lira-sign` P3  _(also: try, turkish-lira)_
+- [x] `won-sign` P3  _(also: krw, won)_
+
+## Communication (51/51)
+
+- [x] `address-book` P1  _(also: contact-book)_
+- [x] `address-card` P1  _(also: contact-card, vcard)_
+- [x] `bell` P1
+- [x] `bell-check` P1
+- [x] `bell-concierge` P1  _(also: concierge-bell)_
+- [x] `bell-dot` P1
+- [x] `bell-plus` P1
+- [x] `bell-ring` P1
+- [x] `bell-slash` P1
+- [x] `bullhorn` P1
+- [x] `comment` P1
+- [x] `comment-dollar` P1
+- [x] `comment-dots` P1  _(also: commenting)_
+- [x] `comment-medical` P1
+- [x] `comment-nodes` P1
+- [x] `comment-slash` P1
+- [x] `comment-sms` P1  _(also: sms)_
+- [x] `comments` P1
+- [x] `comments-dollar` P1
+- [x] `envelope` P1
+- [x] `envelope-dot` P1
+- [x] `envelope-open` P1
+- [x] `envelope-plus` P1
+- [x] `envelope-search` P1
+- [x] `envelope-xmark` P1
+- [x] `envelopes-bulk` P1  _(also: mail-bulk)_
+- [x] `fax` P1
+- [x] `inbox` P1
+- [x] `message` P1  _(also: comment-alt)_
+- [x] `message-bot` P1
+- [x] `newspaper` P1
+- [x] `paper-plane` P1
+- [x] `phone` P1
+- [x] `phone-flip` P1  _(also: phone-alt)_
+- [x] `phone-slash` P1
+- [x] `podcast` P1
+- [x] `rss` P1  _(also: feed)_
+- [x] `spam` P1
+- [x] `square-envelope` P1  _(also: envelope-square)_
+- [x] `square-phone` P1  _(also: phone-square)_
+- [x] `square-rss` P1  _(also: rss-square)_
+- [x] `voicemail` P1
+- [x] `walkie-talkie` P1
+- [x] `envelope-circle-check` P2
+- [x] `envelope-open-text` P2
+- [x] `inbox-arrow-down` P2
+- [x] `inbox-arrow-up` P2
+- [x] `paper-plane-horizontal` P2
+- [x] `square-phone-flip` P2  _(also: phone-square-alt)_
+- [x] `tower-broadcast` P3  _(also: broadcast-tower)_
+- [x] `tower-cell` P3
+
+## Design & Shapes (59/59)
+
+- [x] `bezier-curve` P2
+- [x] `blend` P2
+- [x] `brush` P2
+- [x] `burst` P2
+- [x] `circle` P2
+- [x] `circle-dashed` P2
+- [x] `circle-dot` P2  _(also: dot-circle)_
+- [x] `circle-half-stroke` P2  _(also: adjust)_
+- [x] `cone` P2
+- [x] `crop` P2
+- [x] `crop-simple` P2  _(also: crop-alt)_
+- [x] `cube` P2
+- [x] `cubes` P2
+- [x] `cylinder` P2
+- [x] `diamond` P2
+- [x] `diamond-turn-right` P2  _(also: directions)_
+- [x] `eye-dropper-empty` P2  _(also: eye-dropper, eyedropper)_
+- [x] `fill` P2
+- [x] `fill-drip` P2
+- [x] `flip-horizontal` P2
+- [x] `flip-vertical` P2
+- [x] `frame` P2
+- [x] `heptagon` P2  _(also: septagon)_
+- [x] `hexagon` P2
+- [x] `hexagon-nodes` P2
+- [x] `hexagon-nodes-bolt` P2
+- [x] `lasso` P2
+- [x] `layer-group` P2
+- [x] `object-group` P2
+- [x] `object-ungroup` P2
+- [x] `opacity` P2
+- [x] `paint-brush` P2  _(also: paintbrush)_
+- [x] `paint-roller` P2
+- [x] `palette` P2
+- [x] `pentagon` P2
+- [x] `pyramid` P2
+- [x] `rectangle-ad` P2  _(also: ad)_
+- [x] `rectangle-horizontal` P2
+- [x] `rectangle-list` P2  _(also: list-alt)_
+- [x] `rectangle-vertical` P2
+- [x] `rectangle-xmark` P2  _(also: rectangle-times, times-rectangle, window-close)_
+- [x] `slash` P2
+- [x] `sparkle` P2
+- [x] `sparkles` P2
+- [x] `sphere` P2
+- [x] `spiral` P2
+- [x] `splotch` P2
+- [x] `spray-can-sparkles` P2  _(also: air-freshener)_
+- [x] `square` P2
+- [x] `square-dashed` P2
+- [x] `sun-dim` P2
+- [x] `swatchbook` P2
+- [x] `triangle` P2
+- [x] `triangle-circle-square` P2  _(also: shapes)_
+- [x] `vector-polygon` P2  _(also: draw-polygon)_
+- [x] `wand-magic` P2  _(also: magic)_
+- [x] `wand-magic-sparkles` P2  _(also: magic-wand-sparkles)_
+- [x] `wand-sparkles` P2
+- [x] `wave-square` P2
+
+## Development (36/36)
+
+- [x] `api` P2
+- [x] `blocks` P2
+- [x] `braces` P2
+- [x] `brackets` P2
+- [x] `bug` P2
+- [x] `bug-slash` P2
+- [x] `code` P2
+- [x] `code-branch` P2
+- [x] `code-commit` P2
+- [x] `code-compare` P2
+- [x] `code-fork` P2
+- [x] `code-merge` P2
+- [x] `code-pull-request` P2
+- [x] `component` P2
+- [x] `container` P2
+- [x] `database` P2
+- [x] `database-backup` P2
+- [x] `database-lock` P2
+- [x] `database-plus` P2
+- [x] `database-zap` P2
+- [x] `git-graph` P2
+- [x] `laptop-code` P2
+- [x] `memory` P2
+- [x] `microchip` P2
+- [x] `network-wired` P2
+- [x] `puzzle-piece` P2
+- [x] `robot` P2
+- [x] `server` P2
+- [x] `server-cog` P2
+- [x] `server-crash` P2
+- [x] `server-network` P2
+- [x] `server-slash` P2
+- [x] `sitemap` P2
+- [x] `terminal` P2
+- [x] `terminal-square` P2
+- [x] `webhook` P2
+
+## Devices & Hardware (70/70)
+
+- [x] `airplay` P1
+- [x] `antenna` P1
+- [x] `battery-car` P1  _(also: car-battery)_
+- [x] `battery-charging` P1
+- [x] `battery-empty` P1  _(also: battery-0)_
+- [x] `battery-full` P1  _(also: battery, battery-5)_
+- [x] `battery-half` P1  _(also: battery-3)_
+- [x] `battery-quarter` P1  _(also: battery-2)_
+- [x] `battery-warning` P1
+- [x] `bluetooth-symbol` P1
+- [x] `cast` P1
+- [x] `computer` P1
+- [x] `desktop` P1  _(also: desktop-alt)_
+- [x] `display` P1
+- [x] `ethernet` P1
+- [x] `gamepad` P1
+- [x] `hard-drive` P1  _(also: hdd)_
+- [x] `hdmi` P1
+- [x] `headphones` P1  _(also: headphones-alt, headphones-simple)_
+- [x] `headphones-slash` P1
+- [x] `headset` P1
+- [x] `joystick` P1
+- [x] `keyboard` P1
+- [x] `laptop` P1
+- [x] `laptop-file` P1
+- [x] `laptop-medical` P1
+- [x] `mobile` P1  _(also: mobile-android, mobile-phone)_
+- [x] `mobile-button` P1
+- [x] `mobile-retro` P1
+- [x] `mobile-screen` P1  _(also: mobile-android-alt)_
+- [x] `mobile-vibrate` P1
+- [x] `modem` P1
+- [x] `nfc` P1
+- [x] `plug` P1
+- [x] `print` P1
+- [x] `radar` P1
+- [x] `router` P1
+- [x] `satellite` P1
+- [x] `satellite-dish` P1
+- [x] `scanner` P1
+- [x] `screen-share` P1
+- [x] `sd-card` P1
+- [x] `signal` P1  _(also: signal-5, signal-perfect)_
+- [x] `signal-low` P1
+- [x] `signal-medium` P1
+- [x] `signal-slash` P1
+- [x] `sim-card` P1
+- [x] `smartwatch` P1
+- [x] `tablet-android` P1  _(also: tablet)_
+- [x] `tablet-button` P1
+- [x] `touchpad` P1
+- [x] `tv` P1  _(also: television, tv-alt)_
+- [x] `usb` P1
+- [x] `webcam` P1
+- [x] `wifi` P1  _(also: wifi-3, wifi-strong)_
+- [x] `wifi-low` P1
+- [x] `wifi-slash` P1
+- [x] `battery-three-quarters` P2  _(also: battery-4)_
+- [x] `hard-drive-download` P2
+- [x] `hard-drive-upload` P2
+- [x] `mobile-screen-button` P2  _(also: mobile-alt)_
+- [x] `plug-circle-bolt` P2
+- [x] `plug-circle-check` P2
+- [x] `plug-circle-exclamation` P2
+- [x] `plug-circle-minus` P2
+- [x] `plug-circle-plus` P2
+- [x] `plug-circle-xmark` P2
+- [x] `screen-share-slash` P2
+- [x] `tablet-screen-button` P2  _(also: tablet-alt)_
+- [x] `tower-observation` P3
+
+## Education & Office (58/58)
+
+- [x] `apple-whole` P2  _(also: apple-alt)_
+- [x] `backpack` P2
+- [x] `book` P2
+- [x] `book-atlas` P2  _(also: atlas)_
+- [x] `book-bible` P2  _(also: bible)_
+- [x] `book-bookmark` P2
+- [x] `book-check` P2
+- [x] `book-heart` P2
+- [x] `book-journal-whills` P2  _(also: journal-whills)_
+- [x] `book-lock` P2
+- [x] `book-medical` P2
+- [x] `book-open` P2
+- [x] `book-open-reader` P2  _(also: book-reader)_
+- [x] `book-plus` P2
+- [x] `book-quran` P2  _(also: quran)_
+- [x] `book-skull` P2  _(also: book-dead)_
+- [x] `book-tanakh` P2  _(also: tanakh)_
+- [x] `briefcase` P2
+- [x] `briefcase-clock` P2  _(also: business-time)_
+- [x] `briefcase-medical` P2
+- [x] `building` P2
+- [x] `building-circle-arrow-right` P2
+- [x] `building-circle-check` P2
+- [x] `building-circle-exclamation` P2
+- [x] `building-circle-xmark` P2
+- [x] `building-columns` P2  _(also: bank, institution, museum, university)_
+- [x] `building-flag` P2
+- [x] `building-lock` P2
+- [x] `building-ngo` P2
+- [x] `building-shield` P2
+- [x] `building-un` P2
+- [x] `building-user` P2
+- [x] `building-wheat` P2
+- [x] `chalkboard` P2  _(also: blackboard)_
+- [x] `chalkboard-teacher` P2  _(also: chalkboard-user)_
+- [x] `city` P2
+- [x] `compass-drafting` P2  _(also: drafting-compass)_
+- [x] `glasses` P2
+- [x] `graduation-cap` P2  _(also: mortar-board)_
+- [x] `industry` P2
+- [x] `library-books` P2
+- [x] `notebook` P2
+- [x] `notebook-pen` P2
+- [x] `paperclip` P2
+- [x] `pen-nib` P2
+- [x] `presentation` P2
+- [x] `ruler` P2
+- [x] `ruler-combined` P2
+- [x] `ruler-horizontal` P2
+- [x] `ruler-vertical` P2
+- [x] `school` P2
+- [x] `school-circle-check` P2
+- [x] `school-circle-exclamation` P2
+- [x] `school-circle-xmark` P2
+- [x] `school-flag` P2
+- [x] `school-lock` P2
+- [x] `stamp` P2
+- [x] `user-graduate` P2
+
+## Files & Folders (76/76)
+
+- [x] `box-archive` P1  _(also: archive)_
+- [x] `clipboard` P1
+- [x] `clipboard-check` P1
+- [x] `clipboard-list` P1
+- [x] `clipboard-question` P1
+- [x] `clipboard-user` P1
+- [x] `clone` P1
+- [x] `copy` P1
+- [x] `file` P1
+- [x] `file-archive` P1  _(also: file-zipper)_
+- [x] `file-audio` P1
+- [x] `file-chart` P1
+- [x] `file-check` P1
+- [x] `file-clipboard` P1  _(also: paste)_
+- [x] `file-clock` P1
+- [x] `file-code` P1
+- [x] `file-contract` P1
+- [x] `file-csv` P1
+- [x] `file-diff` P1
+- [x] `file-excel` P1
+- [x] `file-fragment` P1
+- [x] `file-heart` P1
+- [x] `file-image` P1
+- [x] `file-invoice` P1
+- [x] `file-json` P1
+- [x] `file-key` P1
+- [x] `file-lines` P1  _(also: file-alt, file-text)_
+- [x] `file-lock` P1
+- [x] `file-medical` P1
+- [x] `file-minus` P1
+- [x] `file-pdf` P1
+- [x] `file-pen` P1  _(also: file-edit)_
+- [x] `file-plus` P1
+- [x] `file-powerpoint` P1
+- [x] `file-prescription` P1
+- [x] `file-question` P1
+- [x] `file-search` P1
+- [x] `file-shield` P1
+- [x] `file-signature` P1
+- [x] `file-star` P1
+- [x] `file-symlink` P1
+- [x] `file-terminal` P1
+- [x] `file-video` P1
+- [x] `file-warning` P1
+- [x] `file-waveform` P1  _(also: file-medical-alt)_
+- [x] `file-word` P1
+- [x] `file-xmark` P1
+- [x] `files` P1
+- [x] `floppy-disk` P1  _(also: save)_
+- [x] `folder` P1  _(also: folder-blank)_
+- [x] `folder-check` P1
+- [x] `folder-closed` P1
+- [x] `folder-down` P1
+- [x] `folder-git` P1
+- [x] `folder-heart` P1
+- [x] `folder-lock` P1
+- [x] `folder-minus` P1
+- [x] `folder-open` P1
+- [x] `folder-plus` P1
+- [x] `folder-search` P1
+- [x] `folder-star` P1
+- [x] `folder-tree` P1
+- [x] `folder-up` P1
+- [x] `folder-xmark` P1
+- [x] `folders` P1
+- [x] `note-sticky` P1  _(also: sticky-note)_
+- [x] `file-arrow-down` P2  _(also: file-download)_
+- [x] `file-arrow-up` P2  _(also: file-upload)_
+- [x] `file-circle-check` P2
+- [x] `file-circle-exclamation` P2
+- [x] `file-circle-minus` P2
+- [x] `file-circle-plus` P2
+- [x] `file-circle-question` P2
+- [x] `file-circle-xmark` P2
+- [x] `file-half-dashed` P2
+- [x] `file-invoice-dollar` P2
+
+## Food & Drink (62/62)
+
+- [x] `avocado` P3
+- [x] `bacon` P3
+- [x] `banana` P3
+- [x] `beer-mug-empty` P3  _(also: beer)_
+- [x] `blender` P3
+- [x] `blender-phone` P3
+- [x] `bottle-droplet` P3
+- [x] `bottle-water` P3
+- [x] `bowl-food` P3
+- [x] `bowl-rice` P3
+- [x] `bread-slice` P3
+- [x] `burger` P3  _(also: hamburger)_
+- [x] `cake-candles` P3  _(also: birthday-cake, cake)_
+- [x] `candy-cane` P3
+- [x] `carrot` P3
+- [x] `cheese` P3
+- [x] `chef-hat` P3
+- [x] `cherry` P3
+- [x] `citrus` P3
+- [x] `coffee-bean` P3
+- [x] `cookie` P3
+- [x] `cookie-bite` P3
+- [x] `croissant` P3
+- [x] `cup-soda` P3
+- [x] `cupcake` P3
+- [x] `donut` P3
+- [x] `drumstick-bite` P3
+- [x] `egg` P3
+- [x] `fish` P3
+- [x] `fish-fins` P3
+- [x] `glass-martini` P3  _(also: martini-glass-empty)_
+- [x] `glass-water` P3
+- [x] `glass-water-droplet` P3
+- [x] `glass-whiskey` P3  _(also: whiskey-glass)_
+- [x] `grape` P3
+- [x] `hotdog` P3
+- [x] `ice-cream` P3
+- [x] `jar` P3
+- [x] `jar-wheat` P3
+- [x] `kitchen-set` P3
+- [x] `lemon` P3
+- [x] `martini-glass` P3  _(also: glass-martini-alt)_
+- [x] `martini-glass-citrus` P3  _(also: cocktail)_
+- [x] `milk` P3
+- [x] `mortar-pestle` P3
+- [x] `mug-hot` P3
+- [x] `mug-saucer` P3  _(also: coffee)_
+- [x] `noodles` P3
+- [x] `pepper-hot` P3
+- [x] `pizza-slice` P3
+- [x] `plate-wheat` P3
+- [x] `popcorn` P3
+- [x] `salad` P3
+- [x] `sandwich` P3
+- [x] `shrimp` P3
+- [x] `soup` P3
+- [x] `taco` P3
+- [x] `utensil-spoon` P3  _(also: spoon)_
+- [x] `utensils` P3  _(also: cutlery)_
+- [x] `wine-bottle` P3
+- [x] `wine-glass` P3
+- [x] `wine-glass-empty` P3  _(also: wine-glass-alt)_
+
+## Health & Medical (58/58)
+
+- [x] `bacteria` P3
+- [x] `bacterium` P3
+- [x] `bandage` P3  _(also: band-aid)_
+- [x] `bandage-cross` P3
+- [x] `blood-drop` P3
+- [x] `bone` P3
+- [x] `brain` P3
+- [x] `capsules` P3
+- [x] `crutch` P3
+- [x] `disease` P3
+- [x] `dna` P3
+- [x] `first-aid-cross` P3
+- [x] `flask-vial` P3
+- [x] `head-side-cough` P3
+- [x] `head-side-cough-slash` P3
+- [x] `head-side-mask` P3
+- [x] `head-side-virus` P3
+- [x] `heart-pulse` P3  _(also: heartbeat)_
+- [x] `hospital-bed` P3
+- [x] `hospital-symbol` P3  _(also: circle-h)_
+- [x] `hospital-user` P3
+- [x] `hospital-wide` P3  _(also: hospital, hospital-alt)_
+- [x] `kit-medical` P3  _(also: first-aid)_
+- [x] `lungs` P3
+- [x] `lungs-virus` P3
+- [x] `medical-cross` P3
+- [x] `microscope` P3
+- [x] `notes-medical` P3
+- [x] `pill` P3
+- [x] `pill-bottle` P3
+- [x] `pills` P3
+- [x] `prescription` P3
+- [x] `prescription-bottle` P3
+- [x] `prescription-bottle-medical` P3  _(also: prescription-bottle-alt)_
+- [x] `pump-medical` P3
+- [x] `square-virus` P3
+- [x] `stethoscope` P3
+- [x] `syringe` P3
+- [x] `tablets` P3
+- [x] `teeth` P3
+- [x] `teeth-open` P3
+- [x] `tooth` P3
+- [x] `truck-medical` P3  _(also: ambulance)_
+- [x] `user-doctor` P3  _(also: user-md)_
+- [x] `user-nurse` P3
+- [x] `vaccine` P3
+- [x] `vial` P3
+- [x] `vial-circle-check` P3
+- [x] `vial-virus` P3
+- [x] `vials` P3
+- [x] `virus` P3
+- [x] `virus-covid` P3
+- [x] `virus-covid-slash` P3
+- [x] `virus-slash` P3
+- [x] `viruses` P3
+- [x] `weight-scale` P3  _(also: weight)_
+- [x] `wheelchair` P3
+- [x] `x-ray` P3
+
+## Home & Living (85/85)
+
+- [x] `air-vent` P2
+- [x] `bathtub` P2  _(also: bath)_
+- [x] `bed` P2
+- [x] `broom` P2
+- [x] `chair` P2
+- [x] `couch` P2
+- [x] `door-closed` P2
+- [x] `door-open` P2
+- [x] `elevator` P2
+- [x] `fan` P2
+- [x] `faucet` P2
+- [x] `faucet-drip` P2
+- [x] `gem` P2
+- [x] `gem-slash` P2
+- [x] `hard-hat` P2  _(also: hat-hard, helmet-safety)_
+- [x] `hat-cowboy` P2
+- [x] `hat-cowboy-side` P2
+- [x] `hat-wizard` P2
+- [x] `house` P2  _(also: home, home-alt, home-lg-alt)_
+- [x] `house-chimney` P2  _(also: home-lg)_
+- [x] `house-chimney-crack` P2  _(also: house-damage)_
+- [x] `house-chimney-medical` P2  _(also: clinic-medical)_
+- [x] `house-chimney-user` P2
+- [x] `house-chimney-window` P2
+- [x] `house-circle-check` P2
+- [x] `house-circle-exclamation` P2
+- [x] `house-circle-xmark` P2
+- [x] `house-crack` P2
+- [x] `house-fire` P2
+- [x] `house-flag` P2
+- [x] `house-flood-water` P2
+- [x] `house-flood-water-circle-arrow-right` P2
+- [x] `house-heart` P2
+- [x] `house-laptop` P2  _(also: laptop-house)_
+- [x] `house-lock` P2
+- [x] `house-medical` P2
+- [x] `house-medical-circle-check` P2
+- [x] `house-medical-circle-exclamation` P2
+- [x] `house-medical-circle-xmark` P2
+- [x] `house-medical-flag` P2
+- [x] `house-plus` P2
+- [x] `house-signal` P2
+- [x] `house-tsunami` P2
+- [x] `house-user` P2  _(also: home-user)_
+- [x] `house-wifi` P2
+- [x] `lamp` P2
+- [x] `lamp-desk` P2
+- [x] `life-ring` P2
+- [x] `lightbulb` P2
+- [x] `mattress-pillow` P2
+- [x] `microwave` P2
+- [x] `mitten` P2
+- [x] `oven` P2
+- [x] `pump-soap` P2
+- [x] `quidditch-broom-ball` P2  _(also: broom-ball, quidditch)_
+- [x] `recycle` P2
+- [x] `refrigerator` P2
+- [x] `restroom` P2
+- [x] `ring` P2
+- [x] `rug` P2
+- [x] `shower` P2
+- [x] `sink` P2
+- [x] `soap` P2
+- [x] `socks` P2
+- [x] `sofa` P2
+- [x] `stairs` P2
+- [x] `t-shirt` P2  _(also: shirt, tshirt)_
+- [x] `thermostat` P2
+- [x] `toilet` P2
+- [x] `toilet-paper-blank` P2  _(also: toilet-paper, toilet-paper-alt)_
+- [x] `toilet-paper-slash` P2
+- [x] `toilet-portable` P2
+- [x] `toilets-portable` P2
+- [x] `trash` P2
+- [x] `trash-arrow-up` P2  _(also: trash-restore)_
+- [x] `trash-can` P2  _(also: trash-alt)_
+- [x] `trash-can-arrow-up` P2  _(also: trash-restore-alt)_
+- [x] `umbrella-beach` P2
+- [x] `vest` P2
+- [x] `vest-patches` P2
+- [x] `washing-machine` P2
+- [x] `window-maximize` P2
+- [x] `window-minimize` P2
+- [x] `window-restore` P2
+- [x] `person-shelter` P3
+
+## Interface (95/95)
+
+- [x] `app-window` P1
+- [x] `arrow-pointer` P1  _(also: mouse-pointer)_
+- [x] `bars` P1  _(also: navicon)_
+- [x] `bars-progress` P1  _(also: tasks-alt)_
+- [x] `bars-staggered` P1  _(also: reorder, stream)_
+- [x] `bookmark` P1
+- [x] `bookmark-check` P1
+- [x] `bookmark-minus` P1
+- [x] `bookmark-plus` P1
+- [x] `bookmark-slash` P1
+- [x] `border-all` P1
+- [x] `border-none` P1
+- [x] `columns-2` P1
+- [x] `columns-3` P1
+- [x] `command` P1
+- [x] `computer-mouse` P1  _(also: mouse)_
+- [x] `crosshairs` P1
+- [x] `download` P1
+- [x] `ellipsis` P1  _(also: ellipsis-h)_
+- [x] `ellipsis-vertical` P1  _(also: ellipsis-v)_
+- [x] `enter-key` P1
+- [x] `escape-key` P1
+- [x] `eye` P1
+- [x] `eye-slash` P1
+- [x] `filter` P1
+- [x] `gear` P1  _(also: cog)_
+- [x] `gears` P1  _(also: cogs)_
+- [x] `grip-horizontal` P1  _(also: grid-horizontal, grip)_
+- [x] `grip-lines` P1
+- [x] `grip-vertical` P1  _(also: grid-vertical)_
+- [x] `heart` P1
+- [x] `heart-crack` P1  _(also: heart-broken)_
+- [x] `heart-minus` P1
+- [x] `heart-plus` P1
+- [x] `heart-slash` P1
+- [x] `kanban` P1
+- [x] `layout-dashboard` P1
+- [x] `layout-grid` P1
+- [x] `layout-list` P1
+- [x] `link` P1  _(also: chain)_
+- [x] `link-plus` P1
+- [x] `link-slash` P1  _(also: chain-broken, chain-slash, unlink)_
+- [x] `magnifying-glass` P1  _(also: search)_
+- [x] `menu-fold` P1
+- [x] `menu-unfold` P1
+- [x] `minus` P1  _(also: subtract)_
+- [x] `option-key` P1
+- [x] `pager` P1
+- [x] `panel-bottom` P1
+- [x] `panel-left` P1
+- [x] `panel-right` P1
+- [x] `panel-top` P1
+- [x] `plus` P1  _(also: add)_
+- [x] `power-off` P1
+- [x] `rows-2` P1
+- [x] `rows-3` P1
+- [x] `shift-key` P1
+- [x] `shuttle-space` P1  _(also: space-shuttle)_
+- [x] `sidebar` P1
+- [x] `sliders` P1  _(also: sliders-h)_
+- [x] `solar-panel` P1
+- [x] `space-key` P1
+- [x] `split-view` P1
+- [x] `tab-key` P1
+- [x] `table-cells` P1  _(also: th)_
+- [x] `table-list` P1  _(also: th-list)_
+- [x] `thumbs-down` P1
+- [x] `thumbs-up` P1
+- [x] `thumbtack` P1  _(also: thumb-tack)_
+- [x] `thumbtack-slash` P1  _(also: thumb-tack-slash)_
+- [x] `toggle-off` P1
+- [x] `toggle-on` P1
+- [x] `upload` P1
+- [x] `border-top-left` P2  _(also: border-style)_
+- [x] `filter-circle-dollar` P2  _(also: funnel-dollar)_
+- [x] `filter-circle-xmark` P2
+- [x] `grip-lines-vertical` P2
+- [x] `heart-circle-bolt` P2
+- [x] `heart-circle-check` P2
+- [x] `heart-circle-exclamation` P2
+- [x] `heart-circle-minus` P2
+- [x] `heart-circle-plus` P2
+- [x] `heart-circle-xmark` P2
+- [x] `heart-music-camera-bolt` P2  _(also: icons)_
+- [x] `magnifying-glass-arrow-right` P2
+- [x] `magnifying-glass-chart` P2
+- [x] `magnifying-glass-dollar` P2  _(also: search-dollar)_
+- [x] `magnifying-glass-location` P2  _(also: search-location)_
+- [x] `magnifying-glass-minus` P2  _(also: search-minus)_
+- [x] `magnifying-glass-plus` P2  _(also: search-plus)_
+- [x] `table-cells-column-lock` P2
+- [x] `table-cells-large` P2  _(also: th-large)_
+- [x] `table-cells-row-lock` P2
+- [x] `table-cells-row-unlock` P2
+- [x] `hand-pointer` P3
+
+## Letters & Numbers (36/36)
+
+- [x] `0` P2
+- [x] `1` P2
+- [x] `2` P2
+- [x] `3` P2
+- [x] `4` P2
+- [x] `5` P2
+- [x] `6` P2
+- [x] `7` P2
+- [x] `8` P2
+- [x] `9` P2
+- [x] `a` P2
+- [x] `b` P2
+- [x] `c` P2
+- [x] `d` P2
+- [x] `e` P2
+- [x] `f` P2
+- [x] `g` P2
+- [x] `h` P2
+- [x] `i` P2
+- [x] `j` P2
+- [x] `k` P2
+- [x] `l` P2
+- [x] `m` P2
+- [x] `n` P2
+- [x] `o` P2
+- [x] `p` P2
+- [x] `q` P2
+- [x] `r` P2
+- [x] `s` P2
+- [x] `t` P2
+- [x] `u` P2
+- [x] `v` P2
+- [x] `w` P2
+- [x] `x` P2
+- [x] `y` P2
+- [x] `z` P2
+
+## Maps & Travel (114/114)
+
+- [x] `anchor` P2
+- [x] `anchor-circle-check` P2
+- [x] `anchor-circle-exclamation` P2
+- [x] `anchor-circle-xmark` P2
+- [x] `anchor-lock` P2
+- [x] `archway` P2
+- [x] `bed-pulse` P2  _(also: procedures)_
+- [x] `bicycle` P2
+- [x] `bridge` P2
+- [x] `bridge-circle-check` P2
+- [x] `bridge-circle-exclamation` P2
+- [x] `bridge-circle-xmark` P2
+- [x] `bridge-lock` P2
+- [x] `bridge-water` P2
+- [x] `bus` P2
+- [x] `bus-side` P2
+- [x] `bus-simple` P2  _(also: bus-alt)_
+- [x] `cable-car` P2  _(also: tram)_
+- [x] `campground` P2
+- [x] `car` P2  _(also: automobile)_
+- [x] `car-burst` P2  _(also: car-crash)_
+- [x] `car-on` P2
+- [x] `car-rear` P2  _(also: car-alt)_
+- [x] `car-side` P2
+- [x] `car-tunnel` P2
+- [x] `caravan` P2
+- [x] `charging-station` P2
+- [x] `compass` P2
+- [x] `compass-rose` P2
+- [x] `earth-africa` P2  _(also: globe-africa)_
+- [x] `earth-americas` P2  _(also: earth, earth-america, globe-americas)_
+- [x] `earth-asia` P2  _(also: globe-asia)_
+- [x] `earth-europe` P2  _(also: globe-europe)_
+- [x] `earth-oceania` P2  _(also: globe-oceania)_
+- [x] `ferry` P2
+- [x] `flag` P2
+- [x] `flag-checkered` P2
+- [x] `flag-usa` P2
+- [x] `gas-pump` P2
+- [x] `globe` P2
+- [x] `globe-lock` P2
+- [x] `globe-pin` P2
+- [x] `helicopter` P2
+- [x] `helicopter-symbol` P2
+- [x] `hotel` P2
+- [x] `location-arrow` P2
+- [x] `location-crosshairs` P2  _(also: location)_
+- [x] `location-dot` P2  _(also: map-marker-alt)_
+- [x] `location-pin` P2  _(also: map-marker)_
+- [x] `location-pin-lock` P2
+- [x] `map` P2
+- [x] `map-location` P2  _(also: map-marked)_
+- [x] `map-location-dot` P2  _(also: map-marked-alt)_
+- [x] `map-pin` P2
+- [x] `map-pin-check` P2
+- [x] `map-pin-plus` P2
+- [x] `map-pin-slash` P2
+- [x] `milestone` P2
+- [x] `monument` P2
+- [x] `motorcycle` P2
+- [x] `mountain` P2
+- [x] `mountain-city` P2
+- [x] `mountain-sun` P2
+- [x] `passport` P2
+- [x] `place-of-worship` P2
+- [x] `plane` P2
+- [x] `plane-arrival` P2
+- [x] `plane-circle-check` P2
+- [x] `plane-circle-exclamation` P2
+- [x] `plane-circle-xmark` P2
+- [x] `plane-departure` P2
+- [x] `plane-lock` P2
+- [x] `plane-slash` P2
+- [x] `plane-up` P2
+- [x] `road` P2
+- [x] `road-barrier` P2
+- [x] `road-bridge` P2
+- [x] `road-circle-check` P2
+- [x] `road-circle-exclamation` P2
+- [x] `road-circle-xmark` P2
+- [x] `road-lock` P2
+- [x] `road-spikes` P2
+- [x] `rocket` P2
+- [x] `route` P2
+- [x] `sailboat` P2
+- [x] `scooter` P2
+- [x] `ship` P2
+- [x] `shuttle-van` P2  _(also: van-shuttle)_
+- [x] `signs-post` P2  _(also: map-signs)_
+- [x] `square-parking` P2  _(also: parking)_
+- [x] `suitcase` P2
+- [x] `suitcase-medical` P2  _(also: medkit)_
+- [x] `suitcase-rolling` P2
+- [x] `taxi` P2  _(also: cab)_
+- [x] `tent` P2
+- [x] `tent-arrow-down-to-line` P2
+- [x] `tent-arrow-left-right` P2
+- [x] `tent-arrow-turn-left` P2
+- [x] `tent-arrows-down` P2
+- [x] `traffic-light` P2
+- [x] `train` P2
+- [x] `train-subway` P2  _(also: subway)_
+- [x] `train-tram` P2
+- [x] `tree` P2
+- [x] `tree-city` P2
+- [x] `trees` P2
+- [x] `truck-pickup` P2
+- [x] `church` P3
+- [x] `gopuram` P3
+- [x] `kaaba` P3
+- [x] `mosque` P3
+- [x] `synagogue` P3
+- [x] `torii-gate` P3
+- [x] `vihara` P3
+
+## Media (57/57)
+
+- [x] `aperture` P1
+- [x] `audio-waveform` P1
+- [x] `backward` P1
+- [x] `backward-fast` P1  _(also: fast-backward)_
+- [x] `backward-step` P1  _(also: step-backward)_
+- [x] `camera` P1  _(also: camera-alt)_
+- [x] `camera-retro` P1
+- [x] `camera-rotate` P1
+- [x] `camera-slash` P1
+- [x] `cassette-tape` P1
+- [x] `circle-pause` P1  _(also: pause-circle)_
+- [x] `circle-play` P1  _(also: play-circle)_
+- [x] `circle-stop` P1  _(also: stop-circle)_
+- [x] `clapperboard` P1
+- [x] `closed-captioning` P1
+- [x] `compact-disc` P1
+- [x] `drum` P1
+- [x] `drum-steelpan` P1
+- [x] `fast-forward` P1  _(also: forward-fast)_
+- [x] `film-simple` P1  _(also: film, film-alt)_
+- [x] `film-slash` P1
+- [x] `focus` P1
+- [x] `forward` P1
+- [x] `forward-step` P1  _(also: step-forward)_
+- [x] `guitar` P1
+- [x] `image` P1
+- [x] `image-check` P1
+- [x] `image-minus` P1
+- [x] `image-plus` P1
+- [x] `image-portrait` P1  _(also: portrait)_
+- [x] `image-slash` P1
+- [x] `images` P1
+- [x] `microphone` P1
+- [x] `microphone-lines` P1  _(also: microphone-alt)_
+- [x] `microphone-slash` P1
+- [x] `music` P1
+- [x] `music-slash` P1
+- [x] `pause` P1
+- [x] `photo-video` P1  _(also: photo-film)_
+- [x] `play` P1
+- [x] `playlist` P1
+- [x] `projector` P1
+- [x] `radio` P1
+- [x] `record-vinyl` P1
+- [x] `speaker` P1
+- [x] `stop` P1
+- [x] `video` P1  _(also: video-camera)_
+- [x] `video-plus` P1
+- [x] `video-slash` P1
+- [x] `volume-high` P1  _(also: volume-up)_
+- [x] `volume-low` P1  _(also: volume-down)_
+- [x] `volume-medium` P1  _(also: volume)_
+- [x] `volume-off` P1
+- [x] `volume-xmark` P1  _(also: volume-mute, volume-times)_
+- [x] `closed-captioning-slash` P2
+- [x] `microphone-lines-slash` P2  _(also: microphone-alt-slash)_
+- [x] `volume-control-phone` P2  _(also: phone-volume)_
+
+## Objects & Misc (66/66)
+
+- [x] `atom` P2
+- [x] `balloon` P2
+- [x] `binoculars` P2
+- [x] `blog` P2
+- [x] `bomb` P2
+- [x] `bong` P2
+- [x] `boxes-packing` P2
+- [x] `cable` P2
+- [x] `cannabis` P2
+- [x] `certificate` P2
+- [x] `circle-notch` P2
+- [x] `circle-radiation` P2  _(also: radiation-alt)_
+- [x] `crown` P2
+- [x] `delivery-return` P2
+- [x] `digital-tachograph` P2  _(also: tachograph-digital)_
+- [x] `dungeon` P2
+- [x] `explosion` P2
+- [x] `flask` P2
+- [x] `gifts` P2
+- [x] `glass-cheers` P2  _(also: champagne-glasses)_
+- [x] `greater-than-equal` P2
+- [x] `gun` P2
+- [x] `helmet-un` P2
+- [x] `holly-berry` P2
+- [x] `igloo` P2
+- [x] `joint` P2
+- [x] `jug-detergent` P2
+- [x] `land-mine-on` P2
+- [x] `less-than-equal` P2
+- [x] `life-buoy` P2
+- [x] `lines-leaning` P2
+- [x] `panorama` P2
+- [x] `party-popper` P2
+- [x] `picture-in-picture` P2
+- [x] `poo` P2
+- [x] `poo-storm` P2  _(also: poo-bolt)_
+- [x] `poop` P2
+- [x] `ribbon` P2
+- [x] `scroll` P2
+- [x] `scroll-torah` P2  _(also: torah)_
+- [x] `shoe-prints` P2
+- [x] `skull` P2
+- [x] `skull-crossbones` P2
+- [x] `sleigh` P2
+- [x] `smoking` P2
+- [x] `spa` P2
+- [x] `spray-can` P2
+- [x] `square-binary` P2
+- [x] `square-full` P2
+- [x] `square-h` P2  _(also: h-square)_
+- [x] `square-nfi` P2
+- [x] `square-poll-horizontal` P2  _(also: poll-h)_
+- [x] `square-poll-vertical` P2  _(also: poll)_
+- [x] `staff-aesculapius` P2  _(also: rod-asclepius, rod-snake, staff-snake)_
+- [x] `street-view` P2
+- [x] `stroopwafel` P2
+- [x] `tents` P2
+- [x] `trailer` P2
+- [x] `tty` P2  _(also: teletype)_
+- [x] `vr-cardboard` P2
+- [x] `xmarks-lines` P2
+- [x] `handcuffs` P3
+- [x] `jet-fighter` P3  _(also: fighter-jet)_
+- [x] `masks-theater` P3  _(also: theater-masks)_
+- [x] `mound` P3
+- [x] `spaghetti-monster-flying` P3  _(also: pastafarianism)_
+
+## Security (30/30)
+
+- [x] `fingerprint` P1
+- [x] `key` P1
+- [x] `lock` P1
+- [x] `lock-keyhole` P1
+- [x] `lock-open` P1
+- [x] `mask` P1
+- [x] `mask-ventilator` P1
+- [x] `otp-code` P1
+- [x] `passkey` P1
+- [x] `shield` P1  _(also: shield-blank)_
+- [x] `shield-alert` P1
+- [x] `shield-cat` P1
+- [x] `shield-check` P1
+- [x] `shield-dog` P1
+- [x] `shield-halved` P1  _(also: shield-alt)_
+- [x] `shield-heart` P1
+- [x] `shield-plus` P1
+- [x] `shield-question` P1
+- [x] `shield-slash` P1
+- [x] `shield-sword` P1
+- [x] `shield-virus` P1
+- [x] `shield-xmark` P1
+- [x] `two-factor` P1
+- [x] `unlock` P1
+- [x] `unlock-keyhole` P1  _(also: unlock-alt)_
+- [x] `user-secret` P1
+- [x] `lock-open-keyhole` P2
+- [x] `face-id` P3
+- [x] `mask-face` P3
+- [x] `scan-face` P3
+
+## Sports & Games (50/50)
+
+- [x] `award` P3
+- [x] `baseball-ball` P3  _(also: baseball)_
+- [x] `baseball-bat-ball` P3
+- [x] `basketball-ball` P3  _(also: basketball)_
+- [x] `bowling-ball` P3
+- [x] `boxing-glove` P3
+- [x] `bullseye` P3
+- [x] `chess` P3
+- [x] `chess-bishop` P3
+- [x] `chess-board` P3
+- [x] `chess-king` P3
+- [x] `chess-knight` P3
+- [x] `chess-pawn` P3
+- [x] `chess-queen` P3
+- [x] `chess-rook` P3
+- [x] `dart` P3
+- [x] `dice` P3
+- [x] `dice-d20` P3
+- [x] `dice-d6` P3
+- [x] `dice-five` P3
+- [x] `dice-four` P3
+- [x] `dice-one` P3
+- [x] `dice-six` P3
+- [x] `dice-three` P3
+- [x] `dice-two` P3
+- [x] `dumbbell` P3
+- [x] `football-ball` P3  _(also: football)_
+- [x] `futbol-ball` P3  _(also: futbol, soccer-ball)_
+- [x] `ghost` P3
+- [x] `golf-ball-tee` P3  _(also: golf-ball)_
+- [x] `hockey-puck` P3
+- [x] `medal` P3
+- [x] `person-biking` P3  _(also: biking)_
+- [x] `person-running` P3  _(also: running)_
+- [x] `person-skiing` P3  _(also: skiing)_
+- [x] `person-skiing-nordic` P3  _(also: skiing-nordic)_
+- [x] `person-snowboarding` P3  _(also: snowboarding)_
+- [x] `person-swimming` P3  _(also: swimmer)_
+- [x] `playing-cards` P3
+- [x] `racket` P3
+- [x] `skateboard` P3
+- [x] `ski` P3
+- [x] `surfboard` P3
+- [x] `sword` P3
+- [x] `table-tennis-paddle-ball` P3  _(also: ping-pong-paddle-ball, table-tennis)_
+- [x] `target-arrow` P3
+- [x] `tennis-ball` P3
+- [x] `trophy` P3
+- [x] `volleyball-ball` P3  _(also: volleyball)_
+- [x] `whistle` P3
+
+## Symbols (59/59)
+
+- [x] `ankh` P3
+- [x] `aquarius` P3
+- [x] `aries` P3
+- [x] `asterisk` P3
+- [x] `at` P3
+- [x] `biohazard` P3
+- [x] `cancer` P3
+- [x] `capricorn` P3
+- [x] `copyright` P3
+- [x] `cross` P3
+- [x] `dharmachakra` P3
+- [x] `divide` P3
+- [x] `equals` P3
+- [x] `gemini` P3
+- [x] `genderless` P3
+- [x] `greater-than` P3
+- [x] `hamsa` P3
+- [x] `hanukiah` P3
+- [x] `hashtag` P3
+- [x] `haykal` P3  _(also: bahai)_
+- [x] `infinity` P3
+- [x] `khanda` P3
+- [x] `leo` P3
+- [x] `less-than` P3
+- [x] `libra` P3
+- [x] `mars` P3
+- [x] `mars-and-venus` P3
+- [x] `mars-and-venus-burst` P3
+- [x] `mars-double` P3
+- [x] `mars-stroke` P3
+- [x] `mars-stroke-right` P3  _(also: mars-stroke-h)_
+- [x] `mars-stroke-up` P3  _(also: mars-stroke-v)_
+- [x] `menorah` P3
+- [x] `mercury` P3
+- [x] `neuter` P3
+- [x] `non-binary` P3
+- [x] `not-equal` P3
+- [x] `om` P3
+- [x] `peace` P3
+- [x] `percent` P3  _(also: percentage)_
+- [x] `percent-circle` P3
+- [x] `pisces` P3
+- [x] `plus-minus` P3
+- [x] `radiation` P3
+- [x] `registered` P3
+- [x] `sagittarius` P3
+- [x] `scorpio` P3
+- [x] `section` P3
+- [x] `square-root-variable` P3  _(also: square-root-alt)_
+- [x] `star-and-crescent` P3
+- [x] `star-of-david` P3
+- [x] `taurus` P3
+- [x] `trademark` P3
+- [x] `transgender` P3  _(also: transgender-alt)_
+- [x] `venus` P3
+- [x] `venus-double` P3
+- [x] `venus-mars` P3
+- [x] `virgo` P3
+- [x] `yin-yang` P3
+
+## Text & Editing (61/61)
+
+- [x] `align-center` P1
+- [x] `align-justify` P1
+- [x] `align-left` P1
+- [x] `align-right` P1
+- [x] `baseline` P1
+- [x] `bold` P1
+- [x] `case-sensitive` P1
+- [x] `code-block` P1
+- [x] `eraser` P1
+- [x] `find-replace` P1
+- [x] `font` P1
+- [x] `heading` P1  _(also: header)_
+- [x] `heading-1` P1
+- [x] `heading-2` P1
+- [x] `heading-3` P1
+- [x] `heading-4` P1
+- [x] `highlighter` P1
+- [x] `i-cursor` P1
+- [x] `indent` P1
+- [x] `italic` P1
+- [x] `language` P1
+- [x] `letter-spacing` P1
+- [x] `line-height` P1
+- [x] `list` P1  _(also: list-squares)_
+- [x] `list-check` P1  _(also: tasks)_
+- [x] `list-ol` P1  _(also: list-1-2, list-numeric)_
+- [x] `list-tree` P1
+- [x] `list-ul` P1  _(also: list-dots)_
+- [x] `marker` P1
+- [x] `outdent` P1  _(also: dedent)_
+- [x] `paragraph` P1
+- [x] `pen` P1
+- [x] `pen-clip` P1  _(also: pen-alt)_
+- [x] `pen-fancy` P1
+- [x] `pen-line` P1
+- [x] `pencil` P1  _(also: pencil-alt)_
+- [x] `pencil-ruler` P1  _(also: pen-ruler)_
+- [x] `quote-left` P1  _(also: quote-left-alt)_
+- [x] `quote-right` P1  _(also: quote-right-alt)_
+- [x] `regex` P1
+- [x] `signature` P1
+- [x] `spell-check` P1
+- [x] `square-pen` P1  _(also: pen-square, pencil-square)_
+- [x] `strikethrough` P1
+- [x] `subscript` P1
+- [x] `superscript` P1
+- [x] `table` P1
+- [x] `table-columns` P1  _(also: columns)_
+- [x] `text-color` P1
+- [x] `text-height` P1
+- [x] `text-replace` P1
+- [x] `text-select` P1
+- [x] `text-size` P1
+- [x] `text-slash` P1  _(also: remove-format)_
+- [x] `text-width` P1
+- [x] `underline` P1
+- [x] `whole-word` P1
+- [x] `wrap-text` P1
+- [x] `pen-to-square` P2  _(also: edit)_
+- [x] `single-quote-left` P2
+- [x] `single-quote-right` P2
+
+## Time & Calendar (27/27)
+
+- [x] `alarm-check` P1
+- [x] `alarm-clock` P1
+- [x] `alarm-plus` P1
+- [x] `calendar` P1
+- [x] `calendar-check` P1
+- [x] `calendar-clock` P1
+- [x] `calendar-day` P1
+- [x] `calendar-days` P1  _(also: calendar-alt)_
+- [x] `calendar-dot` P1
+- [x] `calendar-heart` P1
+- [x] `calendar-minus` P1
+- [x] `calendar-plus` P1
+- [x] `calendar-range` P1
+- [x] `calendar-search` P1
+- [x] `calendar-star` P1
+- [x] `calendar-week` P1
+- [x] `calendar-xmark` P1  _(also: calendar-times)_
+- [x] `clock` P1  _(also: clock-four)_
+- [x] `clock-alert` P1
+- [x] `clock-check` P1
+- [x] `clock-plus` P1
+- [x] `hourglass` P1  _(also: hourglass-empty)_
+- [x] `hourglass-end` P1  _(also: hourglass-3)_
+- [x] `hourglass-half` P1  _(also: hourglass-2)_
+- [x] `hourglass-start` P1  _(also: hourglass-1)_
+- [x] `stopwatch` P1
+- [x] `clock-rotate-left` P2  _(also: history)_
+
+## Tools & Construction (31/31)
+
+- [x] `boxes-stacked` P2  _(also: boxes, boxes-alt)_
+- [x] `bucket` P2
+- [x] `construction` P2
+- [x] `cubes-stacked` P2
+- [x] `dumpster` P2
+- [x] `dumpster-fire` P2
+- [x] `gavel` P2  _(also: legal)_
+- [x] `hammer` P2
+- [x] `magnet` P2
+- [x] `pallet` P2
+- [x] `scale-balanced` P2  _(also: balance-scale)_
+- [x] `scale-unbalanced` P2  _(also: balance-scale-left)_
+- [x] `scale-unbalanced-flip` P2  _(also: balance-scale-right)_
+- [x] `scissors` P2  _(also: cut)_
+- [x] `screwdriver` P2
+- [x] `screwdriver-wrench` P2  _(also: tools)_
+- [x] `sheet-plastic` P2
+- [x] `snowplow` P2
+- [x] `stapler` P2
+- [x] `tape` P2
+- [x] `tarp` P2
+- [x] `tarp-droplet` P2
+- [x] `toolbox` P2
+- [x] `tractor` P2
+- [x] `trowel` P2
+- [x] `trowel-bricks` P2
+- [x] `weight-hanging` P2
+- [x] `wrench` P2
+- [x] `bore-hole` P3
+- [x] `oil-can` P3
+- [x] `oil-well` P3
+
+## Users & People (158/158)
+
+- [x] `baby` P1
+- [x] `baby-carriage` P1  _(also: carriage-baby)_
+- [x] `circle-user` P1  _(also: user-circle)_
+- [x] `id-card` P1  _(also: drivers-license)_
+- [x] `user` P1  _(also: user-alt, user-large)_
+- [x] `user-astronaut` P1
+- [x] `user-check` P1
+- [x] `user-clock` P1
+- [x] `user-gear` P1  _(also: user-cog)_
+- [x] `user-group` P1  _(also: user-friends)_
+- [x] `user-heart` P1
+- [x] `user-injured` P1
+- [x] `user-key` P1
+- [x] `user-lock` P1
+- [x] `user-minus` P1
+- [x] `user-ninja` P1
+- [x] `user-pen` P1  _(also: user-edit)_
+- [x] `user-plus` P1
+- [x] `user-search` P1
+- [x] `user-shield` P1
+- [x] `user-star` P1
+- [x] `user-tag` P1
+- [x] `user-tie` P1
+- [x] `user-xmark` P1  _(also: user-times)_
+- [x] `users` P1
+- [x] `users-gear` P1  _(also: users-cog)_
+- [x] `users-line` P1
+- [x] `users-plus` P1
+- [x] `users-rays` P1
+- [x] `users-rectangle` P1
+- [x] `users-slash` P1
+- [x] `users-viewfinder` P1
+- [x] `id-card-clip` P2  _(also: id-card-alt)_
+- [x] `user-circle-check` P2
+- [x] `user-circle-minus` P2
+- [x] `user-circle-plus` P2
+- [x] `user-circle-xmark` P2
+- [x] `user-large-slash` P2  _(also: user-alt-slash, user-slash)_
+- [x] `users-between-lines` P2
+- [x] `child` P3
+- [x] `child-combatant` P3  _(also: child-rifle)_
+- [x] `child-dress` P3
+- [x] `child-reaching` P3
+- [x] `children` P3
+- [x] `face-angry` P3  _(also: angry)_
+- [x] `face-dizzy` P3  _(also: dizzy)_
+- [x] `face-flushed` P3  _(also: flushed)_
+- [x] `face-frown` P3  _(also: frown)_
+- [x] `face-frown-open` P3  _(also: frown-open)_
+- [x] `face-grimace` P3  _(also: grimace)_
+- [x] `face-grin` P3  _(also: grin)_
+- [x] `face-grin-beam` P3  _(also: grin-beam)_
+- [x] `face-grin-beam-sweat` P3  _(also: grin-beam-sweat)_
+- [x] `face-grin-hearts` P3  _(also: grin-hearts)_
+- [x] `face-grin-squint` P3  _(also: grin-squint)_
+- [x] `face-grin-squint-tears` P3  _(also: grin-squint-tears)_
+- [x] `face-grin-stars` P3  _(also: grin-stars)_
+- [x] `face-grin-tears` P3  _(also: grin-tears)_
+- [x] `face-grin-tongue` P3  _(also: grin-tongue)_
+- [x] `face-grin-tongue-squint` P3  _(also: grin-tongue-squint)_
+- [x] `face-grin-tongue-wink` P3  _(also: grin-tongue-wink)_
+- [x] `face-grin-wide` P3  _(also: grin-alt)_
+- [x] `face-grin-wink` P3  _(also: grin-wink)_
+- [x] `face-kiss` P3  _(also: kiss)_
+- [x] `face-kiss-beam` P3  _(also: kiss-beam)_
+- [x] `face-kiss-wink-heart` P3  _(also: kiss-wink-heart)_
+- [x] `face-laugh` P3  _(also: laugh)_
+- [x] `face-laugh-beam` P3  _(also: laugh-beam)_
+- [x] `face-laugh-squint` P3  _(also: laugh-squint)_
+- [x] `face-laugh-wink` P3  _(also: laugh-wink)_
+- [x] `face-meh` P3  _(also: meh)_
+- [x] `face-meh-blank` P3  _(also: meh-blank)_
+- [x] `face-rolling-eyes` P3  _(also: meh-rolling-eyes)_
+- [x] `face-sad-cry` P3  _(also: sad-cry)_
+- [x] `face-sad-tear` P3  _(also: sad-tear)_
+- [x] `face-smile` P3  _(also: smile)_
+- [x] `face-smile-beam` P3  _(also: smile-beam)_
+- [x] `face-smile-wink` P3  _(also: smile-wink)_
+- [x] `face-surprise` P3  _(also: surprise)_
+- [x] `face-tired` P3  _(also: tired)_
+- [x] `hand` P3  _(also: hand-paper)_
+- [x] `hand-back-fist` P3  _(also: hand-rock)_
+- [x] `hand-dots` P3  _(also: allergies)_
+- [x] `hand-fist` P3  _(also: fist-raised)_
+- [x] `hand-holding` P3
+- [x] `hand-holding-dollar` P3  _(also: hand-holding-usd)_
+- [x] `hand-holding-droplet` P3  _(also: hand-holding-water)_
+- [x] `hand-holding-hand` P3
+- [x] `hand-holding-heart` P3
+- [x] `hand-holding-medical` P3
+- [x] `hand-lizard` P3
+- [x] `hand-middle-finger` P3
+- [x] `hand-peace` P3
+- [x] `hand-point-down` P3
+- [x] `hand-point-left` P3
+- [x] `hand-point-right` P3
+- [x] `hand-point-up` P3
+- [x] `hand-scissors` P3
+- [x] `hand-sparkles` P3
+- [x] `hand-spock` P3
+- [x] `hands-american-sign-language-interpreting` P3  _(also: american-sign-language-interpreting, asl-interpreting, hands-asl-interpreting)_
+- [x] `hands-bound` P3
+- [x] `hands-bubbles` P3  _(also: hands-wash)_
+- [x] `hands-clapping` P3
+- [x] `hands-helping` P3  _(also: handshake-angle)_
+- [x] `hands-holding` P3
+- [x] `hands-holding-child` P3
+- [x] `hands-holding-circle` P3
+- [x] `hands-praying` P3  _(also: praying-hands)_
+- [x] `handshake-simple` P3  _(also: handshake, handshake-alt)_
+- [x] `handshake-simple-slash` P3  _(also: handshake-alt-slash, handshake-slash)_
+- [x] `hot-tub-person` P3  _(also: hot-tub)_
+- [x] `people-arrows-left-right` P3  _(also: people-arrows)_
+- [x] `people-carry-box` P3  _(also: people-carry)_
+- [x] `people-group` P3
+- [x] `people-line` P3
+- [x] `people-pulling` P3
+- [x] `people-robbery` P3
+- [x] `people-roof` P3
+- [x] `person` P3  _(also: male)_
+- [x] `person-arrow-down-to-line` P3
+- [x] `person-arrow-up-from-line` P3
+- [x] `person-booth` P3
+- [x] `person-breastfeeding` P3
+- [x] `person-burst` P3
+- [x] `person-chalkboard` P3
+- [x] `person-circle-check` P3
+- [x] `person-circle-exclamation` P3
+- [x] `person-circle-minus` P3
+- [x] `person-circle-plus` P3
+- [x] `person-circle-question` P3
+- [x] `person-circle-xmark` P3
+- [x] `person-digging` P3  _(also: digging)_
+- [x] `person-dots-from-line` P3  _(also: diagnoses)_
+- [x] `person-dress` P3  _(also: female)_
+- [x] `person-dress-burst` P3
+- [x] `person-drowning` P3
+- [x] `person-falling` P3
+- [x] `person-falling-burst` P3
+- [x] `person-half-dress` P3
+- [x] `person-harassing` P3
+- [x] `person-hiking` P3  _(also: hiking)_
+- [x] `person-military-pointing` P3
+- [x] `person-military-rifle` P3
+- [x] `person-military-to-person` P3
+- [x] `person-praying` P3  _(also: pray)_
+- [x] `person-pregnant` P3
+- [x] `person-rays` P3
+- [x] `person-rifle` P3
+- [x] `person-skating` P3  _(also: skating)_
+- [x] `person-through-window` P3
+- [x] `person-walking` P3  _(also: walking)_
+- [x] `person-walking-arrow-loop-left` P3
+- [x] `person-walking-arrow-right` P3
+- [x] `person-walking-dashed-line-arrow-right` P3
+- [x] `person-walking-luggage` P3
+- [x] `person-walking-with-cane` P3  _(also: blind)_
+- [x] `square-person-confined` P3
+
+## Weather & Nature (81/81)
+
+- [x] `bolt` P2  _(also: zap)_
+- [x] `bolt-lightning` P2
+- [x] `cloud` P2
+- [x] `cloud-arrow-down` P2  _(also: cloud-download, cloud-download-alt)_
+- [x] `cloud-arrow-up` P2  _(also: cloud-upload, cloud-upload-alt)_
+- [x] `cloud-bolt` P2  _(also: thunderstorm)_
+- [x] `cloud-check` P2
+- [x] `cloud-cog` P2
+- [x] `cloud-drizzle` P2
+- [x] `cloud-fog` P2
+- [x] `cloud-hail` P2
+- [x] `cloud-lock` P2
+- [x] `cloud-meatball` P2
+- [x] `cloud-moon` P2
+- [x] `cloud-moon-rain` P2
+- [x] `cloud-rain` P2
+- [x] `cloud-slash` P2
+- [x] `cloud-snow` P2
+- [x] `cloud-sun` P2
+- [x] `cloud-sun-rain` P2
+- [x] `cloud-sync` P2
+- [x] `clover` P2
+- [x] `droplet` P2  _(also: tint)_
+- [x] `droplet-slash` P2  _(also: tint-slash)_
+- [x] `eclipse` P2
+- [x] `fire` P2
+- [x] `fire-burner` P2
+- [x] `fire-extinguisher` P2
+- [x] `fire-flame-curved` P2  _(also: fire-alt)_
+- [x] `fire-flame-simple` P2  _(also: burn)_
+- [x] `flower` P2
+- [x] `flower-tulip` P2
+- [x] `hurricane` P2
+- [x] `icicles` P2
+- [x] `leaf` P2
+- [x] `meteor` P2
+- [x] `moon` P2
+- [x] `moon-star` P2
+- [x] `rainbow` P2
+- [x] `ranking-star` P2
+- [x] `seedling` P2  _(also: sprout)_
+- [x] `smog` P2
+- [x] `snowflake` P2
+- [x] `snowman` P2
+- [x] `star` P2
+- [x] `star-half` P2
+- [x] `star-half-stroke` P2  _(also: star-half-alt)_
+- [x] `star-of-life` P2
+- [x] `star-plus` P2
+- [x] `star-slash` P2
+- [x] `stars` P2
+- [x] `sun` P2
+- [x] `sunrise` P2
+- [x] `sunset` P2
+- [x] `tornado` P2
+- [x] `umbrella` P2
+- [x] `uv-index` P2
+- [x] `volcano` P2
+- [x] `water` P2
+- [x] `water-ladder` P2  _(also: ladder-water, swimming-pool)_
+- [x] `wheat-awn` P2  _(also: wheat-alt)_
+- [x] `wheat-awn-circle-exclamation` P2
+- [x] `wind` P2
+- [x] `cloud-showers-heavy` P3
+- [x] `cloud-showers-water` P3
+- [x] `hill-avalanche` P3
+- [x] `hill-rockslide` P3
+- [x] `plant-wilt` P3
+- [x] `sun-plant-wilt` P3
+- [x] `temperature-arrow-down` P3  _(also: temperature-down)_
+- [x] `temperature-arrow-up` P3  _(also: temperature-up)_
+- [x] `temperature-empty` P3  _(also: temperature-0, thermometer-0, thermometer-empty)_
+- [x] `temperature-full` P3  _(also: temperature-4, thermometer-4, thermometer-full)_
+- [x] `temperature-half` P3  _(also: temperature-2, thermometer-2, thermometer-half)_
+- [x] `temperature-high` P3
+- [x] `temperature-low` P3
+- [x] `temperature-quarter` P3  _(also: temperature-1, thermometer-1, thermometer-quarter)_
+- [x] `temperature-three-quarters` P3  _(also: temperature-3, thermometer-3, thermometer-three-quarters)_
+- [x] `thermometer` P3
+- [x] `thermometer-snowflake` P3
+- [x] `thermometer-sun` P3

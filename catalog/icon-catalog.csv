@@ -1,0 +1,1788 @@
+name,category,priority,status,aliases,source
+assistive-listening-systems,Accessibility,2,done,ear-listen,fontawesome-free concept
+audio-description,Accessibility,2,done,,fontawesome-free concept
+braille,Accessibility,2,done,,fontawesome-free concept
+ear,Accessibility,2,done,,modern-set concept
+ear-slash,Accessibility,2,done,,modern-set concept
+eye-low-vision,Accessibility,2,done,low-vision,fontawesome-free concept
+hard-of-hearing,Accessibility,2,done,deaf deafness ear-deaf,fontawesome-free concept
+sign-language,Accessibility,2,done,hands signing,fontawesome-free concept
+universal-access,Accessibility,2,done,,fontawesome-free concept
+wheelchair-move,Accessibility,2,done,wheelchair-alt,fontawesome-free concept
+person-cane,Accessibility,3,done,,fontawesome-free concept
+badge,Alerts & Status,1,done,,modern-set concept
+badge-alert,Alerts & Status,1,done,,modern-set concept
+badge-check,Alerts & Status,1,done,,modern-set concept
+badge-info,Alerts & Status,1,done,,modern-set concept
+badge-minus,Alerts & Status,1,done,,modern-set concept
+badge-percent,Alerts & Status,1,done,,modern-set concept
+badge-plus,Alerts & Status,1,done,,modern-set concept
+badge-xmark,Alerts & Status,1,done,,modern-set concept
+ban,Alerts & Status,1,done,cancel,fontawesome-free concept
+ban-smoking,Alerts & Status,1,done,smoking-ban,fontawesome-free concept
+check,Alerts & Status,1,done,,fontawesome-free concept
+check-double,Alerts & Status,1,done,,fontawesome-free concept
+circle-check,Alerts & Status,1,done,check-circle,fontawesome-free concept
+circle-exclamation,Alerts & Status,1,done,exclamation-circle,fontawesome-free concept
+circle-info,Alerts & Status,1,done,info-circle,fontawesome-free concept
+circle-minus,Alerts & Status,1,done,minus-circle,fontawesome-free concept
+circle-nodes,Alerts & Status,1,done,,fontawesome-free concept
+circle-plus,Alerts & Status,1,done,plus-circle,fontawesome-free concept
+circle-question,Alerts & Status,1,done,question-circle,fontawesome-free concept
+circle-xmark,Alerts & Status,1,done,times-circle xmark-circle,fontawesome-free concept
+exclamation,Alerts & Status,1,done,,fontawesome-free concept
+id-badge,Alerts & Status,1,done,,fontawesome-free concept
+info,Alerts & Status,1,done,,fontawesome-free concept
+octagon,Alerts & Status,1,done,,fontawesome-free concept
+octagon-alert,Alerts & Status,1,done,,modern-set concept
+octagon-xmark,Alerts & Status,1,done,,modern-set concept
+question,Alerts & Status,1,done,,fontawesome-free concept
+spinner,Alerts & Status,1,done,,fontawesome-free concept
+square-check,Alerts & Status,1,done,check-square,fontawesome-free concept
+square-minus,Alerts & Status,1,done,minus-square,fontawesome-free concept
+square-plus,Alerts & Status,1,done,plus-square,fontawesome-free concept
+square-xmark,Alerts & Status,1,done,times-square xmark-square,fontawesome-free concept
+triangle-exclamation,Alerts & Status,1,done,exclamation-triangle warning,fontawesome-free concept
+xmark,Alerts & Status,1,done,close multiply remove times,fontawesome-free concept
+check-to-slot,Alerts & Status,2,done,vote-yea,fontawesome-free concept
+bat,Animals,3,done,,modern-set concept
+bear,Animals,3,done,,modern-set concept
+bee,Animals,3,done,,modern-set concept
+bird,Animals,3,done,,modern-set concept
+bugs,Animals,3,done,,fontawesome-free concept
+butterfly,Animals,3,done,,modern-set concept
+camel,Animals,3,done,,modern-set concept
+cat,Animals,3,done,,fontawesome-free concept
+chicken,Animals,3,done,,modern-set concept
+cow,Animals,3,done,,fontawesome-free concept
+crab,Animals,3,done,,modern-set concept
+crow,Animals,3,done,,fontawesome-free concept
+deer,Animals,3,done,,modern-set concept
+dog,Animals,3,done,,fontawesome-free concept
+dolphin,Animals,3,done,,modern-set concept
+dove,Animals,3,done,,fontawesome-free concept
+dragon,Animals,3,done,,fontawesome-free concept
+duck,Animals,3,done,,modern-set concept
+elephant,Animals,3,done,,modern-set concept
+feather,Animals,3,done,,fontawesome-free concept
+feather-pointed,Animals,3,done,feather-alt,fontawesome-free concept
+fox,Animals,3,done,,modern-set concept
+frog,Animals,3,done,,fontawesome-free concept
+giraffe,Animals,3,done,,modern-set concept
+hippo,Animals,3,done,,fontawesome-free concept
+horse,Animals,3,done,,fontawesome-free concept
+horse-head,Animals,3,done,,fontawesome-free concept
+kiwi-bird,Animals,3,done,,fontawesome-free concept
+lion,Animals,3,done,,modern-set concept
+locust,Animals,3,done,,fontawesome-free concept
+monkey,Animals,3,done,,modern-set concept
+mosquito,Animals,3,done,,fontawesome-free concept
+mosquito-net,Animals,3,done,,fontawesome-free concept
+octopus,Animals,3,done,,modern-set concept
+otter,Animals,3,done,,fontawesome-free concept
+owl,Animals,3,done,,modern-set concept
+paw,Animals,3,done,,fontawesome-free concept
+penguin,Animals,3,done,,modern-set concept
+pig,Animals,3,done,,modern-set concept
+rabbit,Animals,3,done,,modern-set concept
+rat,Animals,3,done,,modern-set concept
+shark,Animals,3,done,,modern-set concept
+sheep,Animals,3,done,,modern-set concept
+snail,Animals,3,done,,modern-set concept
+spider,Animals,3,done,,fontawesome-free concept
+squirrel,Animals,3,done,,modern-set concept
+turtle,Animals,3,done,,modern-set concept
+whale,Animals,3,done,,modern-set concept
+worm,Animals,3,done,,fontawesome-free concept
+angle-down,Arrows & Navigation,1,done,,fontawesome-free concept
+angle-left,Arrows & Navigation,1,done,,fontawesome-free concept
+angle-right,Arrows & Navigation,1,done,,fontawesome-free concept
+angle-up,Arrows & Navigation,1,done,,fontawesome-free concept
+angles-down,Arrows & Navigation,1,done,angle-double-down,fontawesome-free concept
+angles-left,Arrows & Navigation,1,done,angle-double-left,fontawesome-free concept
+angles-right,Arrows & Navigation,1,done,angle-double-right,fontawesome-free concept
+angles-up,Arrows & Navigation,1,done,angle-double-up,fontawesome-free concept
+arrow-down,Arrows & Navigation,1,done,,fontawesome-free concept
+arrow-left,Arrows & Navigation,1,done,,fontawesome-free concept
+arrow-right,Arrows & Navigation,1,done,,fontawesome-free concept
+arrow-up,Arrows & Navigation,1,done,,fontawesome-free concept
+arrows-rotate,Arrows & Navigation,1,done,refresh sync,fontawesome-free concept
+arrows-spin,Arrows & Navigation,1,done,,fontawesome-free concept
+caret-down,Arrows & Navigation,1,done,,fontawesome-free concept
+caret-left,Arrows & Navigation,1,done,,fontawesome-free concept
+caret-right,Arrows & Navigation,1,done,,fontawesome-free concept
+caret-up,Arrows & Navigation,1,done,,fontawesome-free concept
+chevron-down,Arrows & Navigation,1,done,,fontawesome-free concept
+chevron-left,Arrows & Navigation,1,done,,fontawesome-free concept
+chevron-right,Arrows & Navigation,1,done,,fontawesome-free concept
+chevron-up,Arrows & Navigation,1,done,,fontawesome-free concept
+circle-down,Arrows & Navigation,1,done,arrow-alt-circle-down,fontawesome-free concept
+circle-left,Arrows & Navigation,1,done,arrow-alt-circle-left,fontawesome-free concept
+circle-right,Arrows & Navigation,1,done,arrow-alt-circle-right,fontawesome-free concept
+circle-up,Arrows & Navigation,1,done,arrow-alt-circle-up,fontawesome-free concept
+compress,Arrows & Navigation,1,done,,fontawesome-free concept
+currency-exchange,Arrows & Navigation,1,done,,modern-set concept
+delete-left,Arrows & Navigation,1,done,backspace,fontawesome-free concept
+down-long,Arrows & Navigation,1,done,long-arrow-alt-down,fontawesome-free concept
+eject,Arrows & Navigation,1,done,,fontawesome-free concept
+expand,Arrows & Navigation,1,done,,fontawesome-free concept
+left-long,Arrows & Navigation,1,done,long-arrow-alt-left,fontawesome-free concept
+left-right,Arrows & Navigation,1,done,arrows-alt-h,fontawesome-free concept
+maximize,Arrows & Navigation,1,done,expand-arrows-alt,fontawesome-free concept
+minimize,Arrows & Navigation,1,done,compress-arrows-alt,fontawesome-free concept
+repeat,Arrows & Navigation,1,done,,fontawesome-free concept
+repeat-one,Arrows & Navigation,1,done,,modern-set concept
+reply,Arrows & Navigation,1,done,mail-reply,fontawesome-free concept
+reply-all,Arrows & Navigation,1,done,mail-reply-all,fontawesome-free concept
+resize,Arrows & Navigation,1,done,,modern-set concept
+retweet,Arrows & Navigation,1,done,,fontawesome-free concept
+right-left,Arrows & Navigation,1,done,exchange-alt,fontawesome-free concept
+right-long,Arrows & Navigation,1,done,long-arrow-alt-right,fontawesome-free concept
+rotate,Arrows & Navigation,1,done,sync-alt,fontawesome-free concept
+rotate-left,Arrows & Navigation,1,done,rotate-back rotate-backward undo-alt,fontawesome-free concept
+rotate-right,Arrows & Navigation,1,done,redo-alt rotate-forward,fontawesome-free concept
+share,Arrows & Navigation,1,done,mail-forward,fontawesome-free concept
+share-nodes,Arrows & Navigation,1,done,share-alt,fontawesome-free concept
+shuffle,Arrows & Navigation,1,done,random,fontawesome-free concept
+sort,Arrows & Navigation,1,done,unsorted,fontawesome-free concept
+sort-down,Arrows & Navigation,1,done,sort-desc,fontawesome-free concept
+sort-up,Arrows & Navigation,1,done,sort-asc,fontawesome-free concept
+turn-down,Arrows & Navigation,1,done,level-down-alt,fontawesome-free concept
+turn-up,Arrows & Navigation,1,done,level-up-alt,fontawesome-free concept
+up-down,Arrows & Navigation,1,done,arrows-alt-v,fontawesome-free concept
+up-long,Arrows & Navigation,1,done,long-arrow-alt-up,fontawesome-free concept
+arrow-down-1-9,Arrows & Navigation,2,done,sort-numeric-asc sort-numeric-down,fontawesome-free concept
+arrow-down-9-1,Arrows & Navigation,2,done,sort-numeric-desc sort-numeric-down-alt,fontawesome-free concept
+arrow-down-a-z,Arrows & Navigation,2,done,sort-alpha-asc sort-alpha-down,fontawesome-free concept
+arrow-down-long,Arrows & Navigation,2,done,long-arrow-down,fontawesome-free concept
+arrow-down-short-wide,Arrows & Navigation,2,done,sort-amount-desc sort-amount-down-alt,fontawesome-free concept
+arrow-down-up-across-line,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-down-up-lock,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-down-wide-short,Arrows & Navigation,2,done,sort-amount-asc sort-amount-down,fontawesome-free concept
+arrow-down-z-a,Arrows & Navigation,2,done,sort-alpha-desc sort-alpha-down-alt,fontawesome-free concept
+arrow-left-long,Arrows & Navigation,2,done,long-arrow-left,fontawesome-free concept
+arrow-left-rotate,Arrows & Navigation,2,done,arrow-rotate-back arrow-rotate-backward arrow-rotate-left undo,fontawesome-free concept
+arrow-right-arrow-left,Arrows & Navigation,2,done,exchange,fontawesome-free concept
+arrow-right-from-bracket,Arrows & Navigation,2,done,sign-out,fontawesome-free concept
+arrow-right-from-file,Arrows & Navigation,2,done,file-export,fontawesome-free concept
+arrow-right-long,Arrows & Navigation,2,done,long-arrow-right,fontawesome-free concept
+arrow-right-rotate,Arrows & Navigation,2,done,arrow-rotate-forward arrow-rotate-right redo,fontawesome-free concept
+arrow-right-to-bracket,Arrows & Navigation,2,done,sign-in,fontawesome-free concept
+arrow-right-to-city,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-right-to-file,Arrows & Navigation,2,done,file-import,fontawesome-free concept
+arrow-trend-down,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-trend-up,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-turn-down,Arrows & Navigation,2,done,level-down,fontawesome-free concept
+arrow-turn-up,Arrows & Navigation,2,done,level-up,fontawesome-free concept
+arrow-up-1-9,Arrows & Navigation,2,done,sort-numeric-up,fontawesome-free concept
+arrow-up-9-1,Arrows & Navigation,2,done,sort-numeric-up-alt,fontawesome-free concept
+arrow-up-a-z,Arrows & Navigation,2,done,sort-alpha-up,fontawesome-free concept
+arrow-up-from-bracket,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-up-from-ground-water,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-up-from-water-pump,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-up-long,Arrows & Navigation,2,done,long-arrow-up,fontawesome-free concept
+arrow-up-right-dots,Arrows & Navigation,2,done,,fontawesome-free concept
+arrow-up-right-from-square,Arrows & Navigation,2,done,external-link,fontawesome-free concept
+arrow-up-short-wide,Arrows & Navigation,2,done,sort-amount-up-alt,fontawesome-free concept
+arrow-up-wide-short,Arrows & Navigation,2,done,sort-amount-up,fontawesome-free concept
+arrow-up-z-a,Arrows & Navigation,2,done,sort-alpha-up-alt,fontawesome-free concept
+arrows-down-to-line,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-left-right,Arrows & Navigation,2,done,arrows-h,fontawesome-free concept
+arrows-left-right-to-line,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-split-up-and-left,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-to-circle,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-to-dot,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-to-eye,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-turn-right,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-turn-to-dots,Arrows & Navigation,2,done,,fontawesome-free concept
+arrows-up-down,Arrows & Navigation,2,done,arrows-v,fontawesome-free concept
+arrows-up-down-left-right,Arrows & Navigation,2,done,arrows,fontawesome-free concept
+arrows-up-to-line,Arrows & Navigation,2,done,,fontawesome-free concept
+circle-arrow-down,Arrows & Navigation,2,done,arrow-circle-down,fontawesome-free concept
+circle-arrow-left,Arrows & Navigation,2,done,arrow-circle-left,fontawesome-free concept
+circle-arrow-right,Arrows & Navigation,2,done,arrow-circle-right,fontawesome-free concept
+circle-arrow-up,Arrows & Navigation,2,done,arrow-circle-up,fontawesome-free concept
+circle-chevron-down,Arrows & Navigation,2,done,chevron-circle-down,fontawesome-free concept
+circle-chevron-left,Arrows & Navigation,2,done,chevron-circle-left,fontawesome-free concept
+circle-chevron-right,Arrows & Navigation,2,done,chevron-circle-right,fontawesome-free concept
+circle-chevron-up,Arrows & Navigation,2,done,chevron-circle-up,fontawesome-free concept
+down-left-and-up-right-to-center,Arrows & Navigation,2,done,compress-alt,fontawesome-free concept
+group-arrows-rotate,Arrows & Navigation,2,done,,fontawesome-free concept
+right-from-bracket,Arrows & Navigation,2,done,sign-out-alt,fontawesome-free concept
+right-to-bracket,Arrows & Navigation,2,done,sign-in-alt,fontawesome-free concept
+share-from-square,Arrows & Navigation,2,done,share-square,fontawesome-free concept
+square-arrow-up-right,Arrows & Navigation,2,done,external-link-square,fontawesome-free concept
+square-caret-down,Arrows & Navigation,2,done,caret-square-down,fontawesome-free concept
+square-caret-left,Arrows & Navigation,2,done,caret-square-left,fontawesome-free concept
+square-caret-right,Arrows & Navigation,2,done,caret-square-right,fontawesome-free concept
+square-caret-up,Arrows & Navigation,2,done,caret-square-up,fontawesome-free concept
+square-share-nodes,Arrows & Navigation,2,done,share-alt-square,fontawesome-free concept
+square-up-right,Arrows & Navigation,2,done,external-link-square-alt,fontawesome-free concept
+up-down-left-right,Arrows & Navigation,2,done,arrows-alt,fontawesome-free concept
+up-right-and-down-left-from-center,Arrows & Navigation,2,done,expand-alt,fontawesome-free concept
+up-right-from-square,Arrows & Navigation,2,done,external-link-alt,fontawesome-free concept
+arrows-down-to-people,Arrows & Navigation,3,done,,fontawesome-free concept
+jet-fighter-up,Arrows & Navigation,3,done,,fontawesome-free concept
+activity,Charts & Data,2,done,,modern-set concept
+calculator,Charts & Data,2,done,,fontawesome-free concept
+chart-area,Charts & Data,2,done,area-chart,fontawesome-free concept
+chart-bar,Charts & Data,2,done,bar-chart,fontawesome-free concept
+chart-bubble,Charts & Data,2,done,,modern-set concept
+chart-candlestick,Charts & Data,2,done,,modern-set concept
+chart-column,Charts & Data,2,done,,fontawesome-free concept
+chart-diagram,Charts & Data,2,done,,fontawesome-free concept
+chart-donut,Charts & Data,2,done,,modern-set concept
+chart-funnel,Charts & Data,2,done,,modern-set concept
+chart-gantt,Charts & Data,2,done,,fontawesome-free concept
+chart-histogram,Charts & Data,2,done,,modern-set concept
+chart-line,Charts & Data,2,done,line-chart,fontawesome-free concept
+chart-pie,Charts & Data,2,done,pie-chart,fontawesome-free concept
+chart-radar,Charts & Data,2,done,,modern-set concept
+chart-scatter,Charts & Data,2,done,,modern-set concept
+chart-simple,Charts & Data,2,done,,fontawesome-free concept
+chart-spline,Charts & Data,2,done,,modern-set concept
+chart-waterfall,Charts & Data,2,done,,modern-set concept
+diagram-next,Charts & Data,2,done,,fontawesome-free concept
+diagram-predecessor,Charts & Data,2,done,,fontawesome-free concept
+diagram-project,Charts & Data,2,done,project-diagram,fontawesome-free concept
+diagram-successor,Charts & Data,2,done,,fontawesome-free concept
+function-square,Charts & Data,2,done,,modern-set concept
+gauge,Charts & Data,2,done,dashboard gauge-med tachometer-alt-average,fontawesome-free concept
+gauge-high,Charts & Data,2,done,tachometer-alt tachometer-alt-fast,fontawesome-free concept
+gauge-simple,Charts & Data,2,done,gauge-simple-med tachometer-average,fontawesome-free concept
+gauge-simple-high,Charts & Data,2,done,tachometer tachometer-fast,fontawesome-free concept
+pi-symbol,Charts & Data,2,done,,modern-set concept
+sigma,Charts & Data,2,done,,modern-set concept
+timeline,Charts & Data,2,done,,fontawesome-free concept
+variable,Charts & Data,2,done,,modern-set concept
+bag-shopping,Commerce & Money,1,done,shopping-bag,fontawesome-free concept
+barcode,Commerce & Money,1,done,,fontawesome-free concept
+basket-shopping,Commerce & Money,1,done,shopping-basket,fontawesome-free concept
+bitcoin-sign,Commerce & Money,1,done,,fontawesome-free concept
+box,Commerce & Money,1,done,,fontawesome-free concept
+box-check,Commerce & Money,1,done,,modern-set concept
+box-minus,Commerce & Money,1,done,,modern-set concept
+box-open,Commerce & Money,1,done,,fontawesome-free concept
+box-plus,Commerce & Money,1,done,,modern-set concept
+box-tissue,Commerce & Money,1,done,,fontawesome-free concept
+box-unarchive,Commerce & Money,1,done,,modern-set concept
+box-xmark,Commerce & Money,1,done,,modern-set concept
+cart-check,Commerce & Money,1,done,,modern-set concept
+cart-minus,Commerce & Money,1,done,,modern-set concept
+cart-plus,Commerce & Money,1,done,,fontawesome-free concept
+cart-shopping,Commerce & Money,1,done,shopping-cart,fontawesome-free concept
+cart-xmark,Commerce & Money,1,done,,modern-set concept
+cash-register,Commerce & Money,1,done,,fontawesome-free concept
+cent-sign,Commerce & Money,1,done,,fontawesome-free concept
+coins,Commerce & Money,1,done,,fontawesome-free concept
+contactless,Commerce & Money,1,done,,modern-set concept
+credit-card,Commerce & Money,1,done,credit-card-alt,fontawesome-free concept
+dollar-sign,Commerce & Money,1,done,dollar usd,fontawesome-free concept
+dolly-box,Commerce & Money,1,done,dolly,fontawesome-free concept
+dolly-flatbed,Commerce & Money,1,done,cart-flatbed,fontawesome-free concept
+euro-sign,Commerce & Money,1,done,eur euro,fontawesome-free concept
+gift,Commerce & Money,1,done,,fontawesome-free concept
+landmark,Commerce & Money,1,done,,fontawesome-free concept
+landmark-dome,Commerce & Money,1,done,landmark-alt,fontawesome-free concept
+landmark-flag,Commerce & Money,1,done,,fontawesome-free concept
+money-bill,Commerce & Money,1,done,,fontawesome-free concept
+money-bills,Commerce & Money,1,done,,fontawesome-free concept
+money-check,Commerce & Money,1,done,,fontawesome-free concept
+naira-sign,Commerce & Money,1,done,,fontawesome-free concept
+parachute-box,Commerce & Money,1,done,,fontawesome-free concept
+piggy-bank,Commerce & Money,1,done,,fontawesome-free concept
+qrcode,Commerce & Money,1,done,,fontawesome-free concept
+receipt,Commerce & Money,1,done,,fontawesome-free concept
+receipt-refund,Commerce & Money,1,done,,modern-set concept
+rupee-sign,Commerce & Money,1,done,rupee,fontawesome-free concept
+sack-dollar,Commerce & Money,1,done,,fontawesome-free concept
+sack-xmark,Commerce & Money,1,done,,fontawesome-free concept
+scan-barcode,Commerce & Money,1,done,,modern-set concept
+scan-line,Commerce & Money,1,done,,modern-set concept
+shilling-sign,Commerce & Money,1,done,,modern-set concept
+shop,Commerce & Money,1,done,store-alt,fontawesome-free concept
+shop-lock,Commerce & Money,1,done,,fontawesome-free concept
+shop-slash,Commerce & Money,1,done,store-alt-slash,fontawesome-free concept
+sign-hanging,Commerce & Money,1,done,sign,fontawesome-free concept
+sterling-sign,Commerce & Money,1,done,gbp pound-sign,fontawesome-free concept
+store,Commerce & Money,1,done,,fontawesome-free concept
+store-slash,Commerce & Money,1,done,,fontawesome-free concept
+tag,Commerce & Money,1,done,,fontawesome-free concept
+tags,Commerce & Money,1,done,,fontawesome-free concept
+ticket,Commerce & Money,1,done,,fontawesome-free concept
+ticket-simple,Commerce & Money,1,done,ticket-alt,fontawesome-free concept
+truck,Commerce & Money,1,done,,fontawesome-free concept
+truck-droplet,Commerce & Money,1,done,,fontawesome-free concept
+truck-fast,Commerce & Money,1,done,shipping-fast,fontawesome-free concept
+truck-field,Commerce & Money,1,done,,fontawesome-free concept
+truck-front,Commerce & Money,1,done,,fontawesome-free concept
+truck-monster,Commerce & Money,1,done,,fontawesome-free concept
+truck-moving,Commerce & Money,1,done,,fontawesome-free concept
+truck-plane,Commerce & Money,1,done,,fontawesome-free concept
+vault,Commerce & Money,1,done,,fontawesome-free concept
+wallet,Commerce & Money,1,done,,fontawesome-free concept
+wallet-cards,Commerce & Money,1,done,,modern-set concept
+warehouse,Commerce & Money,1,done,,fontawesome-free concept
+yen-sign,Commerce & Money,1,done,cny jpy rmb yen,fontawesome-free concept
+bangladeshi-taka-sign,Commerce & Money,2,done,,fontawesome-free concept
+cart-arrow-down,Commerce & Money,2,done,,fontawesome-free concept
+cart-flatbed-suitcase,Commerce & Money,2,done,luggage-cart,fontawesome-free concept
+circle-dollar-to-slot,Commerce & Money,2,done,donate,fontawesome-free concept
+credit-card-slash,Commerce & Money,2,done,,modern-set concept
+indian-rupee-sign,Commerce & Money,2,done,indian-rupee inr,fontawesome-free concept
+money-bill-1,Commerce & Money,2,done,money-bill-alt,fontawesome-free concept
+money-bill-1-wave,Commerce & Money,2,done,money-bill-wave-alt,fontawesome-free concept
+money-bill-transfer,Commerce & Money,2,done,,fontawesome-free concept
+money-bill-trend-up,Commerce & Money,2,done,,fontawesome-free concept
+money-bill-wave,Commerce & Money,2,done,,fontawesome-free concept
+money-bill-wheat,Commerce & Money,2,done,,fontawesome-free concept
+money-check-dollar,Commerce & Money,2,done,money-check-alt,fontawesome-free concept
+qr-code-scan,Commerce & Money,2,done,,modern-set concept
+truck-arrow-right,Commerce & Money,2,done,,fontawesome-free concept
+truck-field-un,Commerce & Money,2,done,,fontawesome-free concept
+truck-ramp-box,Commerce & Money,2,done,truck-loading,fontawesome-free concept
+austral-sign,Commerce & Money,3,done,,fontawesome-free concept
+baht-sign,Commerce & Money,3,done,,fontawesome-free concept
+brazilian-real-sign,Commerce & Money,3,done,,fontawesome-free concept
+cedi-sign,Commerce & Money,3,done,,fontawesome-free concept
+colon-sign,Commerce & Money,3,done,,fontawesome-free concept
+cruzeiro-sign,Commerce & Money,3,done,,fontawesome-free concept
+dong-sign,Commerce & Money,3,done,,fontawesome-free concept
+florin-sign,Commerce & Money,3,done,,fontawesome-free concept
+franc-sign,Commerce & Money,3,done,,fontawesome-free concept
+guarani-sign,Commerce & Money,3,done,,fontawesome-free concept
+hryvnia-sign,Commerce & Money,3,done,hryvnia,fontawesome-free concept
+kip-sign,Commerce & Money,3,done,,fontawesome-free concept
+lari-sign,Commerce & Money,3,done,,fontawesome-free concept
+lira-sign,Commerce & Money,3,done,,fontawesome-free concept
+litecoin-sign,Commerce & Money,3,done,,fontawesome-free concept
+manat-sign,Commerce & Money,3,done,,fontawesome-free concept
+mill-sign,Commerce & Money,3,done,,fontawesome-free concept
+peseta-sign,Commerce & Money,3,done,,fontawesome-free concept
+peso-sign,Commerce & Money,3,done,,fontawesome-free concept
+ruble-sign,Commerce & Money,3,done,rouble rub ruble,fontawesome-free concept
+rupiah-sign,Commerce & Money,3,done,,fontawesome-free concept
+shekel-sign,Commerce & Money,3,done,ils shekel sheqel sheqel-sign,fontawesome-free concept
+tenge-sign,Commerce & Money,3,done,tenge,fontawesome-free concept
+turkish-lira-sign,Commerce & Money,3,done,try turkish-lira,fontawesome-free concept
+won-sign,Commerce & Money,3,done,krw won,fontawesome-free concept
+address-book,Communication,1,done,contact-book,fontawesome-free concept
+address-card,Communication,1,done,contact-card vcard,fontawesome-free concept
+bell,Communication,1,done,,fontawesome-free concept
+bell-check,Communication,1,done,,modern-set concept
+bell-concierge,Communication,1,done,concierge-bell,fontawesome-free concept
+bell-dot,Communication,1,done,,modern-set concept
+bell-plus,Communication,1,done,,modern-set concept
+bell-ring,Communication,1,done,,modern-set concept
+bell-slash,Communication,1,done,,fontawesome-free concept
+bullhorn,Communication,1,done,,fontawesome-free concept
+comment,Communication,1,done,,fontawesome-free concept
+comment-dollar,Communication,1,done,,fontawesome-free concept
+comment-dots,Communication,1,done,commenting,fontawesome-free concept
+comment-medical,Communication,1,done,,fontawesome-free concept
+comment-nodes,Communication,1,done,,fontawesome-free concept
+comment-slash,Communication,1,done,,fontawesome-free concept
+comment-sms,Communication,1,done,sms,fontawesome-free concept
+comments,Communication,1,done,,fontawesome-free concept
+comments-dollar,Communication,1,done,,fontawesome-free concept
+envelope,Communication,1,done,,fontawesome-free concept
+envelope-dot,Communication,1,done,,modern-set concept
+envelope-open,Communication,1,done,,fontawesome-free concept
+envelope-plus,Communication,1,done,,modern-set concept
+envelope-search,Communication,1,done,,modern-set concept
+envelope-xmark,Communication,1,done,,modern-set concept
+envelopes-bulk,Communication,1,done,mail-bulk,fontawesome-free concept
+fax,Communication,1,done,,fontawesome-free concept
+inbox,Communication,1,done,,fontawesome-free concept
+message,Communication,1,done,comment-alt,fontawesome-free concept
+message-bot,Communication,1,done,,modern-set concept
+newspaper,Communication,1,done,,fontawesome-free concept
+paper-plane,Communication,1,done,,fontawesome-free concept
+phone,Communication,1,done,,fontawesome-free concept
+phone-flip,Communication,1,done,phone-alt,fontawesome-free concept
+phone-slash,Communication,1,done,,fontawesome-free concept
+podcast,Communication,1,done,,fontawesome-free concept
+rss,Communication,1,done,feed,fontawesome-free concept
+spam,Communication,1,done,,modern-set concept
+square-envelope,Communication,1,done,envelope-square,fontawesome-free concept
+square-phone,Communication,1,done,phone-square,fontawesome-free concept
+square-rss,Communication,1,done,rss-square,fontawesome-free concept
+voicemail,Communication,1,done,,fontawesome-free concept
+walkie-talkie,Communication,1,done,,fontawesome-free concept
+envelope-circle-check,Communication,2,done,,fontawesome-free concept
+envelope-open-text,Communication,2,done,,fontawesome-free concept
+inbox-arrow-down,Communication,2,done,,modern-set concept
+inbox-arrow-up,Communication,2,done,,modern-set concept
+paper-plane-horizontal,Communication,2,done,,modern-set concept
+square-phone-flip,Communication,2,done,phone-square-alt,fontawesome-free concept
+tower-broadcast,Communication,3,done,broadcast-tower,fontawesome-free concept
+tower-cell,Communication,3,done,,fontawesome-free concept
+bezier-curve,Design & Shapes,2,done,,fontawesome-free concept
+blend,Design & Shapes,2,done,,modern-set concept
+brush,Design & Shapes,2,done,,fontawesome-free concept
+burst,Design & Shapes,2,done,,fontawesome-free concept
+circle,Design & Shapes,2,done,,fontawesome-free concept
+circle-dashed,Design & Shapes,2,done,,modern-set concept
+circle-dot,Design & Shapes,2,done,dot-circle,fontawesome-free concept
+circle-half-stroke,Design & Shapes,2,done,adjust,fontawesome-free concept
+cone,Design & Shapes,2,done,,modern-set concept
+crop,Design & Shapes,2,done,,fontawesome-free concept
+crop-simple,Design & Shapes,2,done,crop-alt,fontawesome-free concept
+cube,Design & Shapes,2,done,,fontawesome-free concept
+cubes,Design & Shapes,2,done,,fontawesome-free concept
+cylinder,Design & Shapes,2,done,,modern-set concept
+diamond,Design & Shapes,2,done,,fontawesome-free concept
+diamond-turn-right,Design & Shapes,2,done,directions,fontawesome-free concept
+eye-dropper-empty,Design & Shapes,2,done,eye-dropper eyedropper,fontawesome-free concept
+fill,Design & Shapes,2,done,,fontawesome-free concept
+fill-drip,Design & Shapes,2,done,,fontawesome-free concept
+flip-horizontal,Design & Shapes,2,done,,modern-set concept
+flip-vertical,Design & Shapes,2,done,,modern-set concept
+frame,Design & Shapes,2,done,,modern-set concept
+heptagon,Design & Shapes,2,done,septagon,fontawesome-free concept
+hexagon,Design & Shapes,2,done,,fontawesome-free concept
+hexagon-nodes,Design & Shapes,2,done,,fontawesome-free concept
+hexagon-nodes-bolt,Design & Shapes,2,done,,fontawesome-free concept
+lasso,Design & Shapes,2,done,,modern-set concept
+layer-group,Design & Shapes,2,done,,fontawesome-free concept
+object-group,Design & Shapes,2,done,,fontawesome-free concept
+object-ungroup,Design & Shapes,2,done,,fontawesome-free concept
+opacity,Design & Shapes,2,done,,modern-set concept
+paint-brush,Design & Shapes,2,done,paintbrush,fontawesome-free concept
+paint-roller,Design & Shapes,2,done,,fontawesome-free concept
+palette,Design & Shapes,2,done,,fontawesome-free concept
+pentagon,Design & Shapes,2,done,,fontawesome-free concept
+pyramid,Design & Shapes,2,done,,modern-set concept
+rectangle-ad,Design & Shapes,2,done,ad,fontawesome-free concept
+rectangle-horizontal,Design & Shapes,2,done,,modern-set concept
+rectangle-list,Design & Shapes,2,done,list-alt,fontawesome-free concept
+rectangle-vertical,Design & Shapes,2,done,,modern-set concept
+rectangle-xmark,Design & Shapes,2,done,rectangle-times times-rectangle window-close,fontawesome-free concept
+slash,Design & Shapes,2,done,,fontawesome-free concept
+sparkle,Design & Shapes,2,done,,modern-set concept
+sparkles,Design & Shapes,2,done,,modern-set concept
+sphere,Design & Shapes,2,done,,modern-set concept
+spiral,Design & Shapes,2,done,,fontawesome-free concept
+splotch,Design & Shapes,2,done,,fontawesome-free concept
+spray-can-sparkles,Design & Shapes,2,done,air-freshener,fontawesome-free concept
+square,Design & Shapes,2,done,,fontawesome-free concept
+square-dashed,Design & Shapes,2,done,,modern-set concept
+sun-dim,Design & Shapes,2,done,,modern-set concept
+swatchbook,Design & Shapes,2,done,,fontawesome-free concept
+triangle,Design & Shapes,2,done,,modern-set concept
+triangle-circle-square,Design & Shapes,2,done,shapes,fontawesome-free concept
+vector-polygon,Design & Shapes,2,done,draw-polygon,fontawesome-free concept
+wand-magic,Design & Shapes,2,done,magic,fontawesome-free concept
+wand-magic-sparkles,Design & Shapes,2,done,magic-wand-sparkles,fontawesome-free concept
+wand-sparkles,Design & Shapes,2,done,,fontawesome-free concept
+wave-square,Design & Shapes,2,done,,fontawesome-free concept
+api,Development,2,done,,modern-set concept
+blocks,Development,2,done,,modern-set concept
+braces,Development,2,done,,modern-set concept
+brackets,Development,2,done,,modern-set concept
+bug,Development,2,done,,fontawesome-free concept
+bug-slash,Development,2,done,,fontawesome-free concept
+code,Development,2,done,,fontawesome-free concept
+code-branch,Development,2,done,,fontawesome-free concept
+code-commit,Development,2,done,,fontawesome-free concept
+code-compare,Development,2,done,,fontawesome-free concept
+code-fork,Development,2,done,,fontawesome-free concept
+code-merge,Development,2,done,,fontawesome-free concept
+code-pull-request,Development,2,done,,fontawesome-free concept
+component,Development,2,done,,modern-set concept
+container,Development,2,done,,modern-set concept
+database,Development,2,done,,fontawesome-free concept
+database-backup,Development,2,done,,modern-set concept
+database-lock,Development,2,done,,modern-set concept
+database-plus,Development,2,done,,modern-set concept
+database-zap,Development,2,done,,modern-set concept
+git-graph,Development,2,done,,modern-set concept
+laptop-code,Development,2,done,,fontawesome-free concept
+memory,Development,2,done,,fontawesome-free concept
+microchip,Development,2,done,,fontawesome-free concept
+network-wired,Development,2,done,,fontawesome-free concept
+puzzle-piece,Development,2,done,,fontawesome-free concept
+robot,Development,2,done,,fontawesome-free concept
+server,Development,2,done,,fontawesome-free concept
+server-cog,Development,2,done,,modern-set concept
+server-crash,Development,2,done,,modern-set concept
+server-network,Development,2,done,,modern-set concept
+server-slash,Development,2,done,,modern-set concept
+sitemap,Development,2,done,,fontawesome-free concept
+terminal,Development,2,done,,fontawesome-free concept
+terminal-square,Development,2,done,,modern-set concept
+webhook,Development,2,done,,modern-set concept
+airplay,Devices & Hardware,1,done,,modern-set concept
+antenna,Devices & Hardware,1,done,,modern-set concept
+battery-car,Devices & Hardware,1,done,car-battery,fontawesome-free concept
+battery-charging,Devices & Hardware,1,done,,modern-set concept
+battery-empty,Devices & Hardware,1,done,battery-0,fontawesome-free concept
+battery-full,Devices & Hardware,1,done,battery battery-5,fontawesome-free concept
+battery-half,Devices & Hardware,1,done,battery-3,fontawesome-free concept
+battery-quarter,Devices & Hardware,1,done,battery-2,fontawesome-free concept
+battery-warning,Devices & Hardware,1,done,,modern-set concept
+bluetooth-symbol,Devices & Hardware,1,done,,modern-set concept
+cast,Devices & Hardware,1,done,,modern-set concept
+computer,Devices & Hardware,1,done,,fontawesome-free concept
+desktop,Devices & Hardware,1,done,desktop-alt,fontawesome-free concept
+display,Devices & Hardware,1,done,,fontawesome-free concept
+ethernet,Devices & Hardware,1,done,,fontawesome-free concept
+gamepad,Devices & Hardware,1,done,,fontawesome-free concept
+hard-drive,Devices & Hardware,1,done,hdd,fontawesome-free concept
+hdmi,Devices & Hardware,1,done,,modern-set concept
+headphones,Devices & Hardware,1,done,headphones-alt headphones-simple,fontawesome-free concept
+headphones-slash,Devices & Hardware,1,done,,modern-set concept
+headset,Devices & Hardware,1,done,,fontawesome-free concept
+joystick,Devices & Hardware,1,done,,modern-set concept
+keyboard,Devices & Hardware,1,done,,fontawesome-free concept
+laptop,Devices & Hardware,1,done,,fontawesome-free concept
+laptop-file,Devices & Hardware,1,done,,fontawesome-free concept
+laptop-medical,Devices & Hardware,1,done,,fontawesome-free concept
+mobile,Devices & Hardware,1,done,mobile-android mobile-phone,fontawesome-free concept
+mobile-button,Devices & Hardware,1,done,,fontawesome-free concept
+mobile-retro,Devices & Hardware,1,done,,fontawesome-free concept
+mobile-screen,Devices & Hardware,1,done,mobile-android-alt,fontawesome-free concept
+mobile-vibrate,Devices & Hardware,1,done,,fontawesome-free concept
+modem,Devices & Hardware,1,done,,modern-set concept
+nfc,Devices & Hardware,1,done,,modern-set concept
+plug,Devices & Hardware,1,done,,fontawesome-free concept
+print,Devices & Hardware,1,done,,fontawesome-free concept
+radar,Devices & Hardware,1,done,,modern-set concept
+router,Devices & Hardware,1,done,,modern-set concept
+satellite,Devices & Hardware,1,done,,fontawesome-free concept
+satellite-dish,Devices & Hardware,1,done,,fontawesome-free concept
+scanner,Devices & Hardware,1,done,,modern-set concept
+screen-share,Devices & Hardware,1,done,,modern-set concept
+sd-card,Devices & Hardware,1,done,,fontawesome-free concept
+signal,Devices & Hardware,1,done,signal-5 signal-perfect,fontawesome-free concept
+signal-low,Devices & Hardware,1,done,,modern-set concept
+signal-medium,Devices & Hardware,1,done,,modern-set concept
+signal-slash,Devices & Hardware,1,done,,modern-set concept
+sim-card,Devices & Hardware,1,done,,fontawesome-free concept
+smartwatch,Devices & Hardware,1,done,,modern-set concept
+tablet-android,Devices & Hardware,1,done,tablet,fontawesome-free concept
+tablet-button,Devices & Hardware,1,done,,fontawesome-free concept
+touchpad,Devices & Hardware,1,done,,modern-set concept
+tv,Devices & Hardware,1,done,television tv-alt,fontawesome-free concept
+usb,Devices & Hardware,1,done,,modern-set concept
+webcam,Devices & Hardware,1,done,,modern-set concept
+wifi,Devices & Hardware,1,done,wifi-3 wifi-strong,fontawesome-free concept
+wifi-low,Devices & Hardware,1,done,,modern-set concept
+wifi-slash,Devices & Hardware,1,done,,modern-set concept
+battery-three-quarters,Devices & Hardware,2,done,battery-4,fontawesome-free concept
+hard-drive-download,Devices & Hardware,2,done,,modern-set concept
+hard-drive-upload,Devices & Hardware,2,done,,modern-set concept
+mobile-screen-button,Devices & Hardware,2,done,mobile-alt,fontawesome-free concept
+plug-circle-bolt,Devices & Hardware,2,done,,fontawesome-free concept
+plug-circle-check,Devices & Hardware,2,done,,fontawesome-free concept
+plug-circle-exclamation,Devices & Hardware,2,done,,fontawesome-free concept
+plug-circle-minus,Devices & Hardware,2,done,,fontawesome-free concept
+plug-circle-plus,Devices & Hardware,2,done,,fontawesome-free concept
+plug-circle-xmark,Devices & Hardware,2,done,,fontawesome-free concept
+screen-share-slash,Devices & Hardware,2,done,,modern-set concept
+tablet-screen-button,Devices & Hardware,2,done,tablet-alt,fontawesome-free concept
+tower-observation,Devices & Hardware,3,done,,fontawesome-free concept
+apple-whole,Education & Office,2,done,apple-alt,fontawesome-free concept
+backpack,Education & Office,2,done,,modern-set concept
+book,Education & Office,2,done,,fontawesome-free concept
+book-atlas,Education & Office,2,done,atlas,fontawesome-free concept
+book-bible,Education & Office,2,done,bible,fontawesome-free concept
+book-bookmark,Education & Office,2,done,,fontawesome-free concept
+book-check,Education & Office,2,done,,modern-set concept
+book-heart,Education & Office,2,done,,modern-set concept
+book-journal-whills,Education & Office,2,done,journal-whills,fontawesome-free concept
+book-lock,Education & Office,2,done,,modern-set concept
+book-medical,Education & Office,2,done,,fontawesome-free concept
+book-open,Education & Office,2,done,,fontawesome-free concept
+book-open-reader,Education & Office,2,done,book-reader,fontawesome-free concept
+book-plus,Education & Office,2,done,,modern-set concept
+book-quran,Education & Office,2,done,quran,fontawesome-free concept
+book-skull,Education & Office,2,done,book-dead,fontawesome-free concept
+book-tanakh,Education & Office,2,done,tanakh,fontawesome-free concept
+briefcase,Education & Office,2,done,,fontawesome-free concept
+briefcase-clock,Education & Office,2,done,business-time,fontawesome-free concept
+briefcase-medical,Education & Office,2,done,,fontawesome-free concept
+building,Education & Office,2,done,,fontawesome-free concept
+building-circle-arrow-right,Education & Office,2,done,,fontawesome-free concept
+building-circle-check,Education & Office,2,done,,fontawesome-free concept
+building-circle-exclamation,Education & Office,2,done,,fontawesome-free concept
+building-circle-xmark,Education & Office,2,done,,fontawesome-free concept
+building-columns,Education & Office,2,done,bank institution museum university,fontawesome-free concept
+building-flag,Education & Office,2,done,,fontawesome-free concept
+building-lock,Education & Office,2,done,,fontawesome-free concept
+building-ngo,Education & Office,2,done,,fontawesome-free concept
+building-shield,Education & Office,2,done,,fontawesome-free concept
+building-un,Education & Office,2,done,,fontawesome-free concept
+building-user,Education & Office,2,done,,fontawesome-free concept
+building-wheat,Education & Office,2,done,,fontawesome-free concept
+chalkboard,Education & Office,2,done,blackboard,fontawesome-free concept
+chalkboard-teacher,Education & Office,2,done,chalkboard-user,fontawesome-free concept
+city,Education & Office,2,done,,fontawesome-free concept
+compass-drafting,Education & Office,2,done,drafting-compass,fontawesome-free concept
+glasses,Education & Office,2,done,,fontawesome-free concept
+graduation-cap,Education & Office,2,done,mortar-board,fontawesome-free concept
+industry,Education & Office,2,done,,fontawesome-free concept
+library-books,Education & Office,2,done,,modern-set concept
+notebook,Education & Office,2,done,,modern-set concept
+notebook-pen,Education & Office,2,done,,modern-set concept
+paperclip,Education & Office,2,done,,fontawesome-free concept
+pen-nib,Education & Office,2,done,,fontawesome-free concept
+presentation,Education & Office,2,done,,modern-set concept
+ruler,Education & Office,2,done,,fontawesome-free concept
+ruler-combined,Education & Office,2,done,,fontawesome-free concept
+ruler-horizontal,Education & Office,2,done,,fontawesome-free concept
+ruler-vertical,Education & Office,2,done,,fontawesome-free concept
+school,Education & Office,2,done,,fontawesome-free concept
+school-circle-check,Education & Office,2,done,,fontawesome-free concept
+school-circle-exclamation,Education & Office,2,done,,fontawesome-free concept
+school-circle-xmark,Education & Office,2,done,,fontawesome-free concept
+school-flag,Education & Office,2,done,,fontawesome-free concept
+school-lock,Education & Office,2,done,,fontawesome-free concept
+stamp,Education & Office,2,done,,fontawesome-free concept
+user-graduate,Education & Office,2,done,,fontawesome-free concept
+box-archive,Files & Folders,1,done,archive,fontawesome-free concept
+clipboard,Files & Folders,1,done,,fontawesome-free concept
+clipboard-check,Files & Folders,1,done,,fontawesome-free concept
+clipboard-list,Files & Folders,1,done,,fontawesome-free concept
+clipboard-question,Files & Folders,1,done,,fontawesome-free concept
+clipboard-user,Files & Folders,1,done,,fontawesome-free concept
+clone,Files & Folders,1,done,,fontawesome-free concept
+copy,Files & Folders,1,done,,fontawesome-free concept
+file,Files & Folders,1,done,,fontawesome-free concept
+file-archive,Files & Folders,1,done,file-zipper,fontawesome-free concept
+file-audio,Files & Folders,1,done,,fontawesome-free concept
+file-chart,Files & Folders,1,done,,modern-set concept
+file-check,Files & Folders,1,done,,modern-set concept
+file-clipboard,Files & Folders,1,done,paste,fontawesome-free concept
+file-clock,Files & Folders,1,done,,modern-set concept
+file-code,Files & Folders,1,done,,fontawesome-free concept
+file-contract,Files & Folders,1,done,,fontawesome-free concept
+file-csv,Files & Folders,1,done,,fontawesome-free concept
+file-diff,Files & Folders,1,done,,modern-set concept
+file-excel,Files & Folders,1,done,,fontawesome-free concept
+file-fragment,Files & Folders,1,done,,fontawesome-free concept
+file-heart,Files & Folders,1,done,,modern-set concept
+file-image,Files & Folders,1,done,,fontawesome-free concept
+file-invoice,Files & Folders,1,done,,fontawesome-free concept
+file-json,Files & Folders,1,done,,modern-set concept
+file-key,Files & Folders,1,done,,modern-set concept
+file-lines,Files & Folders,1,done,file-alt file-text,fontawesome-free concept
+file-lock,Files & Folders,1,done,,modern-set concept
+file-medical,Files & Folders,1,done,,fontawesome-free concept
+file-minus,Files & Folders,1,done,,modern-set concept
+file-pdf,Files & Folders,1,done,,fontawesome-free concept
+file-pen,Files & Folders,1,done,file-edit,fontawesome-free concept
+file-plus,Files & Folders,1,done,,modern-set concept
+file-powerpoint,Files & Folders,1,done,,fontawesome-free concept
+file-prescription,Files & Folders,1,done,,fontawesome-free concept
+file-question,Files & Folders,1,done,,modern-set concept
+file-search,Files & Folders,1,done,,modern-set concept
+file-shield,Files & Folders,1,done,,fontawesome-free concept
+file-signature,Files & Folders,1,done,,fontawesome-free concept
+file-star,Files & Folders,1,done,,modern-set concept
+file-symlink,Files & Folders,1,done,,modern-set concept
+file-terminal,Files & Folders,1,done,,modern-set concept
+file-video,Files & Folders,1,done,,fontawesome-free concept
+file-warning,Files & Folders,1,done,,modern-set concept
+file-waveform,Files & Folders,1,done,file-medical-alt,fontawesome-free concept
+file-word,Files & Folders,1,done,,fontawesome-free concept
+file-xmark,Files & Folders,1,done,,modern-set concept
+files,Files & Folders,1,done,,modern-set concept
+floppy-disk,Files & Folders,1,done,save,fontawesome-free concept
+folder,Files & Folders,1,done,folder-blank,fontawesome-free concept
+folder-check,Files & Folders,1,done,,modern-set concept
+folder-closed,Files & Folders,1,done,,fontawesome-free concept
+folder-down,Files & Folders,1,done,,modern-set concept
+folder-git,Files & Folders,1,done,,modern-set concept
+folder-heart,Files & Folders,1,done,,modern-set concept
+folder-lock,Files & Folders,1,done,,modern-set concept
+folder-minus,Files & Folders,1,done,,fontawesome-free concept
+folder-open,Files & Folders,1,done,,fontawesome-free concept
+folder-plus,Files & Folders,1,done,,fontawesome-free concept
+folder-search,Files & Folders,1,done,,modern-set concept
+folder-star,Files & Folders,1,done,,modern-set concept
+folder-tree,Files & Folders,1,done,,fontawesome-free concept
+folder-up,Files & Folders,1,done,,modern-set concept
+folder-xmark,Files & Folders,1,done,,modern-set concept
+folders,Files & Folders,1,done,,modern-set concept
+note-sticky,Files & Folders,1,done,sticky-note,fontawesome-free concept
+file-arrow-down,Files & Folders,2,done,file-download,fontawesome-free concept
+file-arrow-up,Files & Folders,2,done,file-upload,fontawesome-free concept
+file-circle-check,Files & Folders,2,done,,fontawesome-free concept
+file-circle-exclamation,Files & Folders,2,done,,fontawesome-free concept
+file-circle-minus,Files & Folders,2,done,,fontawesome-free concept
+file-circle-plus,Files & Folders,2,done,,fontawesome-free concept
+file-circle-question,Files & Folders,2,done,,fontawesome-free concept
+file-circle-xmark,Files & Folders,2,done,,fontawesome-free concept
+file-half-dashed,Files & Folders,2,done,,fontawesome-free concept
+file-invoice-dollar,Files & Folders,2,done,,fontawesome-free concept
+avocado,Food & Drink,3,done,,modern-set concept
+bacon,Food & Drink,3,done,,fontawesome-free concept
+banana,Food & Drink,3,done,,modern-set concept
+beer-mug-empty,Food & Drink,3,done,beer,fontawesome-free concept
+blender,Food & Drink,3,done,,fontawesome-free concept
+blender-phone,Food & Drink,3,done,,fontawesome-free concept
+bottle-droplet,Food & Drink,3,done,,fontawesome-free concept
+bottle-water,Food & Drink,3,done,,fontawesome-free concept
+bowl-food,Food & Drink,3,done,,fontawesome-free concept
+bowl-rice,Food & Drink,3,done,,fontawesome-free concept
+bread-slice,Food & Drink,3,done,,fontawesome-free concept
+burger,Food & Drink,3,done,hamburger,fontawesome-free concept
+cake-candles,Food & Drink,3,done,birthday-cake cake,fontawesome-free concept
+candy-cane,Food & Drink,3,done,,fontawesome-free concept
+carrot,Food & Drink,3,done,,fontawesome-free concept
+cheese,Food & Drink,3,done,,fontawesome-free concept
+chef-hat,Food & Drink,3,done,,modern-set concept
+cherry,Food & Drink,3,done,,modern-set concept
+citrus,Food & Drink,3,done,,modern-set concept
+coffee-bean,Food & Drink,3,done,,modern-set concept
+cookie,Food & Drink,3,done,,fontawesome-free concept
+cookie-bite,Food & Drink,3,done,,fontawesome-free concept
+croissant,Food & Drink,3,done,,modern-set concept
+cup-soda,Food & Drink,3,done,,modern-set concept
+cupcake,Food & Drink,3,done,,modern-set concept
+donut,Food & Drink,3,done,,modern-set concept
+drumstick-bite,Food & Drink,3,done,,fontawesome-free concept
+egg,Food & Drink,3,done,,fontawesome-free concept
+fish,Food & Drink,3,done,,fontawesome-free concept
+fish-fins,Food & Drink,3,done,,fontawesome-free concept
+glass-martini,Food & Drink,3,done,martini-glass-empty,fontawesome-free concept
+glass-water,Food & Drink,3,done,,fontawesome-free concept
+glass-water-droplet,Food & Drink,3,done,,fontawesome-free concept
+glass-whiskey,Food & Drink,3,done,whiskey-glass,fontawesome-free concept
+grape,Food & Drink,3,done,,modern-set concept
+hotdog,Food & Drink,3,done,,fontawesome-free concept
+ice-cream,Food & Drink,3,done,,fontawesome-free concept
+jar,Food & Drink,3,done,,fontawesome-free concept
+jar-wheat,Food & Drink,3,done,,fontawesome-free concept
+kitchen-set,Food & Drink,3,done,,fontawesome-free concept
+lemon,Food & Drink,3,done,,fontawesome-free concept
+martini-glass,Food & Drink,3,done,glass-martini-alt,fontawesome-free concept
+martini-glass-citrus,Food & Drink,3,done,cocktail,fontawesome-free concept
+milk,Food & Drink,3,done,,modern-set concept
+mortar-pestle,Food & Drink,3,done,,fontawesome-free concept
+mug-hot,Food & Drink,3,done,,fontawesome-free concept
+mug-saucer,Food & Drink,3,done,coffee,fontawesome-free concept
+noodles,Food & Drink,3,done,,modern-set concept
+pepper-hot,Food & Drink,3,done,,fontawesome-free concept
+pizza-slice,Food & Drink,3,done,,fontawesome-free concept
+plate-wheat,Food & Drink,3,done,,fontawesome-free concept
+popcorn,Food & Drink,3,done,,modern-set concept
+salad,Food & Drink,3,done,,modern-set concept
+sandwich,Food & Drink,3,done,,modern-set concept
+shrimp,Food & Drink,3,done,,fontawesome-free concept
+soup,Food & Drink,3,done,,modern-set concept
+taco,Food & Drink,3,done,,modern-set concept
+utensil-spoon,Food & Drink,3,done,spoon,fontawesome-free concept
+utensils,Food & Drink,3,done,cutlery,fontawesome-free concept
+wine-bottle,Food & Drink,3,done,,fontawesome-free concept
+wine-glass,Food & Drink,3,done,,fontawesome-free concept
+wine-glass-empty,Food & Drink,3,done,wine-glass-alt,fontawesome-free concept
+bacteria,Health & Medical,3,done,,fontawesome-free concept
+bacterium,Health & Medical,3,done,,fontawesome-free concept
+bandage,Health & Medical,3,done,band-aid,fontawesome-free concept
+bandage-cross,Health & Medical,3,done,,modern-set concept
+blood-drop,Health & Medical,3,done,,modern-set concept
+bone,Health & Medical,3,done,,fontawesome-free concept
+brain,Health & Medical,3,done,,fontawesome-free concept
+capsules,Health & Medical,3,done,,fontawesome-free concept
+crutch,Health & Medical,3,done,,fontawesome-free concept
+disease,Health & Medical,3,done,,fontawesome-free concept
+dna,Health & Medical,3,done,,fontawesome-free concept
+first-aid-cross,Health & Medical,3,done,,modern-set concept
+flask-vial,Health & Medical,3,done,,fontawesome-free concept
+head-side-cough,Health & Medical,3,done,,fontawesome-free concept
+head-side-cough-slash,Health & Medical,3,done,,fontawesome-free concept
+head-side-mask,Health & Medical,3,done,,fontawesome-free concept
+head-side-virus,Health & Medical,3,done,,fontawesome-free concept
+heart-pulse,Health & Medical,3,done,heartbeat,fontawesome-free concept
+hospital-bed,Health & Medical,3,done,,modern-set concept
+hospital-symbol,Health & Medical,3,done,circle-h,fontawesome-free concept
+hospital-user,Health & Medical,3,done,,fontawesome-free concept
+hospital-wide,Health & Medical,3,done,hospital hospital-alt,fontawesome-free concept
+kit-medical,Health & Medical,3,done,first-aid,fontawesome-free concept
+lungs,Health & Medical,3,done,,fontawesome-free concept
+lungs-virus,Health & Medical,3,done,,fontawesome-free concept
+medical-cross,Health & Medical,3,done,,modern-set concept
+microscope,Health & Medical,3,done,,fontawesome-free concept
+notes-medical,Health & Medical,3,done,,fontawesome-free concept
+pill,Health & Medical,3,done,,modern-set concept
+pill-bottle,Health & Medical,3,done,,modern-set concept
+pills,Health & Medical,3,done,,fontawesome-free concept
+prescription,Health & Medical,3,done,,fontawesome-free concept
+prescription-bottle,Health & Medical,3,done,,fontawesome-free concept
+prescription-bottle-medical,Health & Medical,3,done,prescription-bottle-alt,fontawesome-free concept
+pump-medical,Health & Medical,3,done,,fontawesome-free concept
+square-virus,Health & Medical,3,done,,fontawesome-free concept
+stethoscope,Health & Medical,3,done,,fontawesome-free concept
+syringe,Health & Medical,3,done,,fontawesome-free concept
+tablets,Health & Medical,3,done,,fontawesome-free concept
+teeth,Health & Medical,3,done,,fontawesome-free concept
+teeth-open,Health & Medical,3,done,,fontawesome-free concept
+tooth,Health & Medical,3,done,,fontawesome-free concept
+truck-medical,Health & Medical,3,done,ambulance,fontawesome-free concept
+user-doctor,Health & Medical,3,done,user-md,fontawesome-free concept
+user-nurse,Health & Medical,3,done,,fontawesome-free concept
+vaccine,Health & Medical,3,done,,modern-set concept
+vial,Health & Medical,3,done,,fontawesome-free concept
+vial-circle-check,Health & Medical,3,done,,fontawesome-free concept
+vial-virus,Health & Medical,3,done,,fontawesome-free concept
+vials,Health & Medical,3,done,,fontawesome-free concept
+virus,Health & Medical,3,done,,fontawesome-free concept
+virus-covid,Health & Medical,3,done,,fontawesome-free concept
+virus-covid-slash,Health & Medical,3,done,,fontawesome-free concept
+virus-slash,Health & Medical,3,done,,fontawesome-free concept
+viruses,Health & Medical,3,done,,fontawesome-free concept
+weight-scale,Health & Medical,3,done,weight,fontawesome-free concept
+wheelchair,Health & Medical,3,done,,fontawesome-free concept
+x-ray,Health & Medical,3,done,,fontawesome-free concept
+air-vent,Home & Living,2,done,,modern-set concept
+bathtub,Home & Living,2,done,bath,fontawesome-free concept
+bed,Home & Living,2,done,,fontawesome-free concept
+broom,Home & Living,2,done,,fontawesome-free concept
+chair,Home & Living,2,done,,fontawesome-free concept
+couch,Home & Living,2,done,,fontawesome-free concept
+door-closed,Home & Living,2,done,,fontawesome-free concept
+door-open,Home & Living,2,done,,fontawesome-free concept
+elevator,Home & Living,2,done,,fontawesome-free concept
+fan,Home & Living,2,done,,fontawesome-free concept
+faucet,Home & Living,2,done,,fontawesome-free concept
+faucet-drip,Home & Living,2,done,,fontawesome-free concept
+gem,Home & Living,2,done,,fontawesome-free concept
+gem-slash,Home & Living,2,done,,modern-set concept
+hard-hat,Home & Living,2,done,hat-hard helmet-safety,fontawesome-free concept
+hat-cowboy,Home & Living,2,done,,fontawesome-free concept
+hat-cowboy-side,Home & Living,2,done,,fontawesome-free concept
+hat-wizard,Home & Living,2,done,,fontawesome-free concept
+house,Home & Living,2,done,home home-alt home-lg-alt,fontawesome-free concept
+house-chimney,Home & Living,2,done,home-lg,fontawesome-free concept
+house-chimney-crack,Home & Living,2,done,house-damage,fontawesome-free concept
+house-chimney-medical,Home & Living,2,done,clinic-medical,fontawesome-free concept
+house-chimney-user,Home & Living,2,done,,fontawesome-free concept
+house-chimney-window,Home & Living,2,done,,fontawesome-free concept
+house-circle-check,Home & Living,2,done,,fontawesome-free concept
+house-circle-exclamation,Home & Living,2,done,,fontawesome-free concept
+house-circle-xmark,Home & Living,2,done,,fontawesome-free concept
+house-crack,Home & Living,2,done,,fontawesome-free concept
+house-fire,Home & Living,2,done,,fontawesome-free concept
+house-flag,Home & Living,2,done,,fontawesome-free concept
+house-flood-water,Home & Living,2,done,,fontawesome-free concept
+house-flood-water-circle-arrow-right,Home & Living,2,done,,fontawesome-free concept
+house-heart,Home & Living,2,done,,modern-set concept
+house-laptop,Home & Living,2,done,laptop-house,fontawesome-free concept
+house-lock,Home & Living,2,done,,fontawesome-free concept
+house-medical,Home & Living,2,done,,fontawesome-free concept
+house-medical-circle-check,Home & Living,2,done,,fontawesome-free concept
+house-medical-circle-exclamation,Home & Living,2,done,,fontawesome-free concept
+house-medical-circle-xmark,Home & Living,2,done,,fontawesome-free concept
+house-medical-flag,Home & Living,2,done,,fontawesome-free concept
+house-plus,Home & Living,2,done,,modern-set concept
+house-signal,Home & Living,2,done,,fontawesome-free concept
+house-tsunami,Home & Living,2,done,,fontawesome-free concept
+house-user,Home & Living,2,done,home-user,fontawesome-free concept
+house-wifi,Home & Living,2,done,,modern-set concept
+lamp,Home & Living,2,done,,modern-set concept
+lamp-desk,Home & Living,2,done,,modern-set concept
+life-ring,Home & Living,2,done,,fontawesome-free concept
+lightbulb,Home & Living,2,done,,fontawesome-free concept
+mattress-pillow,Home & Living,2,done,,fontawesome-free concept
+microwave,Home & Living,2,done,,modern-set concept
+mitten,Home & Living,2,done,,fontawesome-free concept
+oven,Home & Living,2,done,,modern-set concept
+pump-soap,Home & Living,2,done,,fontawesome-free concept
+quidditch-broom-ball,Home & Living,2,done,broom-ball quidditch,fontawesome-free concept
+recycle,Home & Living,2,done,,fontawesome-free concept
+refrigerator,Home & Living,2,done,,modern-set concept
+restroom,Home & Living,2,done,,fontawesome-free concept
+ring,Home & Living,2,done,,fontawesome-free concept
+rug,Home & Living,2,done,,fontawesome-free concept
+shower,Home & Living,2,done,,fontawesome-free concept
+sink,Home & Living,2,done,,fontawesome-free concept
+soap,Home & Living,2,done,,fontawesome-free concept
+socks,Home & Living,2,done,,fontawesome-free concept
+sofa,Home & Living,2,done,,modern-set concept
+stairs,Home & Living,2,done,,fontawesome-free concept
+t-shirt,Home & Living,2,done,shirt tshirt,fontawesome-free concept
+thermostat,Home & Living,2,done,,modern-set concept
+toilet,Home & Living,2,done,,fontawesome-free concept
+toilet-paper-blank,Home & Living,2,done,toilet-paper toilet-paper-alt,fontawesome-free concept
+toilet-paper-slash,Home & Living,2,done,,fontawesome-free concept
+toilet-portable,Home & Living,2,done,,fontawesome-free concept
+toilets-portable,Home & Living,2,done,,fontawesome-free concept
+trash,Home & Living,2,done,,fontawesome-free concept
+trash-arrow-up,Home & Living,2,done,trash-restore,fontawesome-free concept
+trash-can,Home & Living,2,done,trash-alt,fontawesome-free concept
+trash-can-arrow-up,Home & Living,2,done,trash-restore-alt,fontawesome-free concept
+umbrella-beach,Home & Living,2,done,,fontawesome-free concept
+vest,Home & Living,2,done,,fontawesome-free concept
+vest-patches,Home & Living,2,done,,fontawesome-free concept
+washing-machine,Home & Living,2,done,,modern-set concept
+window-maximize,Home & Living,2,done,,fontawesome-free concept
+window-minimize,Home & Living,2,done,,fontawesome-free concept
+window-restore,Home & Living,2,done,,fontawesome-free concept
+person-shelter,Home & Living,3,done,,fontawesome-free concept
+app-window,Interface,1,done,,modern-set concept
+arrow-pointer,Interface,1,done,mouse-pointer,fontawesome-free concept
+bars,Interface,1,done,navicon,fontawesome-free concept
+bars-progress,Interface,1,done,tasks-alt,fontawesome-free concept
+bars-staggered,Interface,1,done,reorder stream,fontawesome-free concept
+bookmark,Interface,1,done,,fontawesome-free concept
+bookmark-check,Interface,1,done,,modern-set concept
+bookmark-minus,Interface,1,done,,modern-set concept
+bookmark-plus,Interface,1,done,,modern-set concept
+bookmark-slash,Interface,1,done,,modern-set concept
+border-all,Interface,1,done,,fontawesome-free concept
+border-none,Interface,1,done,,fontawesome-free concept
+columns-2,Interface,1,done,,modern-set concept
+columns-3,Interface,1,done,,modern-set concept
+command,Interface,1,done,,modern-set concept
+computer-mouse,Interface,1,done,mouse,fontawesome-free concept
+crosshairs,Interface,1,done,,fontawesome-free concept
+download,Interface,1,done,,fontawesome-free concept
+ellipsis,Interface,1,done,ellipsis-h,fontawesome-free concept
+ellipsis-vertical,Interface,1,done,ellipsis-v,fontawesome-free concept
+enter-key,Interface,1,done,,modern-set concept
+escape-key,Interface,1,done,,modern-set concept
+eye,Interface,1,done,,fontawesome-free concept
+eye-slash,Interface,1,done,,fontawesome-free concept
+filter,Interface,1,done,,fontawesome-free concept
+gear,Interface,1,done,cog,fontawesome-free concept
+gears,Interface,1,done,cogs,fontawesome-free concept
+grip-horizontal,Interface,1,done,grid-horizontal grip,fontawesome-free concept
+grip-lines,Interface,1,done,,fontawesome-free concept
+grip-vertical,Interface,1,done,grid-vertical,fontawesome-free concept
+heart,Interface,1,done,,fontawesome-free concept
+heart-crack,Interface,1,done,heart-broken,fontawesome-free concept
+heart-minus,Interface,1,done,,modern-set concept
+heart-plus,Interface,1,done,,modern-set concept
+heart-slash,Interface,1,done,,modern-set concept
+kanban,Interface,1,done,,modern-set concept
+layout-dashboard,Interface,1,done,,modern-set concept
+layout-grid,Interface,1,done,,modern-set concept
+layout-list,Interface,1,done,,modern-set concept
+link,Interface,1,done,chain,fontawesome-free concept
+link-plus,Interface,1,done,,modern-set concept
+link-slash,Interface,1,done,chain-broken chain-slash unlink,fontawesome-free concept
+magnifying-glass,Interface,1,done,search,fontawesome-free concept
+menu-fold,Interface,1,done,,modern-set concept
+menu-unfold,Interface,1,done,,modern-set concept
+minus,Interface,1,done,subtract,fontawesome-free concept
+option-key,Interface,1,done,,modern-set concept
+pager,Interface,1,done,,fontawesome-free concept
+panel-bottom,Interface,1,done,,modern-set concept
+panel-left,Interface,1,done,,modern-set concept
+panel-right,Interface,1,done,,modern-set concept
+panel-top,Interface,1,done,,modern-set concept
+plus,Interface,1,done,add,fontawesome-free concept
+power-off,Interface,1,done,,fontawesome-free concept
+rows-2,Interface,1,done,,modern-set concept
+rows-3,Interface,1,done,,modern-set concept
+shift-key,Interface,1,done,,modern-set concept
+shuttle-space,Interface,1,done,space-shuttle,fontawesome-free concept
+sidebar,Interface,1,done,,modern-set concept
+sliders,Interface,1,done,sliders-h,fontawesome-free concept
+solar-panel,Interface,1,done,,fontawesome-free concept
+space-key,Interface,1,done,,modern-set concept
+split-view,Interface,1,done,,modern-set concept
+tab-key,Interface,1,done,,modern-set concept
+table-cells,Interface,1,done,th,fontawesome-free concept
+table-list,Interface,1,done,th-list,fontawesome-free concept
+thumbs-down,Interface,1,done,,fontawesome-free concept
+thumbs-up,Interface,1,done,,fontawesome-free concept
+thumbtack,Interface,1,done,thumb-tack,fontawesome-free concept
+thumbtack-slash,Interface,1,done,thumb-tack-slash,fontawesome-free concept
+toggle-off,Interface,1,done,,fontawesome-free concept
+toggle-on,Interface,1,done,,fontawesome-free concept
+upload,Interface,1,done,,fontawesome-free concept
+border-top-left,Interface,2,done,border-style,fontawesome-free concept
+filter-circle-dollar,Interface,2,done,funnel-dollar,fontawesome-free concept
+filter-circle-xmark,Interface,2,done,,fontawesome-free concept
+grip-lines-vertical,Interface,2,done,,fontawesome-free concept
+heart-circle-bolt,Interface,2,done,,fontawesome-free concept
+heart-circle-check,Interface,2,done,,fontawesome-free concept
+heart-circle-exclamation,Interface,2,done,,fontawesome-free concept
+heart-circle-minus,Interface,2,done,,fontawesome-free concept
+heart-circle-plus,Interface,2,done,,fontawesome-free concept
+heart-circle-xmark,Interface,2,done,,fontawesome-free concept
+heart-music-camera-bolt,Interface,2,done,icons,fontawesome-free concept
+magnifying-glass-arrow-right,Interface,2,done,,fontawesome-free concept
+magnifying-glass-chart,Interface,2,done,,fontawesome-free concept
+magnifying-glass-dollar,Interface,2,done,search-dollar,fontawesome-free concept
+magnifying-glass-location,Interface,2,done,search-location,fontawesome-free concept
+magnifying-glass-minus,Interface,2,done,search-minus,fontawesome-free concept
+magnifying-glass-plus,Interface,2,done,search-plus,fontawesome-free concept
+table-cells-column-lock,Interface,2,done,,fontawesome-free concept
+table-cells-large,Interface,2,done,th-large,fontawesome-free concept
+table-cells-row-lock,Interface,2,done,,fontawesome-free concept
+table-cells-row-unlock,Interface,2,done,,fontawesome-free concept
+hand-pointer,Interface,3,done,,fontawesome-free concept
+0,Letters & Numbers,2,done,,fontawesome-free concept
+1,Letters & Numbers,2,done,,fontawesome-free concept
+2,Letters & Numbers,2,done,,fontawesome-free concept
+3,Letters & Numbers,2,done,,fontawesome-free concept
+4,Letters & Numbers,2,done,,fontawesome-free concept
+5,Letters & Numbers,2,done,,fontawesome-free concept
+6,Letters & Numbers,2,done,,fontawesome-free concept
+7,Letters & Numbers,2,done,,fontawesome-free concept
+8,Letters & Numbers,2,done,,fontawesome-free concept
+9,Letters & Numbers,2,done,,fontawesome-free concept
+a,Letters & Numbers,2,done,,fontawesome-free concept
+b,Letters & Numbers,2,done,,fontawesome-free concept
+c,Letters & Numbers,2,done,,fontawesome-free concept
+d,Letters & Numbers,2,done,,fontawesome-free concept
+e,Letters & Numbers,2,done,,fontawesome-free concept
+f,Letters & Numbers,2,done,,fontawesome-free concept
+g,Letters & Numbers,2,done,,fontawesome-free concept
+h,Letters & Numbers,2,done,,fontawesome-free concept
+i,Letters & Numbers,2,done,,fontawesome-free concept
+j,Letters & Numbers,2,done,,fontawesome-free concept
+k,Letters & Numbers,2,done,,fontawesome-free concept
+l,Letters & Numbers,2,done,,fontawesome-free concept
+m,Letters & Numbers,2,done,,fontawesome-free concept
+n,Letters & Numbers,2,done,,fontawesome-free concept
+o,Letters & Numbers,2,done,,fontawesome-free concept
+p,Letters & Numbers,2,done,,fontawesome-free concept
+q,Letters & Numbers,2,done,,fontawesome-free concept
+r,Letters & Numbers,2,done,,fontawesome-free concept
+s,Letters & Numbers,2,done,,fontawesome-free concept
+t,Letters & Numbers,2,done,,fontawesome-free concept
+u,Letters & Numbers,2,done,,fontawesome-free concept
+v,Letters & Numbers,2,done,,fontawesome-free concept
+w,Letters & Numbers,2,done,,fontawesome-free concept
+x,Letters & Numbers,2,done,,fontawesome-free concept
+y,Letters & Numbers,2,done,,fontawesome-free concept
+z,Letters & Numbers,2,done,,fontawesome-free concept
+anchor,Maps & Travel,2,done,,fontawesome-free concept
+anchor-circle-check,Maps & Travel,2,done,,fontawesome-free concept
+anchor-circle-exclamation,Maps & Travel,2,done,,fontawesome-free concept
+anchor-circle-xmark,Maps & Travel,2,done,,fontawesome-free concept
+anchor-lock,Maps & Travel,2,done,,fontawesome-free concept
+archway,Maps & Travel,2,done,,fontawesome-free concept
+bed-pulse,Maps & Travel,2,done,procedures,fontawesome-free concept
+bicycle,Maps & Travel,2,done,,fontawesome-free concept
+bridge,Maps & Travel,2,done,,fontawesome-free concept
+bridge-circle-check,Maps & Travel,2,done,,fontawesome-free concept
+bridge-circle-exclamation,Maps & Travel,2,done,,fontawesome-free concept
+bridge-circle-xmark,Maps & Travel,2,done,,fontawesome-free concept
+bridge-lock,Maps & Travel,2,done,,fontawesome-free concept
+bridge-water,Maps & Travel,2,done,,fontawesome-free concept
+bus,Maps & Travel,2,done,,fontawesome-free concept
+bus-side,Maps & Travel,2,done,,fontawesome-free concept
+bus-simple,Maps & Travel,2,done,bus-alt,fontawesome-free concept
+cable-car,Maps & Travel,2,done,tram,fontawesome-free concept
+campground,Maps & Travel,2,done,,fontawesome-free concept
+car,Maps & Travel,2,done,automobile,fontawesome-free concept
+car-burst,Maps & Travel,2,done,car-crash,fontawesome-free concept
+car-on,Maps & Travel,2,done,,fontawesome-free concept
+car-rear,Maps & Travel,2,done,car-alt,fontawesome-free concept
+car-side,Maps & Travel,2,done,,fontawesome-free concept
+car-tunnel,Maps & Travel,2,done,,fontawesome-free concept
+caravan,Maps & Travel,2,done,,fontawesome-free concept
+charging-station,Maps & Travel,2,done,,fontawesome-free concept
+compass,Maps & Travel,2,done,,fontawesome-free concept
+compass-rose,Maps & Travel,2,done,,modern-set concept
+earth-africa,Maps & Travel,2,done,globe-africa,fontawesome-free concept
+earth-americas,Maps & Travel,2,done,earth earth-america globe-americas,fontawesome-free concept
+earth-asia,Maps & Travel,2,done,globe-asia,fontawesome-free concept
+earth-europe,Maps & Travel,2,done,globe-europe,fontawesome-free concept
+earth-oceania,Maps & Travel,2,done,globe-oceania,fontawesome-free concept
+ferry,Maps & Travel,2,done,,fontawesome-free concept
+flag,Maps & Travel,2,done,,fontawesome-free concept
+flag-checkered,Maps & Travel,2,done,,fontawesome-free concept
+flag-usa,Maps & Travel,2,done,,fontawesome-free concept
+gas-pump,Maps & Travel,2,done,,fontawesome-free concept
+globe,Maps & Travel,2,done,,fontawesome-free concept
+globe-lock,Maps & Travel,2,done,,modern-set concept
+globe-pin,Maps & Travel,2,done,,modern-set concept
+helicopter,Maps & Travel,2,done,,fontawesome-free concept
+helicopter-symbol,Maps & Travel,2,done,,fontawesome-free concept
+hotel,Maps & Travel,2,done,,fontawesome-free concept
+location-arrow,Maps & Travel,2,done,,fontawesome-free concept
+location-crosshairs,Maps & Travel,2,done,location,fontawesome-free concept
+location-dot,Maps & Travel,2,done,map-marker-alt,fontawesome-free concept
+location-pin,Maps & Travel,2,done,map-marker,fontawesome-free concept
+location-pin-lock,Maps & Travel,2,done,,fontawesome-free concept
+map,Maps & Travel,2,done,,fontawesome-free concept
+map-location,Maps & Travel,2,done,map-marked,fontawesome-free concept
+map-location-dot,Maps & Travel,2,done,map-marked-alt,fontawesome-free concept
+map-pin,Maps & Travel,2,done,,fontawesome-free concept
+map-pin-check,Maps & Travel,2,done,,modern-set concept
+map-pin-plus,Maps & Travel,2,done,,modern-set concept
+map-pin-slash,Maps & Travel,2,done,,modern-set concept
+milestone,Maps & Travel,2,done,,modern-set concept
+monument,Maps & Travel,2,done,,fontawesome-free concept
+motorcycle,Maps & Travel,2,done,,fontawesome-free concept
+mountain,Maps & Travel,2,done,,fontawesome-free concept
+mountain-city,Maps & Travel,2,done,,fontawesome-free concept
+mountain-sun,Maps & Travel,2,done,,fontawesome-free concept
+passport,Maps & Travel,2,done,,fontawesome-free concept
+place-of-worship,Maps & Travel,2,done,,fontawesome-free concept
+plane,Maps & Travel,2,done,,fontawesome-free concept
+plane-arrival,Maps & Travel,2,done,,fontawesome-free concept
+plane-circle-check,Maps & Travel,2,done,,fontawesome-free concept
+plane-circle-exclamation,Maps & Travel,2,done,,fontawesome-free concept
+plane-circle-xmark,Maps & Travel,2,done,,fontawesome-free concept
+plane-departure,Maps & Travel,2,done,,fontawesome-free concept
+plane-lock,Maps & Travel,2,done,,fontawesome-free concept
+plane-slash,Maps & Travel,2,done,,fontawesome-free concept
+plane-up,Maps & Travel,2,done,,fontawesome-free concept
+road,Maps & Travel,2,done,,fontawesome-free concept
+road-barrier,Maps & Travel,2,done,,fontawesome-free concept
+road-bridge,Maps & Travel,2,done,,fontawesome-free concept
+road-circle-check,Maps & Travel,2,done,,fontawesome-free concept
+road-circle-exclamation,Maps & Travel,2,done,,fontawesome-free concept
+road-circle-xmark,Maps & Travel,2,done,,fontawesome-free concept
+road-lock,Maps & Travel,2,done,,fontawesome-free concept
+road-spikes,Maps & Travel,2,done,,fontawesome-free concept
+rocket,Maps & Travel,2,done,,fontawesome-free concept
+route,Maps & Travel,2,done,,fontawesome-free concept
+sailboat,Maps & Travel,2,done,,fontawesome-free concept
+scooter,Maps & Travel,2,done,,modern-set concept
+ship,Maps & Travel,2,done,,fontawesome-free concept
+shuttle-van,Maps & Travel,2,done,van-shuttle,fontawesome-free concept
+signs-post,Maps & Travel,2,done,map-signs,fontawesome-free concept
+square-parking,Maps & Travel,2,done,parking,fontawesome-free concept
+suitcase,Maps & Travel,2,done,,fontawesome-free concept
+suitcase-medical,Maps & Travel,2,done,medkit,fontawesome-free concept
+suitcase-rolling,Maps & Travel,2,done,,fontawesome-free concept
+taxi,Maps & Travel,2,done,cab,fontawesome-free concept
+tent,Maps & Travel,2,done,,fontawesome-free concept
+tent-arrow-down-to-line,Maps & Travel,2,done,,fontawesome-free concept
+tent-arrow-left-right,Maps & Travel,2,done,,fontawesome-free concept
+tent-arrow-turn-left,Maps & Travel,2,done,,fontawesome-free concept
+tent-arrows-down,Maps & Travel,2,done,,fontawesome-free concept
+traffic-light,Maps & Travel,2,done,,fontawesome-free concept
+train,Maps & Travel,2,done,,fontawesome-free concept
+train-subway,Maps & Travel,2,done,subway,fontawesome-free concept
+train-tram,Maps & Travel,2,done,,fontawesome-free concept
+tree,Maps & Travel,2,done,,fontawesome-free concept
+tree-city,Maps & Travel,2,done,,fontawesome-free concept
+trees,Maps & Travel,2,done,,modern-set concept
+truck-pickup,Maps & Travel,2,done,,fontawesome-free concept
+church,Maps & Travel,3,done,,fontawesome-free concept
+gopuram,Maps & Travel,3,done,,fontawesome-free concept
+kaaba,Maps & Travel,3,done,,fontawesome-free concept
+mosque,Maps & Travel,3,done,,fontawesome-free concept
+synagogue,Maps & Travel,3,done,,fontawesome-free concept
+torii-gate,Maps & Travel,3,done,,fontawesome-free concept
+vihara,Maps & Travel,3,done,,fontawesome-free concept
+aperture,Media,1,done,,modern-set concept
+audio-waveform,Media,1,done,,modern-set concept
+backward,Media,1,done,,fontawesome-free concept
+backward-fast,Media,1,done,fast-backward,fontawesome-free concept
+backward-step,Media,1,done,step-backward,fontawesome-free concept
+camera,Media,1,done,camera-alt,fontawesome-free concept
+camera-retro,Media,1,done,,fontawesome-free concept
+camera-rotate,Media,1,done,,fontawesome-free concept
+camera-slash,Media,1,done,,modern-set concept
+cassette-tape,Media,1,done,,modern-set concept
+circle-pause,Media,1,done,pause-circle,fontawesome-free concept
+circle-play,Media,1,done,play-circle,fontawesome-free concept
+circle-stop,Media,1,done,stop-circle,fontawesome-free concept
+clapperboard,Media,1,done,,fontawesome-free concept
+closed-captioning,Media,1,done,,fontawesome-free concept
+compact-disc,Media,1,done,,fontawesome-free concept
+drum,Media,1,done,,fontawesome-free concept
+drum-steelpan,Media,1,done,,fontawesome-free concept
+fast-forward,Media,1,done,forward-fast,fontawesome-free concept
+film-simple,Media,1,done,film film-alt,fontawesome-free concept
+film-slash,Media,1,done,,modern-set concept
+focus,Media,1,done,,modern-set concept
+forward,Media,1,done,,fontawesome-free concept
+forward-step,Media,1,done,step-forward,fontawesome-free concept
+guitar,Media,1,done,,fontawesome-free concept
+image,Media,1,done,,fontawesome-free concept
+image-check,Media,1,done,,modern-set concept
+image-minus,Media,1,done,,modern-set concept
+image-plus,Media,1,done,,modern-set concept
+image-portrait,Media,1,done,portrait,fontawesome-free concept
+image-slash,Media,1,done,,modern-set concept
+images,Media,1,done,,fontawesome-free concept
+microphone,Media,1,done,,fontawesome-free concept
+microphone-lines,Media,1,done,microphone-alt,fontawesome-free concept
+microphone-slash,Media,1,done,,fontawesome-free concept
+music,Media,1,done,,fontawesome-free concept
+music-slash,Media,1,done,,modern-set concept
+pause,Media,1,done,,fontawesome-free concept
+photo-video,Media,1,done,photo-film,fontawesome-free concept
+play,Media,1,done,,fontawesome-free concept
+playlist,Media,1,done,,modern-set concept
+projector,Media,1,done,,modern-set concept
+radio,Media,1,done,,fontawesome-free concept
+record-vinyl,Media,1,done,,fontawesome-free concept
+speaker,Media,1,done,,modern-set concept
+stop,Media,1,done,,library original
+video,Media,1,done,video-camera,fontawesome-free concept
+video-plus,Media,1,done,,modern-set concept
+video-slash,Media,1,done,,fontawesome-free concept
+volume-high,Media,1,done,volume-up,fontawesome-free concept
+volume-low,Media,1,done,volume-down,fontawesome-free concept
+volume-medium,Media,1,done,volume,fontawesome-free concept
+volume-off,Media,1,done,,fontawesome-free concept
+volume-xmark,Media,1,done,volume-mute volume-times,fontawesome-free concept
+closed-captioning-slash,Media,2,done,,fontawesome-free concept
+microphone-lines-slash,Media,2,done,microphone-alt-slash,fontawesome-free concept
+volume-control-phone,Media,2,done,phone-volume,fontawesome-free concept
+atom,Objects & Misc,2,done,,fontawesome-free concept
+balloon,Objects & Misc,2,done,,modern-set concept
+binoculars,Objects & Misc,2,done,,fontawesome-free concept
+blog,Objects & Misc,2,done,,fontawesome-free concept
+bomb,Objects & Misc,2,done,,fontawesome-free concept
+bong,Objects & Misc,2,done,,fontawesome-free concept
+boxes-packing,Objects & Misc,2,done,,fontawesome-free concept
+cable,Objects & Misc,2,done,,modern-set concept
+cannabis,Objects & Misc,2,done,,fontawesome-free concept
+certificate,Objects & Misc,2,done,,fontawesome-free concept
+circle-notch,Objects & Misc,2,done,,fontawesome-free concept
+circle-radiation,Objects & Misc,2,done,radiation-alt,fontawesome-free concept
+crown,Objects & Misc,2,done,,fontawesome-free concept
+delivery-return,Objects & Misc,2,done,,modern-set concept
+digital-tachograph,Objects & Misc,2,done,tachograph-digital,fontawesome-free concept
+dungeon,Objects & Misc,2,done,,fontawesome-free concept
+explosion,Objects & Misc,2,done,,fontawesome-free concept
+flask,Objects & Misc,2,done,,fontawesome-free concept
+gifts,Objects & Misc,2,done,,fontawesome-free concept
+glass-cheers,Objects & Misc,2,done,champagne-glasses,fontawesome-free concept
+greater-than-equal,Objects & Misc,2,done,,fontawesome-free concept
+gun,Objects & Misc,2,done,,fontawesome-free concept
+helmet-un,Objects & Misc,2,done,,fontawesome-free concept
+holly-berry,Objects & Misc,2,done,,fontawesome-free concept
+igloo,Objects & Misc,2,done,,fontawesome-free concept
+joint,Objects & Misc,2,done,,fontawesome-free concept
+jug-detergent,Objects & Misc,2,done,,fontawesome-free concept
+land-mine-on,Objects & Misc,2,done,,fontawesome-free concept
+less-than-equal,Objects & Misc,2,done,,fontawesome-free concept
+life-buoy,Objects & Misc,2,done,,modern-set concept
+lines-leaning,Objects & Misc,2,done,,fontawesome-free concept
+panorama,Objects & Misc,2,done,,fontawesome-free concept
+party-popper,Objects & Misc,2,done,,modern-set concept
+picture-in-picture,Objects & Misc,2,done,,fontawesome-free concept
+poo,Objects & Misc,2,done,,fontawesome-free concept
+poo-storm,Objects & Misc,2,done,poo-bolt,fontawesome-free concept
+poop,Objects & Misc,2,done,,fontawesome-free concept
+ribbon,Objects & Misc,2,done,,fontawesome-free concept
+scroll,Objects & Misc,2,done,,fontawesome-free concept
+scroll-torah,Objects & Misc,2,done,torah,fontawesome-free concept
+shoe-prints,Objects & Misc,2,done,,fontawesome-free concept
+skull,Objects & Misc,2,done,,fontawesome-free concept
+skull-crossbones,Objects & Misc,2,done,,fontawesome-free concept
+sleigh,Objects & Misc,2,done,,fontawesome-free concept
+smoking,Objects & Misc,2,done,,fontawesome-free concept
+spa,Objects & Misc,2,done,,fontawesome-free concept
+spray-can,Objects & Misc,2,done,,fontawesome-free concept
+square-binary,Objects & Misc,2,done,,fontawesome-free concept
+square-full,Objects & Misc,2,done,,fontawesome-free concept
+square-h,Objects & Misc,2,done,h-square,fontawesome-free concept
+square-nfi,Objects & Misc,2,done,,fontawesome-free concept
+square-poll-horizontal,Objects & Misc,2,done,poll-h,fontawesome-free concept
+square-poll-vertical,Objects & Misc,2,done,poll,fontawesome-free concept
+staff-aesculapius,Objects & Misc,2,done,rod-asclepius rod-snake staff-snake,fontawesome-free concept
+street-view,Objects & Misc,2,done,,fontawesome-free concept
+stroopwafel,Objects & Misc,2,done,,fontawesome-free concept
+tents,Objects & Misc,2,done,,fontawesome-free concept
+trailer,Objects & Misc,2,done,,fontawesome-free concept
+tty,Objects & Misc,2,done,teletype,fontawesome-free concept
+vr-cardboard,Objects & Misc,2,done,,fontawesome-free concept
+xmarks-lines,Objects & Misc,2,done,,fontawesome-free concept
+handcuffs,Objects & Misc,3,done,,fontawesome-free concept
+jet-fighter,Objects & Misc,3,done,fighter-jet,fontawesome-free concept
+masks-theater,Objects & Misc,3,done,theater-masks,fontawesome-free concept
+mound,Objects & Misc,3,done,,fontawesome-free concept
+spaghetti-monster-flying,Objects & Misc,3,done,pastafarianism,fontawesome-free concept
+fingerprint,Security,1,done,,fontawesome-free concept
+key,Security,1,done,,fontawesome-free concept
+lock,Security,1,done,,fontawesome-free concept
+lock-keyhole,Security,1,done,,modern-set concept
+lock-open,Security,1,done,,fontawesome-free concept
+mask,Security,1,done,,fontawesome-free concept
+mask-ventilator,Security,1,done,,fontawesome-free concept
+otp-code,Security,1,done,,modern-set concept
+passkey,Security,1,done,,modern-set concept
+shield,Security,1,done,shield-blank,fontawesome-free concept
+shield-alert,Security,1,done,,modern-set concept
+shield-cat,Security,1,done,,fontawesome-free concept
+shield-check,Security,1,done,,library original
+shield-dog,Security,1,done,,fontawesome-free concept
+shield-halved,Security,1,done,shield-alt,fontawesome-free concept
+shield-heart,Security,1,done,,fontawesome-free concept
+shield-plus,Security,1,done,,modern-set concept
+shield-question,Security,1,done,,modern-set concept
+shield-slash,Security,1,done,,modern-set concept
+shield-sword,Security,1,done,,modern-set concept
+shield-virus,Security,1,done,,fontawesome-free concept
+shield-xmark,Security,1,done,,modern-set concept
+two-factor,Security,1,done,,modern-set concept
+unlock,Security,1,done,,fontawesome-free concept
+unlock-keyhole,Security,1,done,unlock-alt,fontawesome-free concept
+user-secret,Security,1,done,,fontawesome-free concept
+lock-open-keyhole,Security,2,done,,modern-set concept
+face-id,Security,3,done,,modern-set concept
+mask-face,Security,3,done,,fontawesome-free concept
+scan-face,Security,3,done,,modern-set concept
+award,Sports & Games,3,done,,fontawesome-free concept
+baseball-ball,Sports & Games,3,done,baseball,fontawesome-free concept
+baseball-bat-ball,Sports & Games,3,done,,fontawesome-free concept
+basketball-ball,Sports & Games,3,done,basketball,fontawesome-free concept
+bowling-ball,Sports & Games,3,done,,fontawesome-free concept
+boxing-glove,Sports & Games,3,done,,modern-set concept
+bullseye,Sports & Games,3,done,,fontawesome-free concept
+chess,Sports & Games,3,done,,fontawesome-free concept
+chess-bishop,Sports & Games,3,done,,fontawesome-free concept
+chess-board,Sports & Games,3,done,,fontawesome-free concept
+chess-king,Sports & Games,3,done,,fontawesome-free concept
+chess-knight,Sports & Games,3,done,,fontawesome-free concept
+chess-pawn,Sports & Games,3,done,,fontawesome-free concept
+chess-queen,Sports & Games,3,done,,fontawesome-free concept
+chess-rook,Sports & Games,3,done,,fontawesome-free concept
+dart,Sports & Games,3,done,,modern-set concept
+dice,Sports & Games,3,done,,fontawesome-free concept
+dice-d20,Sports & Games,3,done,,fontawesome-free concept
+dice-d6,Sports & Games,3,done,,fontawesome-free concept
+dice-five,Sports & Games,3,done,,fontawesome-free concept
+dice-four,Sports & Games,3,done,,fontawesome-free concept
+dice-one,Sports & Games,3,done,,fontawesome-free concept
+dice-six,Sports & Games,3,done,,fontawesome-free concept
+dice-three,Sports & Games,3,done,,fontawesome-free concept
+dice-two,Sports & Games,3,done,,fontawesome-free concept
+dumbbell,Sports & Games,3,done,,fontawesome-free concept
+football-ball,Sports & Games,3,done,football,fontawesome-free concept
+futbol-ball,Sports & Games,3,done,futbol soccer-ball,fontawesome-free concept
+ghost,Sports & Games,3,done,,fontawesome-free concept
+golf-ball-tee,Sports & Games,3,done,golf-ball,fontawesome-free concept
+hockey-puck,Sports & Games,3,done,,fontawesome-free concept
+medal,Sports & Games,3,done,,fontawesome-free concept
+person-biking,Sports & Games,3,done,biking,fontawesome-free concept
+person-running,Sports & Games,3,done,running,fontawesome-free concept
+person-skiing,Sports & Games,3,done,skiing,fontawesome-free concept
+person-skiing-nordic,Sports & Games,3,done,skiing-nordic,fontawesome-free concept
+person-snowboarding,Sports & Games,3,done,snowboarding,fontawesome-free concept
+person-swimming,Sports & Games,3,done,swimmer,fontawesome-free concept
+playing-cards,Sports & Games,3,done,,modern-set concept
+racket,Sports & Games,3,done,,modern-set concept
+skateboard,Sports & Games,3,done,,modern-set concept
+ski,Sports & Games,3,done,,modern-set concept
+surfboard,Sports & Games,3,done,,modern-set concept
+sword,Sports & Games,3,done,,modern-set concept
+table-tennis-paddle-ball,Sports & Games,3,done,ping-pong-paddle-ball table-tennis,fontawesome-free concept
+target-arrow,Sports & Games,3,done,,modern-set concept
+tennis-ball,Sports & Games,3,done,,modern-set concept
+trophy,Sports & Games,3,done,,fontawesome-free concept
+volleyball-ball,Sports & Games,3,done,volleyball,fontawesome-free concept
+whistle,Sports & Games,3,done,,modern-set concept
+ankh,Symbols,3,done,,fontawesome-free concept
+aquarius,Symbols,3,done,,fontawesome-free concept
+aries,Symbols,3,done,,fontawesome-free concept
+asterisk,Symbols,3,done,,fontawesome-free concept
+at,Symbols,3,done,,fontawesome-free concept
+biohazard,Symbols,3,done,,fontawesome-free concept
+cancer,Symbols,3,done,,fontawesome-free concept
+capricorn,Symbols,3,done,,fontawesome-free concept
+copyright,Symbols,3,done,,fontawesome-free concept
+cross,Symbols,3,done,,fontawesome-free concept
+dharmachakra,Symbols,3,done,,fontawesome-free concept
+divide,Symbols,3,done,,fontawesome-free concept
+equals,Symbols,3,done,,fontawesome-free concept
+gemini,Symbols,3,done,,fontawesome-free concept
+genderless,Symbols,3,done,,fontawesome-free concept
+greater-than,Symbols,3,done,,fontawesome-free concept
+hamsa,Symbols,3,done,,fontawesome-free concept
+hanukiah,Symbols,3,done,,fontawesome-free concept
+hashtag,Symbols,3,done,,fontawesome-free concept
+haykal,Symbols,3,done,bahai,fontawesome-free concept
+infinity,Symbols,3,done,,fontawesome-free concept
+khanda,Symbols,3,done,,fontawesome-free concept
+leo,Symbols,3,done,,fontawesome-free concept
+less-than,Symbols,3,done,,fontawesome-free concept
+libra,Symbols,3,done,,fontawesome-free concept
+mars,Symbols,3,done,,fontawesome-free concept
+mars-and-venus,Symbols,3,done,,fontawesome-free concept
+mars-and-venus-burst,Symbols,3,done,,fontawesome-free concept
+mars-double,Symbols,3,done,,fontawesome-free concept
+mars-stroke,Symbols,3,done,,fontawesome-free concept
+mars-stroke-right,Symbols,3,done,mars-stroke-h,fontawesome-free concept
+mars-stroke-up,Symbols,3,done,mars-stroke-v,fontawesome-free concept
+menorah,Symbols,3,done,,fontawesome-free concept
+mercury,Symbols,3,done,,fontawesome-free concept
+neuter,Symbols,3,done,,fontawesome-free concept
+non-binary,Symbols,3,done,,fontawesome-free concept
+not-equal,Symbols,3,done,,fontawesome-free concept
+om,Symbols,3,done,,fontawesome-free concept
+peace,Symbols,3,done,,fontawesome-free concept
+percent,Symbols,3,done,percentage,fontawesome-free concept
+percent-circle,Symbols,3,done,,modern-set concept
+pisces,Symbols,3,done,,fontawesome-free concept
+plus-minus,Symbols,3,done,,fontawesome-free concept
+radiation,Symbols,3,done,,fontawesome-free concept
+registered,Symbols,3,done,,fontawesome-free concept
+sagittarius,Symbols,3,done,,fontawesome-free concept
+scorpio,Symbols,3,done,,fontawesome-free concept
+section,Symbols,3,done,,fontawesome-free concept
+square-root-variable,Symbols,3,done,square-root-alt,fontawesome-free concept
+star-and-crescent,Symbols,3,done,,fontawesome-free concept
+star-of-david,Symbols,3,done,,fontawesome-free concept
+taurus,Symbols,3,done,,fontawesome-free concept
+trademark,Symbols,3,done,,fontawesome-free concept
+transgender,Symbols,3,done,transgender-alt,fontawesome-free concept
+venus,Symbols,3,done,,fontawesome-free concept
+venus-double,Symbols,3,done,,fontawesome-free concept
+venus-mars,Symbols,3,done,,fontawesome-free concept
+virgo,Symbols,3,done,,fontawesome-free concept
+yin-yang,Symbols,3,done,,fontawesome-free concept
+align-center,Text & Editing,1,done,,fontawesome-free concept
+align-justify,Text & Editing,1,done,,fontawesome-free concept
+align-left,Text & Editing,1,done,,fontawesome-free concept
+align-right,Text & Editing,1,done,,fontawesome-free concept
+baseline,Text & Editing,1,done,,modern-set concept
+bold,Text & Editing,1,done,,fontawesome-free concept
+case-sensitive,Text & Editing,1,done,,modern-set concept
+code-block,Text & Editing,1,done,,modern-set concept
+eraser,Text & Editing,1,done,,fontawesome-free concept
+find-replace,Text & Editing,1,done,,modern-set concept
+font,Text & Editing,1,done,,fontawesome-free concept
+heading,Text & Editing,1,done,header,fontawesome-free concept
+heading-1,Text & Editing,1,done,,modern-set concept
+heading-2,Text & Editing,1,done,,modern-set concept
+heading-3,Text & Editing,1,done,,modern-set concept
+heading-4,Text & Editing,1,done,,modern-set concept
+highlighter,Text & Editing,1,done,,fontawesome-free concept
+i-cursor,Text & Editing,1,done,,fontawesome-free concept
+indent,Text & Editing,1,done,,fontawesome-free concept
+italic,Text & Editing,1,done,,fontawesome-free concept
+language,Text & Editing,1,done,,fontawesome-free concept
+letter-spacing,Text & Editing,1,done,,modern-set concept
+line-height,Text & Editing,1,done,,modern-set concept
+list,Text & Editing,1,done,list-squares,fontawesome-free concept
+list-check,Text & Editing,1,done,tasks,fontawesome-free concept
+list-ol,Text & Editing,1,done,list-1-2 list-numeric,fontawesome-free concept
+list-tree,Text & Editing,1,done,,modern-set concept
+list-ul,Text & Editing,1,done,list-dots,fontawesome-free concept
+marker,Text & Editing,1,done,,fontawesome-free concept
+outdent,Text & Editing,1,done,dedent,fontawesome-free concept
+paragraph,Text & Editing,1,done,,fontawesome-free concept
+pen,Text & Editing,1,done,,fontawesome-free concept
+pen-clip,Text & Editing,1,done,pen-alt,fontawesome-free concept
+pen-fancy,Text & Editing,1,done,,fontawesome-free concept
+pen-line,Text & Editing,1,done,,modern-set concept
+pencil,Text & Editing,1,done,pencil-alt,fontawesome-free concept
+pencil-ruler,Text & Editing,1,done,pen-ruler,fontawesome-free concept
+quote-left,Text & Editing,1,done,quote-left-alt,fontawesome-free concept
+quote-right,Text & Editing,1,done,quote-right-alt,fontawesome-free concept
+regex,Text & Editing,1,done,,modern-set concept
+signature,Text & Editing,1,done,,fontawesome-free concept
+spell-check,Text & Editing,1,done,,fontawesome-free concept
+square-pen,Text & Editing,1,done,pen-square pencil-square,fontawesome-free concept
+strikethrough,Text & Editing,1,done,,fontawesome-free concept
+subscript,Text & Editing,1,done,,fontawesome-free concept
+superscript,Text & Editing,1,done,,fontawesome-free concept
+table,Text & Editing,1,done,,fontawesome-free concept
+table-columns,Text & Editing,1,done,columns,fontawesome-free concept
+text-color,Text & Editing,1,done,,modern-set concept
+text-height,Text & Editing,1,done,,fontawesome-free concept
+text-replace,Text & Editing,1,done,,modern-set concept
+text-select,Text & Editing,1,done,,modern-set concept
+text-size,Text & Editing,1,done,,modern-set concept
+text-slash,Text & Editing,1,done,remove-format,fontawesome-free concept
+text-width,Text & Editing,1,done,,fontawesome-free concept
+underline,Text & Editing,1,done,,fontawesome-free concept
+whole-word,Text & Editing,1,done,,modern-set concept
+wrap-text,Text & Editing,1,done,,modern-set concept
+pen-to-square,Text & Editing,2,done,edit,fontawesome-free concept
+single-quote-left,Text & Editing,2,done,,fontawesome-free concept
+single-quote-right,Text & Editing,2,done,,fontawesome-free concept
+alarm-check,Time & Calendar,1,done,,modern-set concept
+alarm-clock,Time & Calendar,1,done,,fontawesome-free concept
+alarm-plus,Time & Calendar,1,done,,modern-set concept
+calendar,Time & Calendar,1,done,,fontawesome-free concept
+calendar-check,Time & Calendar,1,done,,fontawesome-free concept
+calendar-clock,Time & Calendar,1,done,,modern-set concept
+calendar-day,Time & Calendar,1,done,,fontawesome-free concept
+calendar-days,Time & Calendar,1,done,calendar-alt,fontawesome-free concept
+calendar-dot,Time & Calendar,1,done,,modern-set concept
+calendar-heart,Time & Calendar,1,done,,modern-set concept
+calendar-minus,Time & Calendar,1,done,,fontawesome-free concept
+calendar-plus,Time & Calendar,1,done,,fontawesome-free concept
+calendar-range,Time & Calendar,1,done,,modern-set concept
+calendar-search,Time & Calendar,1,done,,modern-set concept
+calendar-star,Time & Calendar,1,done,,modern-set concept
+calendar-week,Time & Calendar,1,done,,fontawesome-free concept
+calendar-xmark,Time & Calendar,1,done,calendar-times,fontawesome-free concept
+clock,Time & Calendar,1,done,clock-four,fontawesome-free concept
+clock-alert,Time & Calendar,1,done,,modern-set concept
+clock-check,Time & Calendar,1,done,,modern-set concept
+clock-plus,Time & Calendar,1,done,,modern-set concept
+hourglass,Time & Calendar,1,done,hourglass-empty,fontawesome-free concept
+hourglass-end,Time & Calendar,1,done,hourglass-3,fontawesome-free concept
+hourglass-half,Time & Calendar,1,done,hourglass-2,fontawesome-free concept
+hourglass-start,Time & Calendar,1,done,hourglass-1,fontawesome-free concept
+stopwatch,Time & Calendar,1,done,,fontawesome-free concept
+clock-rotate-left,Time & Calendar,2,done,history,fontawesome-free concept
+boxes-stacked,Tools & Construction,2,done,boxes boxes-alt,fontawesome-free concept
+bucket,Tools & Construction,2,done,,fontawesome-free concept
+construction,Tools & Construction,2,done,,modern-set concept
+cubes-stacked,Tools & Construction,2,done,,fontawesome-free concept
+dumpster,Tools & Construction,2,done,,fontawesome-free concept
+dumpster-fire,Tools & Construction,2,done,,fontawesome-free concept
+gavel,Tools & Construction,2,done,legal,fontawesome-free concept
+hammer,Tools & Construction,2,done,,fontawesome-free concept
+magnet,Tools & Construction,2,done,,fontawesome-free concept
+pallet,Tools & Construction,2,done,,fontawesome-free concept
+scale-balanced,Tools & Construction,2,done,balance-scale,fontawesome-free concept
+scale-unbalanced,Tools & Construction,2,done,balance-scale-left,fontawesome-free concept
+scale-unbalanced-flip,Tools & Construction,2,done,balance-scale-right,fontawesome-free concept
+scissors,Tools & Construction,2,done,cut,fontawesome-free concept
+screwdriver,Tools & Construction,2,done,,fontawesome-free concept
+screwdriver-wrench,Tools & Construction,2,done,tools,fontawesome-free concept
+sheet-plastic,Tools & Construction,2,done,,fontawesome-free concept
+snowplow,Tools & Construction,2,done,,fontawesome-free concept
+stapler,Tools & Construction,2,done,,fontawesome-free concept
+tape,Tools & Construction,2,done,,fontawesome-free concept
+tarp,Tools & Construction,2,done,,fontawesome-free concept
+tarp-droplet,Tools & Construction,2,done,,fontawesome-free concept
+toolbox,Tools & Construction,2,done,,fontawesome-free concept
+tractor,Tools & Construction,2,done,,fontawesome-free concept
+trowel,Tools & Construction,2,done,,fontawesome-free concept
+trowel-bricks,Tools & Construction,2,done,,fontawesome-free concept
+weight-hanging,Tools & Construction,2,done,,fontawesome-free concept
+wrench,Tools & Construction,2,done,,fontawesome-free concept
+bore-hole,Tools & Construction,3,done,,fontawesome-free concept
+oil-can,Tools & Construction,3,done,,fontawesome-free concept
+oil-well,Tools & Construction,3,done,,fontawesome-free concept
+baby,Users & People,1,done,,fontawesome-free concept
+baby-carriage,Users & People,1,done,carriage-baby,fontawesome-free concept
+circle-user,Users & People,1,done,user-circle,fontawesome-free concept
+id-card,Users & People,1,done,drivers-license,fontawesome-free concept
+user,Users & People,1,done,user-alt user-large,fontawesome-free concept
+user-astronaut,Users & People,1,done,,fontawesome-free concept
+user-check,Users & People,1,done,,fontawesome-free concept
+user-clock,Users & People,1,done,,fontawesome-free concept
+user-gear,Users & People,1,done,user-cog,fontawesome-free concept
+user-group,Users & People,1,done,user-friends,fontawesome-free concept
+user-heart,Users & People,1,done,,modern-set concept
+user-injured,Users & People,1,done,,fontawesome-free concept
+user-key,Users & People,1,done,,modern-set concept
+user-lock,Users & People,1,done,,fontawesome-free concept
+user-minus,Users & People,1,done,,fontawesome-free concept
+user-ninja,Users & People,1,done,,fontawesome-free concept
+user-pen,Users & People,1,done,user-edit,fontawesome-free concept
+user-plus,Users & People,1,done,,fontawesome-free concept
+user-search,Users & People,1,done,,modern-set concept
+user-shield,Users & People,1,done,,fontawesome-free concept
+user-star,Users & People,1,done,,modern-set concept
+user-tag,Users & People,1,done,,fontawesome-free concept
+user-tie,Users & People,1,done,,fontawesome-free concept
+user-xmark,Users & People,1,done,user-times,fontawesome-free concept
+users,Users & People,1,done,,fontawesome-free concept
+users-gear,Users & People,1,done,users-cog,fontawesome-free concept
+users-line,Users & People,1,done,,fontawesome-free concept
+users-plus,Users & People,1,done,,modern-set concept
+users-rays,Users & People,1,done,,fontawesome-free concept
+users-rectangle,Users & People,1,done,,fontawesome-free concept
+users-slash,Users & People,1,done,,fontawesome-free concept
+users-viewfinder,Users & People,1,done,,fontawesome-free concept
+id-card-clip,Users & People,2,done,id-card-alt,fontawesome-free concept
+user-circle-check,Users & People,2,done,,modern-set concept
+user-circle-minus,Users & People,2,done,,modern-set concept
+user-circle-plus,Users & People,2,done,,modern-set concept
+user-circle-xmark,Users & People,2,done,,modern-set concept
+user-large-slash,Users & People,2,done,user-alt-slash user-slash,fontawesome-free concept
+users-between-lines,Users & People,2,done,,fontawesome-free concept
+child,Users & People,3,done,,fontawesome-free concept
+child-combatant,Users & People,3,done,child-rifle,fontawesome-free concept
+child-dress,Users & People,3,done,,fontawesome-free concept
+child-reaching,Users & People,3,done,,fontawesome-free concept
+children,Users & People,3,done,,fontawesome-free concept
+face-angry,Users & People,3,done,angry,fontawesome-free concept
+face-dizzy,Users & People,3,done,dizzy,fontawesome-free concept
+face-flushed,Users & People,3,done,flushed,fontawesome-free concept
+face-frown,Users & People,3,done,frown,fontawesome-free concept
+face-frown-open,Users & People,3,done,frown-open,fontawesome-free concept
+face-grimace,Users & People,3,done,grimace,fontawesome-free concept
+face-grin,Users & People,3,done,grin,fontawesome-free concept
+face-grin-beam,Users & People,3,done,grin-beam,fontawesome-free concept
+face-grin-beam-sweat,Users & People,3,done,grin-beam-sweat,fontawesome-free concept
+face-grin-hearts,Users & People,3,done,grin-hearts,fontawesome-free concept
+face-grin-squint,Users & People,3,done,grin-squint,fontawesome-free concept
+face-grin-squint-tears,Users & People,3,done,grin-squint-tears,fontawesome-free concept
+face-grin-stars,Users & People,3,done,grin-stars,fontawesome-free concept
+face-grin-tears,Users & People,3,done,grin-tears,fontawesome-free concept
+face-grin-tongue,Users & People,3,done,grin-tongue,fontawesome-free concept
+face-grin-tongue-squint,Users & People,3,done,grin-tongue-squint,fontawesome-free concept
+face-grin-tongue-wink,Users & People,3,done,grin-tongue-wink,fontawesome-free concept
+face-grin-wide,Users & People,3,done,grin-alt,fontawesome-free concept
+face-grin-wink,Users & People,3,done,grin-wink,fontawesome-free concept
+face-kiss,Users & People,3,done,kiss,fontawesome-free concept
+face-kiss-beam,Users & People,3,done,kiss-beam,fontawesome-free concept
+face-kiss-wink-heart,Users & People,3,done,kiss-wink-heart,fontawesome-free concept
+face-laugh,Users & People,3,done,laugh,fontawesome-free concept
+face-laugh-beam,Users & People,3,done,laugh-beam,fontawesome-free concept
+face-laugh-squint,Users & People,3,done,laugh-squint,fontawesome-free concept
+face-laugh-wink,Users & People,3,done,laugh-wink,fontawesome-free concept
+face-meh,Users & People,3,done,meh,fontawesome-free concept
+face-meh-blank,Users & People,3,done,meh-blank,fontawesome-free concept
+face-rolling-eyes,Users & People,3,done,meh-rolling-eyes,fontawesome-free concept
+face-sad-cry,Users & People,3,done,sad-cry,fontawesome-free concept
+face-sad-tear,Users & People,3,done,sad-tear,fontawesome-free concept
+face-smile,Users & People,3,done,smile,fontawesome-free concept
+face-smile-beam,Users & People,3,done,smile-beam,fontawesome-free concept
+face-smile-wink,Users & People,3,done,smile-wink,fontawesome-free concept
+face-surprise,Users & People,3,done,surprise,fontawesome-free concept
+face-tired,Users & People,3,done,tired,fontawesome-free concept
+hand,Users & People,3,done,hand-paper,fontawesome-free concept
+hand-back-fist,Users & People,3,done,hand-rock,fontawesome-free concept
+hand-dots,Users & People,3,done,allergies,fontawesome-free concept
+hand-fist,Users & People,3,done,fist-raised,fontawesome-free concept
+hand-holding,Users & People,3,done,,fontawesome-free concept
+hand-holding-dollar,Users & People,3,done,hand-holding-usd,fontawesome-free concept
+hand-holding-droplet,Users & People,3,done,hand-holding-water,fontawesome-free concept
+hand-holding-hand,Users & People,3,done,,fontawesome-free concept
+hand-holding-heart,Users & People,3,done,,fontawesome-free concept
+hand-holding-medical,Users & People,3,done,,fontawesome-free concept
+hand-lizard,Users & People,3,done,,fontawesome-free concept
+hand-middle-finger,Users & People,3,done,,fontawesome-free concept
+hand-peace,Users & People,3,done,,fontawesome-free concept
+hand-point-down,Users & People,3,done,,fontawesome-free concept
+hand-point-left,Users & People,3,done,,fontawesome-free concept
+hand-point-right,Users & People,3,done,,fontawesome-free concept
+hand-point-up,Users & People,3,done,,fontawesome-free concept
+hand-scissors,Users & People,3,done,,fontawesome-free concept
+hand-sparkles,Users & People,3,done,,fontawesome-free concept
+hand-spock,Users & People,3,done,,fontawesome-free concept
+hands-american-sign-language-interpreting,Users & People,3,done,american-sign-language-interpreting asl-interpreting hands-asl-interpreting,fontawesome-free concept
+hands-bound,Users & People,3,done,,fontawesome-free concept
+hands-bubbles,Users & People,3,done,hands-wash,fontawesome-free concept
+hands-clapping,Users & People,3,done,,fontawesome-free concept
+hands-helping,Users & People,3,done,handshake-angle,fontawesome-free concept
+hands-holding,Users & People,3,done,,fontawesome-free concept
+hands-holding-child,Users & People,3,done,,fontawesome-free concept
+hands-holding-circle,Users & People,3,done,,fontawesome-free concept
+hands-praying,Users & People,3,done,praying-hands,fontawesome-free concept
+handshake-simple,Users & People,3,done,handshake handshake-alt,fontawesome-free concept
+handshake-simple-slash,Users & People,3,done,handshake-alt-slash handshake-slash,fontawesome-free concept
+hot-tub-person,Users & People,3,done,hot-tub,fontawesome-free concept
+people-arrows-left-right,Users & People,3,done,people-arrows,fontawesome-free concept
+people-carry-box,Users & People,3,done,people-carry,fontawesome-free concept
+people-group,Users & People,3,done,,fontawesome-free concept
+people-line,Users & People,3,done,,fontawesome-free concept
+people-pulling,Users & People,3,done,,fontawesome-free concept
+people-robbery,Users & People,3,done,,fontawesome-free concept
+people-roof,Users & People,3,done,,fontawesome-free concept
+person,Users & People,3,done,male,fontawesome-free concept
+person-arrow-down-to-line,Users & People,3,done,,fontawesome-free concept
+person-arrow-up-from-line,Users & People,3,done,,fontawesome-free concept
+person-booth,Users & People,3,done,,fontawesome-free concept
+person-breastfeeding,Users & People,3,done,,fontawesome-free concept
+person-burst,Users & People,3,done,,fontawesome-free concept
+person-chalkboard,Users & People,3,done,,fontawesome-free concept
+person-circle-check,Users & People,3,done,,fontawesome-free concept
+person-circle-exclamation,Users & People,3,done,,fontawesome-free concept
+person-circle-minus,Users & People,3,done,,fontawesome-free concept
+person-circle-plus,Users & People,3,done,,fontawesome-free concept
+person-circle-question,Users & People,3,done,,fontawesome-free concept
+person-circle-xmark,Users & People,3,done,,fontawesome-free concept
+person-digging,Users & People,3,done,digging,fontawesome-free concept
+person-dots-from-line,Users & People,3,done,diagnoses,fontawesome-free concept
+person-dress,Users & People,3,done,female,fontawesome-free concept
+person-dress-burst,Users & People,3,done,,fontawesome-free concept
+person-drowning,Users & People,3,done,,fontawesome-free concept
+person-falling,Users & People,3,done,,fontawesome-free concept
+person-falling-burst,Users & People,3,done,,fontawesome-free concept
+person-half-dress,Users & People,3,done,,fontawesome-free concept
+person-harassing,Users & People,3,done,,fontawesome-free concept
+person-hiking,Users & People,3,done,hiking,fontawesome-free concept
+person-military-pointing,Users & People,3,done,,fontawesome-free concept
+person-military-rifle,Users & People,3,done,,fontawesome-free concept
+person-military-to-person,Users & People,3,done,,fontawesome-free concept
+person-praying,Users & People,3,done,pray,fontawesome-free concept
+person-pregnant,Users & People,3,done,,fontawesome-free concept
+person-rays,Users & People,3,done,,fontawesome-free concept
+person-rifle,Users & People,3,done,,fontawesome-free concept
+person-skating,Users & People,3,done,skating,fontawesome-free concept
+person-through-window,Users & People,3,done,,fontawesome-free concept
+person-walking,Users & People,3,done,walking,fontawesome-free concept
+person-walking-arrow-loop-left,Users & People,3,done,,fontawesome-free concept
+person-walking-arrow-right,Users & People,3,done,,fontawesome-free concept
+person-walking-dashed-line-arrow-right,Users & People,3,done,,fontawesome-free concept
+person-walking-luggage,Users & People,3,done,,fontawesome-free concept
+person-walking-with-cane,Users & People,3,done,blind,fontawesome-free concept
+square-person-confined,Users & People,3,done,,fontawesome-free concept
+bolt,Weather & Nature,2,done,zap,fontawesome-free concept
+bolt-lightning,Weather & Nature,2,done,,fontawesome-free concept
+cloud,Weather & Nature,2,done,,fontawesome-free concept
+cloud-arrow-down,Weather & Nature,2,done,cloud-download cloud-download-alt,fontawesome-free concept
+cloud-arrow-up,Weather & Nature,2,done,cloud-upload cloud-upload-alt,fontawesome-free concept
+cloud-bolt,Weather & Nature,2,done,thunderstorm,fontawesome-free concept
+cloud-check,Weather & Nature,2,done,,modern-set concept
+cloud-cog,Weather & Nature,2,done,,modern-set concept
+cloud-drizzle,Weather & Nature,2,done,,modern-set concept
+cloud-fog,Weather & Nature,2,done,,modern-set concept
+cloud-hail,Weather & Nature,2,done,,modern-set concept
+cloud-lock,Weather & Nature,2,done,,modern-set concept
+cloud-meatball,Weather & Nature,2,done,,fontawesome-free concept
+cloud-moon,Weather & Nature,2,done,,fontawesome-free concept
+cloud-moon-rain,Weather & Nature,2,done,,fontawesome-free concept
+cloud-rain,Weather & Nature,2,done,,fontawesome-free concept
+cloud-slash,Weather & Nature,2,done,,modern-set concept
+cloud-snow,Weather & Nature,2,done,,modern-set concept
+cloud-sun,Weather & Nature,2,done,,fontawesome-free concept
+cloud-sun-rain,Weather & Nature,2,done,,fontawesome-free concept
+cloud-sync,Weather & Nature,2,done,,modern-set concept
+clover,Weather & Nature,2,done,,fontawesome-free concept
+droplet,Weather & Nature,2,done,tint,fontawesome-free concept
+droplet-slash,Weather & Nature,2,done,tint-slash,fontawesome-free concept
+eclipse,Weather & Nature,2,done,,modern-set concept
+fire,Weather & Nature,2,done,,fontawesome-free concept
+fire-burner,Weather & Nature,2,done,,fontawesome-free concept
+fire-extinguisher,Weather & Nature,2,done,,fontawesome-free concept
+fire-flame-curved,Weather & Nature,2,done,fire-alt,fontawesome-free concept
+fire-flame-simple,Weather & Nature,2,done,burn,fontawesome-free concept
+flower,Weather & Nature,2,done,,modern-set concept
+flower-tulip,Weather & Nature,2,done,,modern-set concept
+hurricane,Weather & Nature,2,done,,fontawesome-free concept
+icicles,Weather & Nature,2,done,,fontawesome-free concept
+leaf,Weather & Nature,2,done,,fontawesome-free concept
+meteor,Weather & Nature,2,done,,fontawesome-free concept
+moon,Weather & Nature,2,done,,fontawesome-free concept
+moon-star,Weather & Nature,2,done,,modern-set concept
+rainbow,Weather & Nature,2,done,,fontawesome-free concept
+ranking-star,Weather & Nature,2,done,,fontawesome-free concept
+seedling,Weather & Nature,2,done,sprout,fontawesome-free concept
+smog,Weather & Nature,2,done,,fontawesome-free concept
+snowflake,Weather & Nature,2,done,,fontawesome-free concept
+snowman,Weather & Nature,2,done,,fontawesome-free concept
+star,Weather & Nature,2,done,,fontawesome-free concept
+star-half,Weather & Nature,2,done,,fontawesome-free concept
+star-half-stroke,Weather & Nature,2,done,star-half-alt,fontawesome-free concept
+star-of-life,Weather & Nature,2,done,,fontawesome-free concept
+star-plus,Weather & Nature,2,done,,modern-set concept
+star-slash,Weather & Nature,2,done,,modern-set concept
+stars,Weather & Nature,2,done,,modern-set concept
+sun,Weather & Nature,2,done,,fontawesome-free concept
+sunrise,Weather & Nature,2,done,,modern-set concept
+sunset,Weather & Nature,2,done,,modern-set concept
+tornado,Weather & Nature,2,done,,fontawesome-free concept
+umbrella,Weather & Nature,2,done,,fontawesome-free concept
+uv-index,Weather & Nature,2,done,,modern-set concept
+volcano,Weather & Nature,2,done,,fontawesome-free concept
+water,Weather & Nature,2,done,,fontawesome-free concept
+water-ladder,Weather & Nature,2,done,ladder-water swimming-pool,fontawesome-free concept
+wheat-awn,Weather & Nature,2,done,wheat-alt,fontawesome-free concept
+wheat-awn-circle-exclamation,Weather & Nature,2,done,,fontawesome-free concept
+wind,Weather & Nature,2,done,,fontawesome-free concept
+cloud-showers-heavy,Weather & Nature,3,done,,fontawesome-free concept
+cloud-showers-water,Weather & Nature,3,done,,fontawesome-free concept
+hill-avalanche,Weather & Nature,3,done,,fontawesome-free concept
+hill-rockslide,Weather & Nature,3,done,,fontawesome-free concept
+plant-wilt,Weather & Nature,3,done,,fontawesome-free concept
+sun-plant-wilt,Weather & Nature,3,done,,fontawesome-free concept
+temperature-arrow-down,Weather & Nature,3,done,temperature-down,fontawesome-free concept
+temperature-arrow-up,Weather & Nature,3,done,temperature-up,fontawesome-free concept
+temperature-empty,Weather & Nature,3,done,temperature-0 thermometer-0 thermometer-empty,fontawesome-free concept
+temperature-full,Weather & Nature,3,done,temperature-4 thermometer-4 thermometer-full,fontawesome-free concept
+temperature-half,Weather & Nature,3,done,temperature-2 thermometer-2 thermometer-half,fontawesome-free concept
+temperature-high,Weather & Nature,3,done,,fontawesome-free concept
+temperature-low,Weather & Nature,3,done,,fontawesome-free concept
+temperature-quarter,Weather & Nature,3,done,temperature-1 thermometer-1 thermometer-quarter,fontawesome-free concept
+temperature-three-quarters,Weather & Nature,3,done,temperature-3 thermometer-3 thermometer-three-quarters,fontawesome-free concept
+thermometer,Weather & Nature,3,done,,fontawesome-free concept
+thermometer-snowflake,Weather & Nature,3,done,,modern-set concept
+thermometer-sun,Weather & Nature,3,done,,modern-set concept
