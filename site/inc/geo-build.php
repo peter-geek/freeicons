@@ -1,28 +1,17 @@
 <?php
 if (PHP_SAPI !== 'cli') exit(1);
-[$self, $csv, $outDir] = $argv + [null, null, null];
-if (!$csv || !$outDir) {
-    fwrite(STDERR, "usage: php geo-build.php <dbip-country-lite.csv[.gz]> <out-dir>\n");
-    exit(1);
+require __DIR__ . '/config.php';
+require __DIR__ . '/geo.php';
+[$self, $csv, $outDir] = $argv + [null, null, GEO_DIR];
+if (!$csv) {
+    @unlink(GEO_DIR . '/.attempt');
+    @touch(GEO_DIR . '/geo4.bin', 0);
+    nn_geo_maintain();
+    clearstatcache();
+    echo nn_geo_ready() ? "geo database ready in " . GEO_DIR . "\n" : "geo database download failed, see the PHP error log\n";
+    exit(nn_geo_ready() ? 0 : 1);
 }
-$fh = str_ends_with($csv, '.gz') ? gzopen($csv, 'rb') : fopen($csv, 'rb');
-if (!$fh) exit(1);
-$v4 = [];
-$v6 = [];
-while (($line = fgets($fh)) !== false) {
-    $p = str_getcsv(trim($line));
-    if (count($p) < 3) continue;
-    $a = @inet_pton($p[0]);
-    $b = @inet_pton($p[1]);
-    $cc = strtoupper(substr($p[2], 0, 2));
-    if ($a === false || $b === false || strlen($a) !== strlen($b) || !preg_match('/^[A-Z]{2}$/', $cc)) continue;
-    if (strlen($a) === 4) $v4[] = $a . $b . $cc;
-    else $v6[] = $a . $b . $cc;
-}
-fclose($fh);
-sort($v4, SORT_STRING);
-sort($v6, SORT_STRING);
 @mkdir($outDir, 0755, true);
-file_put_contents($outDir . '/geo4.bin', implode('', $v4));
-file_put_contents($outDir . '/geo6.bin', implode('', $v6));
-echo count($v4), ' IPv4 and ', count($v6), " IPv6 ranges\n";
+$counts = nn_geo_build($csv, $outDir);
+if (!$counts) exit(1);
+echo $counts[0], ' IPv4 and ', $counts[1], " IPv6 ranges\n";

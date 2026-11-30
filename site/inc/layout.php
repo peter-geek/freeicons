@@ -71,6 +71,7 @@ function nn_header(array $m): void
         <a href="<?= e(url('styles')) ?>"<?= $nav === 'styles' ? ' aria-current="page"' : '' ?>>Styles</a>
         <a href="<?= e(url('react')) ?>"<?= $nav === 'react' ? ' aria-current="page"' : '' ?>>React</a>
         <a href="<?= e(url()) ?>#download">Download</a>
+        <button class="hire-btn" type="button" data-hire><?= nn_svg('briefcase', 'solid', ' aria-hidden="true"') ?><span>Hire Me</span></button>
         <button class="donate-btn" type="button" data-donate><?= nn_svg('heart', 'solid', ' aria-hidden="true"') ?><span>Donate</span></button>
         <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">
           <span class="i-moon"><?= nn_svg('moon', 'regular', ' aria-hidden="true"') ?></span>
@@ -187,7 +188,34 @@ function nn_dialogs(): void
     $phone = preg_replace('/^\+(\d{3})(\d{3})(\d{3})(\d{3})$/', '+$1 $2 $3 $4', DONATE_WHATSAPP);
     $wa = 'https://wa.me/' . $digits . '?text=' . rawurlencode("Hi! I'd like to donate to " . SITE_NAME . '.');
     $mail = 'mailto:' . DONATE_EMAIL . '?subject=' . rawurlencode('Donation to ' . SITE_NAME);
+    $hireWa = 'https://wa.me/' . $digits . '?text=' . rawurlencode("Hi! I found you through " . SITE_NAME . " and I'd like to hire you for a project.");
+    $hireMail = 'mailto:' . DONATE_EMAIL . '?subject=' . rawurlencode('Project inquiry via ' . SITE_NAME);
+    $portraitV = @filemtime(dirname(__DIR__) . '/assets/portrait.html') ?: 1;
     ?>
+  <dialog class="dlg dlg-hire" id="hireDlg" aria-labelledby="hireTitle">
+    <button class="dlg-x" type="button" data-close aria-label="Close"><?= nn_svg('xmark', 'regular', ' aria-hidden="true"') ?></button>
+    <div class="hire-grid">
+      <figure class="hire-term">
+        <div class="hire-term-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/portrait.txt</span></div>
+        <pre class="hire-ascii" id="hireAscii" data-src="<?= e(url('assets/portrait.html') . '?v=' . $portraitV) ?>" role="img" aria-label="A portrait of the developer behind <?= e(SITE_NAME) ?>, drawn in ASCII characters"></pre>
+      </figure>
+      <div class="hire-body">
+        <span class="hire-kicker"><?= nn_svg('terminal', 'solid', ' aria-hidden="true"') ?>Available for work</span>
+        <h2 id="hireTitle">Hire me</h2>
+        <p>I built <?= e(SITE_NAME) ?>: the website, the icon pipeline and the React package. If you need a fast website, a web app or a custom icon set for your product, let's talk.</p>
+        <ul class="hire-list">
+          <li><?= nn_svg('laptop-code', 'solid', ' aria-hidden="true"') ?>Websites and web apps</li>
+          <li><?= nn_svg('code', 'solid', ' aria-hidden="true"') ?>React and PHP development</li>
+          <li><?= nn_svg('rocket', 'solid', ' aria-hidden="true"') ?>Icon sets and design systems</li>
+        </ul>
+        <div class="hire-acts">
+          <a class="btn primary" href="<?= e($hireWa) ?>" target="_blank" rel="noopener"><?= nn_svg('comment-dots', 'regular', ' aria-hidden="true"') ?>WhatsApp me</a>
+          <a class="btn" href="<?= e($hireMail) ?>"><?= nn_svg('envelope', 'regular', ' aria-hidden="true"') ?>Email me</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
   <dialog class="dlg dlg-donate" id="donateDlg" aria-labelledby="donateTitle">
     <button class="dlg-x" type="button" data-close aria-label="Close"><?= nn_svg('xmark', 'regular', ' aria-hidden="true"') ?></button>
     <div class="donate-hero">

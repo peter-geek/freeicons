@@ -1,0 +1,208 @@
+name,aliases,sets
+moped,,lucide tabler phosphor material
+arrows-split,arrow-split arrows-split-2,tabler phosphor material
+article,,tabler phosphor material
+devices,devices-2,tabler phosphor material
+folder-user,folder-simple-user folder-users,lucide tabler phosphor
+grain,grains,tabler phosphor material
+graph,graph-1 graph-2 graph-3 graph-4 graph-5 graph-6 graph-7 graph-8,tabler phosphor material
+mobile-slash,device-mobile-off device-mobile-slash mobile-off,tabler phosphor material
+park,,lucide phosphor material
+phone-xmark,phone-cancel phone-x,tabler phosphor material
+piano,,lucide tabler material
+planet,,tabler phosphor material
+poker-chip,,tabler phosphor material
+shield-lock,shield-locked,lucide tabler material
+slideshow,,tabler phosphor material
+subtitles-slash,subtitles-off,tabler phosphor material
+tabs,tab,tabler phosphor material
+vignette,vignette-2,tabler phosphor material
+3d,hexagon-3d three-d,tabler phosphor
+abc,,tabler material
+acorn,,tabler phosphor
+ad-slash,ad-off,tabler material
+alarm-slash,alarm-off,tabler material
+apps,,tabler material
+arrow-elbow-left,,tabler phosphor
+arrow-elbow-right,,tabler phosphor
+arrow-merge,arrows-merge,tabler phosphor
+automation,,tabler material
+bar-chart-slash,bar-chart-off chart-bar-off chart-bar-slash,tabler material
+barbell,,tabler phosphor
+battery-vertical-charging,battery-charging-vertical battery-vertical-charging-2,tabler phosphor
+bell-gear,bell-cog notification-settings,tabler material
+bluetooth-xmark,bluetooth-x,tabler phosphor
+blur-slash,blur-off,tabler material
+bolt-slash,bolt-off lightning-slash,tabler phosphor
+bookmark-heart,,tabler material
+bookmark-star,,tabler material
+border-outer,,tabler material
+bowl-chopsticks,,lucide tabler
+brackets-angle,,tabler phosphor
+brightness-auto,,tabler material
+broken-image,image-broken,phosphor material
+bug-play,play-bug play-bugs,lucide tabler
+bulldozer,,tabler phosphor
+calendar-month,,tabler material
+candle,,tabler material
+capture,,tabler material
+caret-up-down,,tabler phosphor
+category,category-2,tabler material
+cell-signal-slash,cell-signal-off,tabler phosphor
+cheer,cheers,phosphor material
+clear-all,,tabler material
+clipboard-text,,tabler phosphor
+cloud-xmark,cloud-cancel cloud-x,tabler phosphor
+code-slash,code-off,tabler material
+column-left-plus,add-column-left columns-plus-left,phosphor material
+column-right-plus,add-column-right columns-plus-right,phosphor material
+cookie-slash,cookie-off,tabler material
+cricket,,tabler phosphor
+crop-portrait,,tabler material
+dashed-check,circle-dashed-check,lucide tabler
+dashed-plus,circle-dashed-plus square-dashed-plus,lucide tabler
+dashed-xmark,circle-dashed-x dashed-xmark-corner square-dashed-x square-dashed-x-corner,lucide tabler
+database-check,,lucide tabler
+database-minus,,lucide tabler
+database-slash,database-off,tabler material
+database-xmark,database-cancel database-x,lucide tabler
+deselect,,tabler material
+desktop-xmark,computer-cancel device-desktop-cancel device-desktop-x,tabler material
+details,,tabler material
+devices-slash,devices-off,tabler material
+dimensions,square-dimensions,lucide tabler
+directions-slash,direction-sign-off direction-sign-slash directions-alt-off directions-off,tabler material
+dresser,,phosphor material
+droplet-half,drop-half droplet-half-2,tabler phosphor
+dual-screen,,tabler material
+earbuds,earbuds-2,lucide material
+envelope-slash,mail-off,tabler material
+equalizer,,phosphor material
+escalator,,tabler material
+escalator-down,,tabler phosphor
+escalator-up,,tabler phosphor
+explicit,,tabler material
+exposure,exposure-0,tabler material
+exposure-plus,exposure-plus-1 exposure-plus-2,tabler material
+eye-table,table-eye,tabler material
+file-png,,phosphor material
+filter-slash,filter-alt-off filter-off,tabler material
+filter-xmark,filter-cancel filter-x,tabler material
+fingerprint-slash,fingerprint-off,tabler material
+fire-hydrant,,tabler material
+fire-truck,,phosphor material
+flag-check,,tabler material
+flare,,tabler material
+flood,,tabler material
+garden-cart,,tabler material
+gear-heart,heart-cog heart-gear settings-heart,tabler material
+globe-clock,,lucide material
+gradient,,phosphor material
+grid-3x3-slash,grid-3x3-off,lucide material
+grid-4x4,,tabler material
+grid-goldenratio,,tabler material
+heart-xmark,heart-cancel heart-x,lucide tabler
+history-slash,history-off,tabler material
+hourglass-high,hourglass-simple-high,tabler phosphor
+hourglass-low,hourglass-simple-low,tabler phosphor
+house-gear,home-cog house-cog,lucide tabler
+house-pin,home-pin,tabler material
+house-shield,home-shield shield-house,lucide tabler
+input-search,,tabler material
+jacket,,lucide tabler
+key-slash,key-off,tabler material
+keyboard-hide,,tabler material
+label-slash,label-off,tabler material
+ladder,ladder-simple,tabler phosphor
+lambda,,lucide tabler
+language-slash,language-off sign-language-off sign-language-slash,tabler material
+layout-grid-plus,layout-grid-add,lucide tabler
+library-photo,photo-library,tabler material
+library-plus,library-add,tabler material
+location-dot-slash,location-off,tabler material
+macro-slash,macro-off,tabler material
+map-pin-heart,,tabler material
+margin,,lucide material
+massage,,tabler material
+mist,,tabler material
+mobile-camera,device-mobile-camera,phosphor material
+mobile-check,device-mobile-check,tabler material
+mobile-code,device-mobile-code,tabler material
+mobile-gear,device-mobile-cog,tabler material
+mobile-question,device-mobile-question,tabler material
+mobile-share,device-mobile-share,tabler material
+mobile-speaker,device-mobile-speaker,phosphor material
+mobile-xmark,device-mobile-cancel device-mobile-x mobile-cancel,tabler material
+mood-heart,,tabler material
+mop,,lucide material
+music-plus,music-note-add,tabler material
+needle,,tabler phosphor
+network-slash,network-off,tabler phosphor
+nfc-slash,nfc-off,tabler material
+outbound,,tabler material
+padding,square-padding,lucide material
+pan-zoom,zoom-pan,tabler material
+panorama-horizontal,,tabler material
+panorama-vertical,,tabler material
+paper-bag,,lucide tabler
+parachute,,tabler phosphor
+pentagram,,tabler phosphor
+person-arms-spread,circle-person-arms-spread,lucide phosphor
+phone-log,call-log,lucide material
+phone-pause,,tabler phosphor
+picnic-table,,tabler phosphor
+picture-in-picture-slash,picture-in-picture-off,tabler material
+placeholder,,tabler phosphor
+plane-tilt,airplane-tilt,tabler phosphor
+play-pause,,phosphor material
+plug-connected,plugs-connected,tabler phosphor
+report,,tabler material
+report-slash,report-off,tabler material
+router-slash,router-off,tabler material
+schema,,tabler material
+scoreboard,,tabler material
+scribble,,tabler phosphor
+script,,tabler material
+scuba-diving,,tabler material
+sdk,,tabler material
+select-all,,tabler material
+shadow,,tabler material
+share-slash,share-off,tabler material
+shield-checkered,,tabler phosphor
+shield-chevron,,tabler phosphor
+shield-star,,tabler phosphor
+shopping-cart-slash,shopping-cart-off,tabler material
+sos,,tabler material
+speed,circle-speed-lines speed-0-25 speed-0-5 speed-0-75 speed-1-2 speed-1-25 speed-1-5 speed-1-75 speed-2 speed-3 speed-4 speed-lines,lucide material
+stack-minus,,tabler phosphor
+stack-plus,,tabler phosphor
+swipe,,tabler material
+switch,letter-switch switch-2 switch-3,tabler material
+tab-close,,tabler material
+table-row,table-rows,tabler material
+tablet-camera,device-tablet-camera,phosphor material
+tag-plus,,lucide tabler
+tag-xmark,tag-cancel tag-x,lucide tabler
+text-decrease,,tabler material
+text-increase,,tabler material
+tilde,,tabler phosphor
+tip-jar,,tabler phosphor
+tooltip,tooltip-2,tabler material
+transform,,tabler material
+trash-slash,trash-off,lucide tabler
+treasure-chest,,tabler phosphor
+triangle-plus,add-triangle triangle-plus-2,tabler material
+tv-slash,device-tv-off tv-off,tabler material
+u-turn-left,,tabler material
+u-turn-right,,tabler material
+variable-minus,variable-remove,tabler material
+variable-plus,variable-add,tabler material
+wash,,tabler material
+watch-check,device-watch-check,tabler material
+watch-slash,device-watch-off watch-off,tabler material
+wave-sine,,tabler phosphor
+webcam-slash,webcam-off,lucide phosphor
+windmill,,tabler phosphor
+window,new-window,tabler material
+yarn,,tabler phosphor
+yuan-sign,currency-yuan,tabler material

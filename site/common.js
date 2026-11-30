@@ -50,6 +50,18 @@
     if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
     document.documentElement.classList.add('dlg-open');
   }
+  function openHire() {
+    const d = $('#hireDlg');
+    const pre = $('#hireAscii');
+    if (pre && !pre.dataset.loaded) {
+      pre.dataset.loaded = '1';
+      fetch(pre.dataset.src).then((r) => r.ok ? r.text() : Promise.reject()).then((html) => {
+        pre.innerHTML = html;
+        pre.classList.add('ready');
+      }).catch(() => { delete pre.dataset.loaded; });
+    }
+    openDialog(d);
+  }
   $$('dialog.dlg').forEach((d) => {
     d.addEventListener('click', (ev) => {
       if (ev.target === d || ev.target.closest('[data-close]')) d.close();
@@ -61,6 +73,8 @@
   document.addEventListener('click', (ev) => {
     const open = ev.target.closest('[data-donate]');
     if (open) { ev.preventDefault(); openDialog($('#donateDlg')); return; }
+    const hire = ev.target.closest('[data-hire]');
+    if (hire) { ev.preventDefault(); openHire(); return; }
     const cp = ev.target.closest('dialog [data-copy]');
     if (cp) copyText(cp.dataset.copy, 'Copied ' + cp.dataset.copy);
   });

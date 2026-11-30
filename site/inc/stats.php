@@ -23,14 +23,21 @@ function nn_db(): PDO
 function nn_client_ip(): string
 {
     $ip = (string)($_SERVER['REMOTE_ADDR'] ?? '');
-    $private = !filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE);
-    if ($private) {
-        foreach ([$_SERVER['HTTP_X_REAL_IP'] ?? '', explode(',', (string)($_SERVER['HTTP_X_FORWARDED_FOR'] ?? ''))[0]] as $cand) {
-            $cand = trim((string)$cand);
-            if (filter_var($cand, FILTER_VALIDATE_IP)) return $cand;
-        }
+    if (nn_public_ip($ip)) return $ip;
+    $cands = [$_SERVER['HTTP_CF_CONNECTING_IP'] ?? '', $_SERVER['HTTP_TRUE_CLIENT_IP'] ?? '', $_SERVER['HTTP_X_REAL_IP'] ?? ''];
+    foreach (explode(',', (string)($_SERVER['HTTP_X_FORWARDED_FOR'] ?? '')) as $c) $cands[] = $c;
+    if (preg_match_all('/for="?\[?([0-9a-fA-F:.]+)/i', (string)($_SERVER['HTTP_FORWARDED'] ?? ''), $m)) array_push($cands, ...$m[1]);
+    foreach ($cands as $cand) {
+        $cand = trim((string)$cand);
+        if (preg_match('/^(\d+\.\d+\.\d+\.\d+):\d+$/', $cand, $mm)) $cand = $mm[1];
+        if (nn_public_ip($cand)) return $cand;
     }
     return $ip;
+}
+
+function nn_public_ip(string $ip): bool
+{
+    return (bool)filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE);
 }
 
 function nn_geo_lookup(string $ip): string

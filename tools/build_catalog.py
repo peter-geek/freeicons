@@ -6,6 +6,12 @@ Sources of icon *concepts* (names only, no artwork is copied):
      identical artwork are merged into one canonical name; the others become search aliases.
   2. EXTRA_CONCEPTS below - icons common in modern sets (Lucide, Material, Tabler, Phosphor)
      that Font Awesome Free does not have.
+  3. catalog/gap-concepts.csv - concepts in the Hugeicons free set (MIT, names read from the
+     @hugeicons/core-free-icons npm package) that the catalog lacked, renamed to this library's
+     convention; the original Hugeicons names are kept as search aliases.
+  4. catalog/openset-gap-concepts.csv - concepts still missing that appear in at least two of
+     Lucide (ISC), Tabler (MIT), Phosphor (MIT) and Material Symbols (Apache-2.0); names read
+     from their npm packages, the "sets" column records which sets have each one.
   Brand logos are deliberately excluded: this project does not draw brand logos.
 
 Output:
@@ -170,6 +176,85 @@ CATEGORY_RULES = [
                   'arrow-pointer hand-pointer computer-mouse sparkles bot'),
 ]
 
+# Fallback words for hugeicons-free concepts only, used when CATEGORY_RULES finds nothing.
+# Kept separate so the categories of existing (drawn, live) icons never shift.
+GAP_CATEGORY_HINTS = {
+    'Interface': 'ai intelligence super dashboard view gallery carousel drag drop unfold fold expander scroll '
+                 'separator preference toggle field input dropdown form custom customize setup configuration '
+                 'option options more look pocket sidebar layout panel panels status loading slide zoom '
+                 'notification notifications segment radial tips login account switch',
+    'Design & Shapes': 'pathfinder squares squircle ellipse oval artboard keyframe keyframes ease stroke cap join '
+                       'edge bend skew perspective transparency rhombus trapezoid parallelogram torus cuboid prism '
+                       'arrange distribute align between dashed centerline bounding canvas sketch origami spirals '
+                       'shape geometric union intersect exclude unite outline material texture colors color '
+                       'transition mirror reflex round straight diameter radius 3d squircle',
+    'Text & Editing': 'alphabet pilcrow ligature typography type caption captions subtitle footnote kerning tracking '
+                      'smallcaps paragraph left-to-right right-to-left translate translation language languages '
+                      'content writing quill',
+    'Charts & Data': 'analytics analysis sorting statistics trend trending trade market estimate covariate qq '
+                     'parabola hyperbole sine sin cos cosine tangent math summation root radical equal less '
+                     'greater inequality approximately congruent obtuse acute angle matrix algorithm structure '
+                     'hierarchy workflow flowchart flow node subnode',
+    'Development': 'web programming software source repository pipeline console script server stack seo api '
+                   'developer frameworks open-source matrix neural network installing update updates system '
+                   'shared internet global hotspot',
+    'Security': 'password validation validated verified authorized security secure secured firewall biometric '
+                'encrypt protection access incognito anonymous iris license spy',
+    'Commerce & Money': 'gold delivery shipping shipment cashback payment pay transaction profit sale promotion '
+                        'loyalty voucher order limit stop-loss riyal dirham lari peso franc lira ruble pound '
+                        'investment auction taxes savings money product store',
+    'Sports & Games': 'workout equipment yoga gym gymnastic gymnastics badminton cricket curling fencing frisbee '
+                      'kayak paragliding treadmill skipping trampoline push-up punch punching boxer boxing '
+                      'champion podium medal racing ice-skating roller skate swimming water-polo game games '
+                      'domino tic-tac-toe joker rubiks maze',
+    'Users & People': 'body finger hand-pointing pointing gesture touch swipe tap hold elder infant kid student '
+                      'students teacher teaching mentor mentoring manager technician waiter waiters patient '
+                      'graduate customer agent prisoner judge police sheriff angel alien female male muscle',
+    'Weather & Nature': 'energy solar wind hydro nuclear eco renewable sustainable soil tropical storm galaxy '
+                        'planet saturn jupiter comet asteroid constellation orbit black-hole falling-star '
+                        'moonset sakura shrub cactus waterfall waves lake island desert',
+    'Education & Office': 'office job work task tasks meeting conference course elearning learning study school '
+                          'graduation diploma knowledge mortarboard teaching student library libraries '
+                          'stationery whiteboard printer document legal contract contracts agreement',
+    'Home & Living': 'clothes hoodie shirt pants shorts sleeveless tank-top kurta hijab niqab keffiyeh suit '
+                     'sandals shoe shoes sneaker sandal cardigan jumpers underpants necklace perfume hair '
+                     'towel towels wardrobe curtains blinds cabinet shelving dining table lamp kettle heater '
+                     'vacuum dish cleaning clean laundry mirror garage patio terrace cottage villa apartment '
+                     'house-solar duplex',
+    'Food & Drink': 'food tea milk dessert dim-sum sushi paella steak sausage ham fries chocolate honey yogurt '
+                    'mochi popsicle lollipop biscuit cake drink soda knife knives spatula whisk pan pot '
+                    'cooking chopsticks napkins restaurant waiter serving halal vegan vegetarian',
+    'Maps & Travel': 'maps gps geo direction directions road route traffic parking airport metro tram train '
+                     'ferry boat yacht truck tow excavator forklift crane tanker garbage-truck tire fuel '
+                     'petrol ev castle fortress temple tower monument eiffel colosseum taj pisa borobudur '
+                     'trulli plaza pavilion hut yurt tent camper adventure travel tickets',
+    'Symbols': 'salah ramadhan adzan alms dua zakat tasbih sujood ruku wudu haji allah muhammad muslim '
+               'mosque prayer eid ketupat bedug rub-el-hizb',
+    'Media': 'album audio voice speech mic music vinyl turntable ipod videotape replay rewind film '
+             'streaming live play-list playlist podcast caption subtitle',
+    'Devices & Hardware': 'printer vr virtual reality ram gpu graphic pc usb drive cctv drone remote '
+                          'electric wire plug socket cable',
+    'Health & Medical': 'medicine pill pills injection blood dental tooth teeth kidneys liver digestion nose '
+                        'cardiogram treatment patient clinic hospital covid aids sperm diaper breast',
+    'Tools & Construction': 'drill axe pickaxe shovel anvil pulley crane excavator tool tools repair '
+                            'brick wall fence ladder pipe tape-measure',
+}
+_GAP_HINT = {}
+for _cat, _words in GAP_CATEGORY_HINTS.items():
+    for _w in _words.split():
+        _GAP_HINT.setdefault(_w, _cat)
+
+
+def categorise_gap(name):
+    cat = categorise(name)
+    if cat != 'Objects & Misc':
+        return cat
+    for t in name.split('-'):
+        if t in _GAP_HINT:
+            return _GAP_HINT[t]
+    return cat
+
+
 # Priority 1 = the everyday core most apps need; 2 = common; 3 = long tail / specialised.
 CORE_CATEGORIES = {'Text & Editing', 'Interface', 'Arrows & Navigation', 'Alerts & Status', 'Communication', 'Files & Folders',
                    'Users & People', 'Security', 'Media', 'Commerce & Money', 'Time & Calendar', 'Devices & Hardware'}
@@ -329,6 +414,19 @@ def main():
             dup_extra.append(name)
             continue
         rows.setdefault(name, {'aliases': [], 'source': 'modern-set concept'})
+    taken = set(rows) | {a for r in rows.values() for a in r['aliases']}
+    for gap_file, gap_source in (('gap-concepts.csv', 'hugeicons-free concept'),
+                                 ('openset-gap-concepts.csv', 'open-set concept')):
+        gap_path = os.path.join(OUT, gap_file)
+        if not os.path.exists(gap_path):
+            continue
+        for r in csv.DictReader(open(gap_path, encoding='utf-8')):
+            name = r['name']
+            if name in taken or name in DUPLICATE_EXTRAS:
+                continue
+            aliases = [a for a in r['aliases'].split() if a not in taken]
+            rows[name] = {'aliases': aliases, 'source': gap_source}
+            taken |= {name, *aliases}
     for name in ICONS:  # every drawn icon is its own entry, even if FA reused artwork for it
         for r in rows.values():
             if name in r['aliases']:
@@ -343,7 +441,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     table = []
     for name in sorted(rows):
-        cat = categorise(name)
+        gap = rows[name]['source'] in ('hugeicons-free concept', 'open-set concept')
+        cat = categorise_gap(name) if gap else categorise(name)
         pri = priority(name, cat)
         table.append({'name': name, 'category': cat, 'priority': pri,
                       'status': 'done' if name in done else 'todo',

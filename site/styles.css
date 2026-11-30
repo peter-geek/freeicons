@@ -419,6 +419,41 @@ html.dlg-open { overflow: hidden; }
 .donate-note { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 0; padding: 12px; border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--border)); background: var(--accent-soft); border-radius: 12px; color: var(--text); }
 .donate-note > svg { width: 22px; height: 22px; flex: none; color: var(--accent); }
 @media (max-width: 720px) { .donate-btn span { display: none; } .donate-btn { width: 34px; padding: 0; justify-content: center; } }
+.hire-btn { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--text); background: var(--text); color: var(--bg); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: filter .15s, transform .08s; }
+.hire-btn svg { width: 14px; height: 14px; }
+.hire-btn:hover { filter: brightness(1.25); }
+.hire-btn:active { transform: translateY(1px); }
+@media (max-width: 960px) { .hire-btn span { display: none; } .hire-btn { width: 34px; padding: 0; justify-content: center; } }
+
+.dlg-hire { width: 880px; }
+.hire-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: stretch; }
+.hire-term { margin: 0; display: flex; flex-direction: column; min-height: 420px; background: #0d111a; border-right: 1px solid var(--border); border-radius: 18px 0 0 18px; overflow: hidden; }
+.hire-term-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid rgba(255, 255, 255, .07); color: #7d8799; font: 12px "JetBrains Mono", ui-monospace, Consolas, monospace; }
+.hire-term-bar i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f57; }
+.hire-term-bar i:nth-child(2) { background: #febc2e; }
+.hire-term-bar i:nth-child(3) { background: #28c840; }
+.hire-term-bar span { margin-left: 8px; }
+.hire-ascii { display: block; margin: auto; padding: 16px 12px; color: #fff; font-size: 6px; line-height: 1.2; letter-spacing: 0; white-space: pre; overflow: hidden; user-select: all; opacity: 0; transition: opacity .5s; }
+.hire-ascii.ready { opacity: 1; }
+.hire-ascii .o0 { opacity: .2; } .hire-ascii .o1 { opacity: .29; } .hire-ascii .o2 { opacity: .37; } .hire-ascii .o3 { opacity: .45; } .hire-ascii .o4 { opacity: .54; }
+.hire-ascii .o5 { opacity: .62; } .hire-ascii .o6 { opacity: .71; } .hire-ascii .o7 { opacity: .79; } .hire-ascii .o8 { opacity: .88; } .hire-ascii .o9 { opacity: .96; }
+.hire-body { padding: 40px 34px 32px; display: flex; flex-direction: column; justify-content: center; }
+.hire-kicker { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; padding: 5px 11px; border-radius: 999px; background: color-mix(in srgb, #28c840 14%, transparent); color: color-mix(in srgb, #1f9d34 80%, var(--text)); font-size: 12px; font-weight: 600; }
+.hire-kicker svg { width: 12px; height: 12px; }
+.hire-body h2 { margin: 14px 0 8px; font-size: 30px; letter-spacing: -.02em; }
+.hire-body > p { margin: 0; color: var(--muted); }
+.hire-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+.hire-list li { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+.hire-list svg { width: 16px; height: 16px; color: var(--accent); flex: none; }
+.hire-acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+@media (max-width: 760px) {
+  .hire-grid { grid-template-columns: 1fr; }
+  .hire-term { border-right: 0; border-bottom: 1px solid var(--border); border-radius: 18px 18px 0 0; }
+  .hire-term { min-height: 0; }
+  .hire-ascii { font-size: min(6px, calc((100vw - 64px) / 67)); }
+  .hire-body { padding: 24px 20px 22px; }
+  .hire-acts .btn { flex: 1; justify-content: center; }
+}
 
 dialog.dlg { border: 1px solid var(--border); padding: 0; border-radius: 18px; background: var(--surface); color: var(--text); box-shadow: 0 24px 64px -16px rgba(16, 24, 40, .45); max-height: calc(100vh - 32px); max-width: calc(100vw - 24px); }
 dialog.dlg::backdrop { background: rgba(10, 12, 20, .55); backdrop-filter: blur(3px); }

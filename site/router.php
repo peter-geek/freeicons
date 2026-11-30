@@ -5,7 +5,7 @@ if (preg_match('#^/(icon|category|style)/[a-z0-9-]+/$#', $path) || preg_match('#
     return true;
 }
 $routes = [
-    '#^/(cache|inc|content)(/|$)#' => null,
+    '#^/(cache|inc|content|storage)(/|$)#' => null,
     '#^/style/([a-z-]+)$#' => ['style.php', ['style']],
     '#^/styles$#' => ['styles.php', []],
     '#^/about$#' => ['about.php', []],

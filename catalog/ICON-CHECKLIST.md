@@ -1,30 +1,36 @@
 # Icon checklist
 
-1787 unique icons. [x] = drawn (all 9 styles), [ ] = to do. P1 = everyday core, P2 = common, P3 = long tail.
+4801 unique icons. [x] = drawn (all 9 styles), [ ] = to do. P1 = everyday core, P2 = common, P3 = long tail.
 
-## Accessibility (11/11)
+## Accessibility (11/13)
 
 - [x] `assistive-listening-systems` P2  _(also: ear-listen)_
 - [x] `audio-description` P2
 - [x] `braille` P2
 - [x] `ear` P2
+- [ ] `ear-rings` P2
 - [x] `ear-slash` P2
 - [x] `eye-low-vision` P2  _(also: low-vision)_
 - [x] `hard-of-hearing` P2  _(also: deaf, deafness, ear-deaf)_
 - [x] `sign-language` P2  _(also: hands, signing)_
+- [ ] `sign-language-c` P2
 - [x] `universal-access` P2
 - [x] `wheelchair-move` P2  _(also: wheelchair-alt)_
 - [x] `person-cane` P3
 
-## Alerts & Status (35/35)
+## Alerts & Status (35/73)
 
+- [ ] `alert-diamond` P1
 - [x] `badge` P1
 - [x] `badge-alert` P1
+- [ ] `badge-cent` P1
 - [x] `badge-check` P1
+- [ ] `badge-euro` P1
 - [x] `badge-info` P1
 - [x] `badge-minus` P1
 - [x] `badge-percent` P1
 - [x] `badge-plus` P1
+- [ ] `badge-question` P1  _(also: badge-question-mark)_
 - [x] `badge-xmark` P1
 - [x] `ban` P1  _(also: cancel)_
 - [x] `ban-smoking` P1  _(also: smoking-ban)_
@@ -38,23 +44,57 @@
 - [x] `circle-plus` P1  _(also: plus-circle)_
 - [x] `circle-question` P1  _(also: question-circle)_
 - [x] `circle-xmark` P1  _(also: times-circle, xmark-circle)_
+- [ ] `covid-info` P1
+- [ ] `dashed-check` P1  _(also: circle-dashed-check)_
+- [ ] `dashed-xmark` P1  _(also: circle-dashed-x, dashed-xmark-corner, square-dashed-x, square-dashed-x-corner)_
 - [x] `exclamation` P1
+- [ ] `exclamation-slash` P1  _(also: exclamation-mark-slash)_
+- [ ] `funnel-xmark` P1  _(also: funnel-x)_
 - [x] `id-badge` P1
+- [ ] `id-verified` P1
 - [x] `info` P1
+- [ ] `loader-pinwheel` P1
 - [x] `octagon` P1
 - [x] `octagon-alert` P1
+- [ ] `octagon-minus` P1
 - [x] `octagon-xmark` P1
+- [ ] `police-badge` P1
+- [ ] `printer-check` P1
+- [ ] `printer-xmark` P1  _(also: printer-x)_
 - [x] `question` P1
+- [ ] `radioactive-alert` P1
+- [ ] `security-check` P1
+- [ ] `security-warning` P1
 - [x] `spinner` P1
 - [x] `square-check` P1  _(also: check-square)_
 - [x] `square-minus` P1  _(also: minus-square)_
 - [x] `square-plus` P1  _(also: plus-square)_
 - [x] `square-xmark` P1  _(also: times-square, xmark-square)_
+- [ ] `structure-check` P1
+- [ ] `task-check` P1  _(also: task-done)_
+- [ ] `triangle-alert` P1
 - [x] `triangle-exclamation` P1  _(also: exclamation-triangle, warning)_
+- [ ] `triangle-plus` P1  _(also: add-triangle, triangle-plus-2)_
+- [ ] `unread-check` P1  _(also: check-unread)_
+- [ ] `watch-check` P1  _(also: device-watch-check)_
+- [ ] `work-alert` P1
 - [x] `xmark` P1  _(also: close, multiply, remove, times)_
+- [ ] `badge-dollar-sign` P2
+- [ ] `badge-indian-rupee` P2
+- [ ] `badge-japanese-yen` P2
+- [ ] `badge-pound-sterling` P2
 - [x] `check-to-slot` P2  _(also: vote-yea)_
+- [ ] `circle-info-diamond` P2  _(also: information-diamond)_
+- [ ] `exclamation-big-slash` P2  _(also: exclamation-mark-big-slash)_
+- [ ] `id-not-verified` P2
+- [ ] `identity-card-check` P2
+- [ ] `line-top-xmark` P2  _(also: x-line-top)_
+- [ ] `pay-by-check` P2
+- [ ] `badge-russian-ruble` P3
+- [ ] `badge-swiss-franc` P3
+- [ ] `badge-turkish-lira` P3
 
-## Animals (49/49)
+## Animals (49/56)
 
 - [x] `bat` P3
 - [x] `bear` P3
@@ -65,8 +105,10 @@
 - [x] `camel` P3
 - [x] `cat` P3
 - [x] `chicken` P3
+- [ ] `chicken-thighs` P3
 - [x] `cow` P3
 - [x] `crab` P3
+- [ ] `cricket-bat` P3
 - [x] `crow` P3
 - [x] `deer` P3
 - [x] `dog` P3
@@ -83,6 +125,7 @@
 - [x] `hippo` P3
 - [x] `horse` P3
 - [x] `horse-head` P3
+- [ ] `horse-saddle` P3
 - [x] `kiwi-bird` P3
 - [x] `lion` P3
 - [x] `locust` P3
@@ -93,21 +136,31 @@
 - [x] `otter` P3
 - [x] `owl` P3
 - [x] `paw` P3
+- [ ] `paw-print` P3
 - [x] `penguin` P3
 - [x] `pig` P3
 - [x] `rabbit` P3
 - [x] `rat` P3
+- [ ] `rocking-horse` P3
+- [ ] `rubber-duck` P3
 - [x] `shark` P3
 - [x] `sheep` P3
 - [x] `snail` P3
 - [x] `spider` P3
 - [x] `squirrel` P3
 - [x] `turtle` P3
+- [ ] `turtle-neck` P3
 - [x] `whale` P3
 - [x] `worm` P3
 
-## Arrows & Navigation (129/129)
+## Arrows & Navigation (129/344)
 
+- [ ] `3d-move` P1  _(also: three-d-move)_
+- [ ] `3d-rotate` P1  _(also: three-d-rotate)_
+- [ ] `ai-expand` P1
+- [ ] `analytics-down` P1
+- [ ] `analytics-up` P1
+- [ ] `angle` P1
 - [x] `angle-down` P1
 - [x] `angle-left` P1
 - [x] `angle-right` P1
@@ -116,17 +169,30 @@
 - [x] `angles-left` P1  _(also: angle-double-left)_
 - [x] `angles-right` P1  _(also: angle-double-right)_
 - [x] `angles-up` P1  _(also: angle-double-up)_
+- [ ] `arrow-diagonal` P1
 - [x] `arrow-down` P1
+- [ ] `arrow-horizontal` P1
 - [x] `arrow-left` P1
+- [ ] `arrow-merge` P1  _(also: arrows-merge)_
+- [ ] `arrow-reload` P1
 - [x] `arrow-right` P1
+- [ ] `arrow-shrink` P1
 - [x] `arrow-up` P1
+- [ ] `arrow-vertical` P1
 - [x] `arrows-rotate` P1  _(also: refresh, sync)_
 - [x] `arrows-spin` P1
+- [ ] `arrows-split` P1  _(also: arrow-split, arrows-split-2)_
+- [ ] `bounce-left` P1
+- [ ] `bounce-right` P1
+- [ ] `bow-arrow` P1
+- [ ] `card-exchange` P1
 - [x] `caret-down` P1
 - [x] `caret-left` P1
 - [x] `caret-right` P1
 - [x] `caret-up` P1
 - [x] `chevron-down` P1
+- [ ] `chevron-first` P1
+- [ ] `chevron-last` P1
 - [x] `chevron-left` P1
 - [x] `chevron-right` P1
 - [x] `chevron-up` P1
@@ -137,69 +203,198 @@
 - [x] `compress` P1
 - [x] `currency-exchange` P1
 - [x] `delete-left` P1  _(also: backspace)_
+- [ ] `direction-left` P1
+- [ ] `direction-right` P1
 - [x] `down-long` P1  _(also: long-arrow-alt-down)_
+- [ ] `drag-left` P1
+- [ ] `drag-right` P1
 - [x] `eject` P1
+- [ ] `elearning-exchange` P1
+- [ ] `escalator-down` P1
+- [ ] `escalator-up` P1
+- [ ] `exchange-bitcoin` P1
+- [ ] `exchange-dollar` P1
 - [x] `expand` P1
+- [ ] `expand-paragraph` P1
+- [ ] `flip-left` P1
+- [ ] `flip-right` P1
+- [ ] `horizontal-resize` P1
+- [ ] `job-share` P1
+- [ ] `keyframe-left` P1
+- [ ] `keyframe-right` P1
 - [x] `left-long` P1  _(also: long-arrow-alt-left)_
 - [x] `left-right` P1  _(also: arrows-alt-h)_
+- [ ] `left-triangle` P1
+- [ ] `look-left` P1
+- [ ] `look-right` P1
 - [x] `maximize` P1  _(also: expand-arrows-alt)_
 - [x] `minimize` P1  _(also: compress-arrows-alt)_
+- [ ] `move-3d` P1  _(also: move-three-d)_
+- [ ] `move-bottom` P1
+- [ ] `move-diagonal` P1
+- [ ] `move-down` P1
+- [ ] `move-horizontal` P1
+- [ ] `move-left` P1
+- [ ] `move-right` P1
+- [ ] `move-to` P1
+- [ ] `move-top` P1
+- [ ] `move-up` P1
+- [ ] `move-vertical` P1
+- [ ] `pilcrow-left` P1
+- [ ] `pilcrow-right` P1
+- [ ] `pointing-left` P1
+- [ ] `pointing-right` P1
+- [ ] `redo-dot` P1
 - [x] `repeat` P1
 - [x] `repeat-one` P1
+- [ ] `repeat-slash` P1  _(also: repeat-off)_
 - [x] `reply` P1  _(also: mail-reply)_
 - [x] `reply-all` P1  _(also: mail-reply-all)_
 - [x] `resize` P1
+- [ ] `resize-field` P1
 - [x] `retweet` P1
 - [x] `right-left` P1  _(also: exchange-alt)_
 - [x] `right-long` P1  _(also: long-arrow-alt-right)_
+- [ ] `right-triangle` P1
 - [x] `rotate` P1  _(also: sync-alt)_
+- [ ] `rotate-3d` P1  _(also: rotate-three-d)_
+- [ ] `rotate-clockwise` P1
+- [ ] `rotate-crop` P1
 - [x] `rotate-left` P1  _(also: rotate-back, rotate-backward, undo-alt)_
 - [x] `rotate-right` P1  _(also: redo-alt, rotate-forward)_
 - [x] `share` P1  _(also: mail-forward)_
+- [ ] `share-knowledge` P1
+- [ ] `share-location` P1
 - [x] `share-nodes` P1  _(also: share-alt)_
+- [ ] `share-slash` P1  _(also: share-off)_
 - [x] `shuffle` P1  _(also: random)_
+- [ ] `shut-down` P1
+- [ ] `sing-left` P1
+- [ ] `sing-right` P1
 - [x] `sort` P1  _(also: unsorted)_
+- [ ] `sort-descending` P1
 - [x] `sort-down` P1  _(also: sort-desc)_
 - [x] `sort-up` P1  _(also: sort-asc)_
+- [ ] `sorting-down` P1
+- [ ] `sorting-up` P1
+- [ ] `start-up` P1
+- [ ] `stroke-left` P1
+- [ ] `stroke-right` P1
+- [ ] `swipe-down` P1
+- [ ] `swipe-left` P1
+- [ ] `swipe-right` P1
+- [ ] `swipe-up` P1
+- [ ] `trade-down` P1
+- [ ] `trade-up` P1
+- [ ] `transition-left` P1
+- [ ] `transition-right` P1
+- [ ] `trending-down` P1
+- [ ] `trending-up` P1
+- [ ] `triangle-right` P1
 - [x] `turn-down` P1  _(also: level-down-alt)_
 - [x] `turn-up` P1  _(also: level-up-alt)_
+- [ ] `undo-dot` P1
 - [x] `up-down` P1  _(also: arrows-alt-v)_
 - [x] `up-long` P1  _(also: long-arrow-alt-up)_
+- [ ] `vertical-resize` P1
+- [ ] `waterfall-down` P1
+- [ ] `waterfall-up` P1
+- [ ] `a-arrow-down` P2
+- [ ] `a-arrow-up` P2
+- [ ] `ai-auto-rotate` P2
+- [ ] `angles-down-up` P2  _(also: chevrons-down-up)_
+- [ ] `angles-left-right` P2  _(also: chevrons-left-right)_
+- [ ] `angles-left-right-ellipsis` P2  _(also: chevrons-left-right-ellipsis)_
+- [ ] `angles-right-left` P2  _(also: chevrons-right-left)_
+- [ ] `arrow-all-direction` P2
+- [ ] `arrow-big-down-dash` P2
+- [ ] `arrow-big-left-dash` P2
+- [ ] `arrow-big-right-dash` P2
+- [ ] `arrow-big-up-dash` P2
+- [ ] `arrow-data-transfer-diagonal` P2
+- [ ] `arrow-data-transfer-horizontal` P2
+- [ ] `arrow-data-transfer-vertical` P2
 - [x] `arrow-down-1-9` P2  _(also: sort-numeric-asc, sort-numeric-down)_
 - [x] `arrow-down-9-1` P2  _(also: sort-numeric-desc, sort-numeric-down-alt)_
 - [x] `arrow-down-a-z` P2  _(also: sort-alpha-asc, sort-alpha-down)_
+- [ ] `arrow-down-double` P2
+- [ ] `arrow-down-from-line` P2
+- [ ] `arrow-down-left` P2
 - [x] `arrow-down-long` P2  _(also: long-arrow-down)_
+- [ ] `arrow-down-narrow-wide` P2
+- [ ] `arrow-down-one-zero` P2
+- [ ] `arrow-down-right` P2
 - [x] `arrow-down-short-wide` P2  _(also: sort-amount-desc, sort-amount-down-alt)_
+- [ ] `arrow-down-to-dot` P2
 - [x] `arrow-down-up-across-line` P2
 - [x] `arrow-down-up-lock` P2
+- [ ] `arrow-down-wide-narrow` P2
 - [x] `arrow-down-wide-short` P2  _(also: sort-amount-asc, sort-amount-down)_
 - [x] `arrow-down-z-a` P2  _(also: sort-alpha-desc, sort-alpha-down-alt)_
+- [ ] `arrow-down-zero-one` P2
+- [ ] `arrow-elbow-left` P2
+- [ ] `arrow-elbow-right` P2
+- [ ] `arrow-expand-diagonal` P2
+- [ ] `arrow-left-double` P2
+- [ ] `arrow-left-from-line` P2
 - [x] `arrow-left-long` P2  _(also: long-arrow-left)_
 - [x] `arrow-left-rotate` P2  _(also: arrow-rotate-back, arrow-rotate-backward, arrow-rotate-left, undo)_
+- [ ] `arrow-left-to-line` P2
+- [ ] `arrow-move-down-left` P2
+- [ ] `arrow-move-down-right` P2
+- [ ] `arrow-move-left-down` P2
+- [ ] `arrow-move-left-up` P2
+- [ ] `arrow-move-right-down` P2
+- [ ] `arrow-move-right-up` P2
+- [ ] `arrow-move-up-left` P2
+- [ ] `arrow-move-up-right` P2
+- [ ] `arrow-out-down-left` P2
+- [ ] `arrow-out-down-right` P2
+- [ ] `arrow-out-up-left` P2
+- [ ] `arrow-out-up-right` P2
+- [ ] `arrow-reload-horizontal` P2
+- [ ] `arrow-reload-vertical` P2
 - [x] `arrow-right-arrow-left` P2  _(also: exchange)_
+- [ ] `arrow-right-double` P2
+- [ ] `arrow-right-enter` P2
+- [ ] `arrow-right-exit` P2
 - [x] `arrow-right-from-bracket` P2  _(also: sign-out)_
 - [x] `arrow-right-from-file` P2  _(also: file-export)_
+- [ ] `arrow-right-from-line` P2
 - [x] `arrow-right-long` P2  _(also: long-arrow-right)_
 - [x] `arrow-right-rotate` P2  _(also: arrow-rotate-forward, arrow-rotate-right, redo)_
 - [x] `arrow-right-to-bracket` P2  _(also: sign-in)_
 - [x] `arrow-right-to-city` P2
 - [x] `arrow-right-to-file` P2  _(also: file-import)_
+- [ ] `arrow-right-to-line` P2
 - [x] `arrow-trend-down` P2
 - [x] `arrow-trend-up` P2
+- [ ] `arrow-turn-backward` P2
 - [x] `arrow-turn-down` P2  _(also: level-down)_
+- [ ] `arrow-turn-forward` P2
 - [x] `arrow-turn-up` P2  _(also: level-up)_
 - [x] `arrow-up-1-9` P2  _(also: sort-numeric-up)_
 - [x] `arrow-up-9-1` P2  _(also: sort-numeric-up-alt)_
 - [x] `arrow-up-a-z` P2  _(also: sort-alpha-up)_
+- [ ] `arrow-up-double` P2
 - [x] `arrow-up-from-bracket` P2
+- [ ] `arrow-up-from-dot` P2
 - [x] `arrow-up-from-ground-water` P2
+- [ ] `arrow-up-from-line` P2
 - [x] `arrow-up-from-water-pump` P2
+- [ ] `arrow-up-left` P2
 - [x] `arrow-up-long` P2  _(also: long-arrow-up)_
+- [ ] `arrow-up-narrow-wide` P2
+- [ ] `arrow-up-one-zero` P2
+- [ ] `arrow-up-right` P2
 - [x] `arrow-up-right-dots` P2
 - [x] `arrow-up-right-from-square` P2  _(also: external-link)_
+- [ ] `arrow-up-right-stack` P2
 - [x] `arrow-up-short-wide` P2  _(also: sort-amount-up-alt)_
+- [ ] `arrow-up-wide-narrow` P2
 - [x] `arrow-up-wide-short` P2  _(also: sort-amount-up)_
 - [x] `arrow-up-z-a` P2  _(also: sort-alpha-up-alt)_
+- [ ] `arrow-up-zero-one` P2
 - [x] `arrows-down-to-line` P2
 - [x] `arrows-left-right` P2  _(also: arrows-h)_
 - [x] `arrows-left-right-to-line` P2
@@ -211,7 +406,10 @@
 - [x] `arrows-turn-to-dots` P2
 - [x] `arrows-up-down` P2  _(also: arrows-v)_
 - [x] `arrows-up-down-left-right` P2  _(also: arrows)_
+- [ ] `arrows-up-from-line` P2
 - [x] `arrows-up-to-line` P2
+- [ ] `caret-up-down` P2
+- [ ] `chevron-double-close` P2
 - [x] `circle-arrow-down` P2  _(also: arrow-circle-down)_
 - [x] `circle-arrow-left` P2  _(also: arrow-circle-left)_
 - [x] `circle-arrow-right` P2  _(also: arrow-circle-right)_
@@ -220,11 +418,65 @@
 - [x] `circle-chevron-left` P2  _(also: chevron-circle-left)_
 - [x] `circle-chevron-right` P2  _(also: chevron-circle-right)_
 - [x] `circle-chevron-up` P2  _(also: chevron-circle-up)_
+- [ ] `column-left-plus` P2  _(also: add-column-left, columns-plus-left)_
+- [ ] `column-right-plus` P2  _(also: add-column-right, columns-plus-right)_
+- [ ] `corner-down-left` P2
+- [ ] `corner-down-right` P2
+- [ ] `corner-left-down` P2
+- [ ] `corner-left-up` P2
+- [ ] `corner-right-down` P2
+- [ ] `corner-right-up` P2
+- [ ] `corner-up-left` P2
+- [ ] `corner-up-right` P2
+- [ ] `curvy-left-direction` P2
+- [ ] `curvy-left-right-direction` P2
+- [ ] `curvy-right-direction` P2
+- [ ] `curvy-up-down-direction` P2
+- [ ] `decimals-arrow-left` P2
+- [ ] `decimals-arrow-right` P2
+- [ ] `distribute-horizontal-left` P2
+- [ ] `distribute-horizontal-right` P2
 - [x] `down-left-and-up-right-to-center` P2  _(also: compress-alt)_
+- [ ] `fading-arrow-up` P2
 - [x] `group-arrows-rotate` P2
+- [ ] `insert-column-left` P2
+- [ ] `insert-column-right` P2
+- [ ] `insert-row-down` P2
+- [ ] `insert-row-up` P2
+- [ ] `laurel-wreath-left` P2
+- [ ] `laurel-wreath-right` P2
+- [ ] `left-to-right-block-quote` P2
+- [ ] `left-to-right-list-bullet` P2
+- [ ] `left-to-right-list-dash` P2
+- [ ] `left-to-right-list-number` P2
+- [ ] `left-to-right-list-star` P2
+- [ ] `left-to-right-list-triangle` P2
+- [ ] `move-down-left` P2
+- [ ] `move-down-right` P2
+- [ ] `move-up-left` P2
+- [ ] `move-up-right` P2
+- [ ] `node-move-down` P2
+- [ ] `node-move-up` P2
+- [ ] `panels-left-bottom` P2
+- [ ] `panels-right-bottom` P2
+- [ ] `panels-top-left` P2
+- [ ] `push-up-bar` P2
+- [ ] `resize-field-rectangle` P2
 - [x] `right-from-bracket` P2  _(also: sign-out-alt)_
 - [x] `right-to-bracket` P2  _(also: sign-in-alt)_
+- [ ] `right-to-left-block-quote` P2
+- [ ] `right-to-left-list-bullet` P2
+- [ ] `right-to-left-list-dash` P2
+- [ ] `right-to-left-list-number` P2
+- [ ] `right-to-left-list-triangle` P2
+- [ ] `rotate-bottom-left` P2
+- [ ] `rotate-bottom-right` P2
+- [ ] `rotate-ccw-key` P2
+- [ ] `rotate-top-left` P2
+- [ ] `rotate-top-right` P2
 - [x] `share-from-square` P2  _(also: share-square)_
+- [ ] `sort-by-down` P2
+- [ ] `sort-by-up` P2
 - [x] `square-arrow-up-right` P2  _(also: external-link-square)_
 - [x] `square-caret-down` P2  _(also: caret-square-down)_
 - [x] `square-caret-left` P2  _(also: caret-square-left)_
@@ -232,58 +484,199 @@
 - [x] `square-caret-up` P2  _(also: caret-square-up)_
 - [x] `square-share-nodes` P2  _(also: share-alt-square)_
 - [x] `square-up-right` P2  _(also: external-link-square-alt)_
+- [ ] `tongue-wink-left` P2
+- [ ] `tongue-wink-right` P2
+- [ ] `trending-up-down` P2
+- [ ] `u-turn-left` P2
+- [ ] `u-turn-right` P2
+- [ ] `unfold-more-down` P2
+- [ ] `unfold-more-up` P2
 - [x] `up-down-left-right` P2  _(also: arrows-alt)_
 - [x] `up-right-and-down-left-from-center` P2  _(also: expand-alt)_
 - [x] `up-right-from-square` P2  _(also: external-link-alt)_
+- [ ] `waves-arrow-down` P2
+- [ ] `waves-arrow-up` P2
+- [ ] `workout-warm-up` P2
 - [x] `arrows-down-to-people` P3
 - [x] `jet-fighter-up` P3
 
-## Charts & Data (32/32)
+## Charts & Data (32/118)
 
 - [x] `activity` P2
+- [ ] `activity-spark` P2
+- [ ] `acute` P2
+- [ ] `algorithm` P2
+- [ ] `analytics` P2
+- [ ] `approximately-equal` P2
+- [ ] `bar-chart-horizontal` P2
+- [ ] `bar-chart-slash` P2  _(also: bar-chart-off, chart-bar-off, chart-bar-slash)_
+- [ ] `board-math` P2
 - [x] `calculator` P2
+- [ ] `chart-analysis` P2
 - [x] `chart-area` P2  _(also: area-chart)_
+- [ ] `chart-average` P2
 - [x] `chart-bar` P2  _(also: bar-chart)_
+- [ ] `chart-bar-decreasing` P2
+- [ ] `chart-bar-increasing` P2
+- [ ] `chart-bar-stacked` P2
+- [ ] `chart-breakout` P2
 - [x] `chart-bubble` P2
+- [ ] `chart-candle` P2
 - [x] `chart-candlestick` P2
 - [x] `chart-column` P2
+- [ ] `chart-column-decreasing` P2
+- [ ] `chart-column-dots` P2
+- [ ] `chart-column-increasing` P2
+- [ ] `chart-column-stacked` P2
+- [ ] `chart-decrease` P2
 - [x] `chart-diagram` P2
 - [x] `chart-donut` P2
+- [ ] `chart-down` P2
+- [ ] `chart-evaluation` P2
 - [x] `chart-funnel` P2
 - [x] `chart-gantt` P2
+- [ ] `chart-high-low` P2
 - [x] `chart-histogram` P2
+- [ ] `chart-increase` P2
 - [x] `chart-line` P2  _(also: line-chart)_
+- [ ] `chart-line-data` P2
+- [ ] `chart-maximum` P2
+- [ ] `chart-medium` P2
+- [ ] `chart-minimum` P2
+- [ ] `chart-network` P2
+- [ ] `chart-no-axes-column` P2
+- [ ] `chart-no-axes-column-decreasing` P2
+- [ ] `chart-no-axes-column-increasing` P2
+- [ ] `chart-no-axes-combined` P2
+- [ ] `chart-no-axes-gantt` P2
 - [x] `chart-pie` P2  _(also: pie-chart)_
 - [x] `chart-radar` P2
+- [ ] `chart-relationship` P2
+- [ ] `chart-ring` P2
+- [ ] `chart-rose` P2
 - [x] `chart-scatter` P2
 - [x] `chart-simple` P2
 - [x] `chart-spline` P2
+- [ ] `chart-up` P2
 - [x] `chart-waterfall` P2
+- [ ] `congruent-to` P2
+- [ ] `cos` P2
+- [ ] `cosine` P2
+- [ ] `covariate` P2
 - [x] `diagram-next` P2
 - [x] `diagram-predecessor` P2
 - [x] `diagram-project` P2  _(also: project-diagram)_
 - [x] `diagram-successor` P2
+- [ ] `estimate` P2
+- [ ] `flow` P2
+- [ ] `flow-connection` P2
+- [ ] `flowchart` P2
+- [ ] `function-of-xmark` P2  _(also: function-of-x)_
 - [x] `function-square` P2
 - [x] `gauge` P2  _(also: dashboard, gauge-med, tachometer-alt-average)_
 - [x] `gauge-high` P2  _(also: tachometer-alt, tachometer-alt-fast)_
 - [x] `gauge-simple` P2  _(also: gauge-simple-med, tachometer-average)_
 - [x] `gauge-simple-high` P2  _(also: tachometer, tachometer-fast)_
+- [ ] `greater-than-or-equal` P2
+- [ ] `hierarchy` P2
+- [ ] `hyperbole` P2
+- [ ] `inequality` P2
+- [ ] `insert-pi` P2
+- [ ] `less-than-or-equal` P2
+- [ ] `market-analysis` P2
+- [ ] `market-order` P2
+- [ ] `math` P2
+- [ ] `matrix` P2
+- [ ] `n-th-root` P2
+- [ ] `node-edit` P2
+- [ ] `obtuse` P2
+- [ ] `parabola` P2
+- [ ] `pathfinder-divide` P2
+- [ ] `pi-minus` P2  _(also: remove-pi)_
 - [x] `pi-symbol` P2
+- [ ] `qq-plot` P2
+- [ ] `radical` P2
+- [ ] `root-first-bracket` P2
+- [ ] `root-second-bracket` P2
+- [ ] `root-third-bracket` P2
 - [x] `sigma` P2
+- [ ] `sin` P2
+- [ ] `sine` P2
+- [ ] `sorting` P2
+- [ ] `sorting-az` P2  _(also: sorting-az01, sorting-az02)_
+- [ ] `sorting-nine-one` P2
+- [ ] `sorting-one-nine` P2
+- [ ] `sorting-za` P2  _(also: sorting-za01)_
+- [ ] `structure` P2
+- [ ] `structure-fail` P2
+- [ ] `summation` P2
+- [ ] `tangent` P2
 - [x] `timeline` P2
+- [ ] `timeline-event` P2
+- [ ] `timeline-list` P2
 - [x] `variable` P2
+- [ ] `variable-minus` P2  _(also: variable-remove)_
+- [ ] `variable-plus` P2  _(also: variable-add)_
+- [ ] `variable-xmark` P2  _(also: x-variable)_
+- [ ] `wave-sine` P2
+- [ ] `workflow` P2
 
-## Commerce & Money (111/111)
+## Commerce & Money (111/316)
 
+- [ ] `ai-scan` P1
+- [ ] `auction` P1
 - [x] `bag-shopping` P1  _(also: shopping-bag)_
+- [ ] `banknote-xmark` P1  _(also: banknote-x)_
 - [x] `barcode` P1
 - [x] `basket-shopping` P1  _(also: shopping-basket)_
+- [ ] `bitcoin-bag` P1
+- [ ] `bitcoin-cloud` P1
+- [ ] `bitcoin-cpu` P1
+- [ ] `bitcoin-database` P1
+- [ ] `bitcoin-down` P1
+- [ ] `bitcoin-envelope` P1  _(also: bitcoin-mail)_
+- [ ] `bitcoin-eye` P1
+- [ ] `bitcoin-filter` P1
+- [ ] `bitcoin-flashdisk` P1
+- [ ] `bitcoin-gear` P1  _(also: bitcoin-setting)_
+- [ ] `bitcoin-graph` P1
+- [ ] `bitcoin-invoice` P1
+- [ ] `bitcoin-key` P1
+- [ ] `bitcoin-location` P1
+- [ ] `bitcoin-lock` P1
+- [ ] `bitcoin-mind` P1
+- [ ] `bitcoin-mobile` P1  _(also: bitcoin-smartphone)_
+- [ ] `bitcoin-money` P1
+- [ ] `bitcoin-presentation` P1
+- [ ] `bitcoin-receipt` P1
+- [ ] `bitcoin-receive` P1
+- [ ] `bitcoin-safe` P1
+- [ ] `bitcoin-search` P1
+- [ ] `bitcoin-send` P1
+- [ ] `bitcoin-shield` P1
+- [ ] `bitcoin-shopping` P1
 - [x] `bitcoin-sign` P1
+- [ ] `bitcoin-store` P1
+- [ ] `bitcoin-tag` P1
+- [ ] `bitcoin-target` P1
+- [ ] `bitcoin-transaction` P1
+- [ ] `bitcoin-up` P1
+- [ ] `bitcoin-wallet` P1
+- [ ] `bitcoin-withdraw` P1
+- [ ] `boom-box` P1
+- [ ] `bounding-box` P1
 - [x] `box` P1
 - [x] `box-check` P1
+- [ ] `box-delivered` P1  _(also: package-delivered)_
+- [ ] `box-dimensions` P1  _(also: package-dimensions)_
 - [x] `box-minus` P1
+- [ ] `box-moving` P1  _(also: package-moving)_
 - [x] `box-open` P1
 - [x] `box-plus` P1
+- [ ] `box-process` P1  _(also: package-process)_
+- [ ] `box-receive` P1  _(also: package-receive)_
+- [ ] `box-search` P1  _(also: package-search)_
+- [ ] `box-sent` P1  _(also: package-sent)_
 - [x] `box-tissue` P1
 - [x] `box-unarchive` P1
 - [x] `box-xmark` P1
@@ -293,63 +686,189 @@
 - [x] `cart-shopping` P1  _(also: shopping-cart)_
 - [x] `cart-xmark` P1
 - [x] `cash-register` P1
+- [ ] `cashback` P1
+- [ ] `cashback-bitcoin` P1
+- [ ] `cashback-euro` P1
+- [ ] `cashback-pound` P1
+- [ ] `cashback-yen` P1
 - [x] `cent-sign` P1
 - [x] `coins` P1
+- [ ] `coins-bitcoin` P1
+- [ ] `coins-dollar` P1
+- [ ] `coins-euro` P1
+- [ ] `coins-pound` P1
+- [ ] `coins-swap` P1
+- [ ] `coins-yen` P1
 - [x] `contactless` P1
+- [ ] `coupon-percent` P1
 - [x] `credit-card` P1  _(also: credit-card-alt)_
+- [ ] `delivery-box` P1
+- [ ] `delivery-delay` P1
+- [ ] `delivery-secure` P1
+- [ ] `delivery-sent` P1
+- [ ] `delivery-tracking` P1
+- [ ] `delivery-view` P1
+- [ ] `dirham` P1
+- [ ] `discount-tag` P1
+- [ ] `dollar-receive` P1
+- [ ] `dollar-send` P1
 - [x] `dollar-sign` P1  _(also: dollar, usd)_
 - [x] `dolly-box` P1  _(also: dolly)_
 - [x] `dolly-flatbed` P1  _(also: cart-flatbed)_
+- [ ] `dump-truck` P1
+- [ ] `euro-receive` P1
+- [ ] `euro-send` P1
 - [x] `euro-sign` P1  _(also: eur, euro)_
+- [ ] `garbage-truck` P1
+- [ ] `garden-cart` P1
 - [x] `gift` P1
+- [ ] `gift-card` P1
+- [ ] `gold` P1
+- [ ] `gold-buy` P1
+- [ ] `gold-ingots` P1
+- [ ] `gold-sell` P1
+- [ ] `hot-price` P1
+- [ ] `invoice-plus` P1  _(also: add-invoice)_
+- [ ] `iris-scan` P1
+- [ ] `japanese-yen` P1
 - [x] `landmark` P1
 - [x] `landmark-dome` P1  _(also: landmark-alt)_
 - [x] `landmark-flag` P1
+- [ ] `lift-truck` P1
+- [ ] `limit-order` P1
+- [ ] `loyalty-card` P1
+- [ ] `meal-scan` P1
+- [ ] `money-bag` P1
 - [x] `money-bill` P1
 - [x] `money-bills` P1
 - [x] `money-check` P1
+- [ ] `money-exchange` P1
+- [ ] `money-lock` P1
+- [ ] `money-minus` P1  _(also: money-remove)_
+- [ ] `money-plus` P1  _(also: add-money, money-add)_
+- [ ] `money-receive` P1
+- [ ] `money-safe` P1
+- [ ] `money-security` P1
+- [ ] `money-send` P1
 - [x] `naira-sign` P1
+- [ ] `paper-bag` P1
 - [x] `parachute-box` P1
+- [ ] `payment` P1
+- [ ] `payment-success` P1
 - [x] `piggy-bank` P1
+- [ ] `pound-receive` P1
+- [ ] `pound-send` P1
+- [ ] `pound-sterling` P1
+- [ ] `product-loading` P1
+- [ ] `profit` P1
+- [ ] `promotion` P1
 - [x] `qrcode` P1
 - [x] `receipt` P1
+- [ ] `receipt-cent` P1
+- [ ] `receipt-dollar` P1
+- [ ] `receipt-euro` P1
 - [x] `receipt-refund` P1
+- [ ] `receipt-text` P1
+- [ ] `riyal` P1
+- [ ] `rupee-shield` P1
 - [x] `rupee-sign` P1  _(also: rupee)_
 - [x] `sack-dollar` P1
 - [x] `sack-xmark` P1
+- [ ] `safe-box` P1
+- [ ] `safe-delivery` P1
+- [ ] `sale-tag` P1
+- [ ] `saudi-riyal` P1
+- [ ] `savings` P1
 - [x] `scan-barcode` P1
+- [ ] `scan-eye` P1
+- [ ] `scan-heart` P1
+- [ ] `scan-image` P1
 - [x] `scan-line` P1
+- [ ] `scan-search` P1
+- [ ] `scan-text` P1
+- [ ] `semi-truck` P1
+- [ ] `sending-order` P1
 - [x] `shilling-sign` P1
+- [ ] `shipment-tracking` P1
+- [ ] `shipping-center` P1
+- [ ] `shipping-loading` P1
 - [x] `shop` P1  _(also: store-alt)_
 - [x] `shop-lock` P1
 - [x] `shop-slash` P1  _(also: store-alt-slash)_
 - [x] `sign-hanging` P1  _(also: sign)_
 - [x] `sterling-sign` P1  _(also: gbp, pound-sign)_
 - [x] `store` P1
+- [ ] `store-location` P1
+- [ ] `store-management` P1
+- [ ] `store-minus` P1  _(also: store-remove)_
+- [ ] `store-plus` P1  _(also: store-add)_
 - [x] `store-slash` P1
+- [ ] `store-verified` P1
 - [x] `tag` P1
+- [ ] `tag-plus` P1
+- [ ] `tag-xmark` P1  _(also: tag-cancel, tag-x)_
 - [x] `tags` P1
+- [ ] `tanker-truck` P1
+- [ ] `taxes` P1
 - [x] `ticket` P1
+- [ ] `ticket-check` P1
+- [ ] `ticket-minus` P1
+- [ ] `ticket-percent` P1
+- [ ] `ticket-plus` P1
 - [x] `ticket-simple` P1  _(also: ticket-alt)_
+- [ ] `ticket-slash` P1
+- [ ] `ticket-star` P1
+- [ ] `ticket-xmark` P1  _(also: ticket-x)_
+- [ ] `tow-truck` P1
+- [ ] `transaction` P1
+- [ ] `travel-bag` P1
 - [x] `truck` P1
 - [x] `truck-droplet` P1
+- [ ] `truck-electric` P1
 - [x] `truck-fast` P1  _(also: shipping-fast)_
 - [x] `truck-field` P1
 - [x] `truck-front` P1
 - [x] `truck-monster` P1
 - [x] `truck-moving` P1
 - [x] `truck-plane` P1
+- [ ] `truck-return` P1
 - [x] `vault` P1
+- [ ] `voucher` P1
 - [x] `wallet` P1
 - [x] `wallet-cards` P1
+- [ ] `wallet-check` P1  _(also: wallet-done)_
+- [ ] `wallet-minimal` P1
+- [ ] `wallet-minus` P1  _(also: wallet-remove)_
+- [ ] `wallet-plus` P1  _(also: wallet-add)_
 - [x] `warehouse` P1
+- [ ] `yen-receive` P1
+- [ ] `yen-send` P1
 - [x] `yen-sign` P1  _(also: cny, jpy, rmb, yen)_
+- [ ] `yuan-sign` P1  _(also: currency-yuan)_
+- [ ] `ai-scan-text` P2
 - [x] `bangladeshi-taka-sign` P2
+- [ ] `banknote-arrow-down` P2
+- [ ] `banknote-arrow-up` P2
+- [ ] `bitcoin-credit-card` P2
+- [ ] `bitcoin-pie-chart` P2
+- [ ] `bitcoin-piggy-bank` P2
+- [ ] `box-out-of-stock` P2  _(also: package-out-of-stock)_
 - [x] `cart-arrow-down` P2
 - [x] `cart-flatbed-suitcase` P2  _(also: luggage-cart)_
 - [x] `circle-dollar-to-slot` P2  _(also: donate)_
+- [ ] `credit-card-accept` P2
+- [ ] `credit-card-change` P2
+- [ ] `credit-card-defrost` P2
+- [ ] `credit-card-freeze` P2
+- [ ] `credit-card-link` P2
+- [ ] `credit-card-not-accept` P2
+- [ ] `credit-card-not-found` P2
+- [ ] `credit-card-plus` P2  _(also: credit-card-add)_
+- [ ] `credit-card-pos` P2
 - [x] `credit-card-slash` P2
+- [ ] `credit-card-validation` P2
 - [x] `indian-rupee-sign` P2  _(also: indian-rupee, inr)_
+- [ ] `money-bag-time` P2
 - [x] `money-bill-1` P2  _(also: money-bill-alt)_
 - [x] `money-bill-1-wave` P2  _(also: money-bill-wave-alt)_
 - [x] `money-bill-transfer` P2
@@ -357,10 +876,37 @@
 - [x] `money-bill-wave` P2
 - [x] `money-bill-wheat` P2
 - [x] `money-check-dollar` P2  _(also: money-check-alt)_
+- [ ] `money-not-found` P2
+- [ ] `money-receive-flow` P2
+- [ ] `money-saving-jar` P2
+- [ ] `money-send-flow` P2
 - [x] `qr-code-scan` P2
+- [ ] `receipt-indian-rupee` P2
+- [ ] `receipt-japanese-yen` P2
+- [ ] `receipt-pound-sterling` P2
+- [ ] `save-money-dollar` P2
+- [ ] `save-money-euro` P2
+- [ ] `save-money-pound` P2
+- [ ] `save-money-yen` P2
+- [ ] `shopping-bag-check` P2
+- [ ] `shopping-bag-heart` P2  _(also: shopping-bag-favorite)_
+- [ ] `shopping-bag-minus` P2  _(also: shopping-bag-remove)_
+- [ ] `shopping-bag-plus` P2  _(also: shopping-bag-add)_
+- [ ] `shopping-basket-check` P2  _(also: shopping-basket-done)_
+- [ ] `shopping-basket-check-in` P2
+- [ ] `shopping-basket-check-out` P2
+- [ ] `shopping-basket-heart` P2  _(also: shopping-basket-favorite)_
+- [ ] `shopping-basket-minus` P2  _(also: shopping-basket-remove)_
+- [ ] `shopping-basket-plus` P2  _(also: shopping-basket-add)_
+- [ ] `shopping-basket-secure` P2
+- [ ] `shopping-cart-check-in` P2
+- [ ] `shopping-cart-check-out` P2
+- [ ] `shopping-cart-heart` P2  _(also: shopping-cart-favorite)_
+- [ ] `shopping-cart-slash` P2  _(also: shopping-cart-off)_
 - [x] `truck-arrow-right` P2
 - [x] `truck-field-un` P2
 - [x] `truck-ramp-box` P2  _(also: truck-loading)_
+- [ ] `wallet-not-found` P2
 - [x] `austral-sign` P3
 - [x] `baht-sign` P3
 - [x] `brazilian-real-sign` P3
@@ -370,6 +916,7 @@
 - [x] `dong-sign` P3
 - [x] `florin-sign` P3
 - [x] `franc-sign` P3
+- [ ] `georgian-lari` P3
 - [x] `guarani-sign` P3
 - [x] `hryvnia-sign` P3  _(also: hryvnia)_
 - [x] `kip-sign` P3
@@ -380,262 +927,870 @@
 - [x] `mill-sign` P3
 - [x] `peseta-sign` P3
 - [x] `peso-sign` P3
+- [ ] `philippine-peso` P3
+- [ ] `receipt-russian-ruble` P3
+- [ ] `receipt-swiss-franc` P3
+- [ ] `receipt-turkish-lira` P3
 - [x] `ruble-sign` P3  _(also: rouble, rub, ruble)_
 - [x] `rupiah-sign` P3
+- [ ] `russian-ruble` P3
 - [x] `shekel-sign` P3  _(also: ils, shekel, sheqel, sheqel-sign)_
+- [ ] `swiss-franc` P3
 - [x] `tenge-sign` P3  _(also: tenge)_
 - [x] `turkish-lira-sign` P3  _(also: try, turkish-lira)_
 - [x] `won-sign` P3  _(also: krw, won)_
 
-## Communication (51/51)
+## Communication (51/182)
 
 - [x] `address-book` P1  _(also: contact-book)_
 - [x] `address-card` P1  _(also: contact-card, vcard)_
+- [ ] `ai-envelope` P1  _(also: ai-mail)_
+- [ ] `ai-phone` P1
 - [x] `bell` P1
 - [x] `bell-check` P1
 - [x] `bell-concierge` P1  _(also: concierge-bell)_
 - [x] `bell-dot` P1
+- [ ] `bell-electric` P1
+- [ ] `bell-gear` P1  _(also: bell-cog, notification-settings)_
+- [ ] `bell-minus` P1
 - [x] `bell-plus` P1
 - [x] `bell-ring` P1
 - [x] `bell-slash` P1
 - [x] `bullhorn` P1
 - [x] `comment` P1
+- [ ] `comment-block` P1
+- [ ] `comment-blocked` P1  _(also: bubble-chat-blocked, chat-blocked)_
+- [ ] `comment-bot` P1  _(also: chat-bot)_
+- [ ] `comment-check` P1  _(also: bubble-chat-done, chat-done, message-circle-check)_
+- [ ] `comment-code` P1  _(also: message-circle-code)_
+- [ ] `comment-dashed` P1  _(also: message-circle-dashed)_
+- [ ] `comment-delay` P1  _(also: bubble-chat-delay, chat-delay)_
 - [x] `comment-dollar` P1
 - [x] `comment-dots` P1  _(also: commenting)_
+- [ ] `comment-download` P1  _(also: bubble-chat-download, chat-download)_
+- [ ] `comment-edit` P1  _(also: bubble-chat-edit, chat-edit)_
+- [ ] `comment-feedback` P1  _(also: chat-feedback)_
+- [ ] `comment-heart` P1  _(also: bubble-chat-favourite, chat-favourite, message-circle-heart)_
+- [ ] `comment-income` P1  _(also: bubble-chat-income, chat-income)_
+- [ ] `comment-lock` P1  _(also: bubble-chat-lock, chat-lock)_
 - [x] `comment-medical` P1
+- [ ] `comment-minus` P1  _(also: comment-remove)_
+- [ ] `comment-more` P1  _(also: message-circle-more)_
 - [x] `comment-nodes` P1
+- [ ] `comment-notification` P1  _(also: bubble-chat-notification, chat-notification)_
+- [ ] `comment-outcome` P1  _(also: bubble-chat-outcome, chat-outcome)_
+- [ ] `comment-plus` P1  _(also: bubble-chat-add, chat-add, comment-add, message-circle-plus)_
+- [ ] `comment-preview` P1  _(also: bubble-chat-preview, chat-preview)_
+- [ ] `comment-question` P1  _(also: bubble-chat-question, chat-question, message-circle-question-mark)_
+- [ ] `comment-reply` P1  _(also: message-circle-reply)_
+- [ ] `comment-search` P1  _(also: bubble-chat-search, chat-search)_
+- [ ] `comment-secure` P1  _(also: bubble-chat-secure, chat-secure)_
 - [x] `comment-slash` P1
 - [x] `comment-sms` P1  _(also: sms)_
+- [ ] `comment-spark` P1  _(also: bubble-chat-spark, chat-spark)_
+- [ ] `comment-temporary` P1  _(also: bubble-chat-temporary)_
+- [ ] `comment-translate` P1  _(also: bubble-chat-translate, chat-translate)_
+- [ ] `comment-upload` P1  _(also: bubble-chat-upload, chat-upload)_
+- [ ] `comment-user` P1  _(also: bubble-chat-user, chat-user)_
+- [ ] `comment-warning` P1  _(also: message-circle-warning)_
+- [ ] `comment-xmark` P1  _(also: bubble-chat-cancel, chat-cancel, message-circle-x)_
 - [x] `comments` P1
 - [x] `comments-dollar` P1
+- [ ] `contact` P1
+- [ ] `contact-round` P1
 - [x] `envelope` P1
+- [ ] `envelope-account` P1  _(also: mail-account)_
+- [ ] `envelope-at` P1  _(also: mail-at-sign)_
+- [ ] `envelope-block` P1  _(also: mail-block)_
 - [x] `envelope-dot` P1
+- [ ] `envelope-download` P1  _(also: mail-download)_
+- [ ] `envelope-edit` P1  _(also: mail-edit)_
+- [ ] `envelope-gear` P1  _(also: mail-setting)_
+- [ ] `envelope-heart` P1  _(also: mail-love)_
+- [ ] `envelope-lock` P1  _(also: mail-lock)_
+- [ ] `envelope-minus` P1  _(also: mail-minus, mail-remove)_
 - [x] `envelope-open` P1
 - [x] `envelope-plus` P1
+- [ ] `envelope-question` P1  _(also: mail-question-mark)_
+- [ ] `envelope-receive` P1  _(also: mail-receive)_
 - [x] `envelope-search` P1
+- [ ] `envelope-secure` P1  _(also: mail-secure)_
+- [ ] `envelope-send` P1  _(also: mail-send)_
+- [ ] `envelope-slash` P1  _(also: mail-off)_
+- [ ] `envelope-upload` P1  _(also: mail-upload)_
+- [ ] `envelope-validation` P1  _(also: mail-validation)_
+- [ ] `envelope-voice` P1  _(also: mail-voice)_
+- [ ] `envelope-warning` P1  _(also: mail-warning)_
 - [x] `envelope-xmark` P1
 - [x] `envelopes-bulk` P1  _(also: mail-bulk)_
 - [x] `fax` P1
+- [ ] `hold-phone` P1
 - [x] `inbox` P1
+- [ ] `inbox-check` P1
+- [ ] `inbox-download` P1
+- [ ] `inbox-unread` P1
+- [ ] `inbox-upload` P1
 - [x] `message` P1  _(also: comment-alt)_
+- [ ] `message-blocked` P1
 - [x] `message-bot` P1
+- [ ] `message-check` P1  _(also: message-done, message-square-check)_
+- [ ] `message-code` P1  _(also: message-square-code)_
+- [ ] `message-dashed` P1  _(also: message-square-dashed)_
+- [ ] `message-delay` P1
+- [ ] `message-diff` P1  _(also: message-square-diff)_
+- [ ] `message-dot` P1  _(also: message-square-dot)_
+- [ ] `message-download` P1
+- [ ] `message-edit` P1
+- [ ] `message-heart` P1  _(also: message-favourite, message-square-heart)_
+- [ ] `message-incoming` P1
+- [ ] `message-lock` P1  _(also: message-square-lock)_
+- [ ] `message-more` P1  _(also: message-square-more)_
+- [ ] `message-multiple` P1
+- [ ] `message-notification` P1
+- [ ] `message-outgoing` P1
+- [ ] `message-plus` P1  _(also: message-add, message-square-plus)_
+- [ ] `message-preview` P1
+- [ ] `message-programming` P1
+- [ ] `message-question` P1
+- [ ] `message-quote` P1  _(also: message-square-quote)_
+- [ ] `message-reply` P1  _(also: message-square-reply)_
+- [ ] `message-search` P1
+- [ ] `message-secure` P1
+- [ ] `message-share` P1  _(also: message-square-share)_
+- [ ] `message-slash` P1  _(also: message-square-off)_
+- [ ] `message-text` P1  _(also: message-square-text)_
+- [ ] `message-translate` P1
+- [ ] `message-upload` P1
+- [ ] `message-user` P1
+- [ ] `message-warning` P1  _(also: message-square-warning)_
+- [ ] `message-xmark` P1  _(also: message-cancel, message-square-x)_
 - [x] `newspaper` P1
 - [x] `paper-plane` P1
 - [x] `phone` P1
+- [ ] `phone-blocked` P1  _(also: call-blocked)_
+- [ ] `phone-call` P1
+- [ ] `phone-calling` P1  _(also: calling)_
+- [ ] `phone-check` P1  _(also: call-done)_
+- [ ] `phone-disabled` P1  _(also: call-disabled)_
+- [ ] `phone-end` P1  _(also: call-end)_
+- [ ] `phone-erase` P1
 - [x] `phone-flip` P1  _(also: phone-alt)_
+- [ ] `phone-forwarded` P1
+- [ ] `phone-incoming` P1  _(also: call-incoming)_
+- [ ] `phone-internal` P1  _(also: call-internal)_
+- [ ] `phone-lock` P1  _(also: call-locked)_
+- [ ] `phone-log` P1  _(also: call-log)_
+- [ ] `phone-minus` P1  _(also: call-minus)_
+- [ ] `phone-missed` P1  _(also: call-missed)_
+- [ ] `phone-outgoing` P1  _(also: call-outgoing)_
+- [ ] `phone-pause` P1
+- [ ] `phone-paused` P1  _(also: call-paused)_
+- [ ] `phone-plus` P1  _(also: call-add)_
+- [ ] `phone-received` P1  _(also: call-received)_
+- [ ] `phone-ringing` P1  _(also: call-ringing)_
+- [ ] `phone-shake` P1
 - [x] `phone-slash` P1
+- [ ] `phone-spark` P1  _(also: call-spark)_
+- [ ] `phone-xmark` P1  _(also: phone-cancel, phone-x)_
 - [x] `podcast` P1
+- [ ] `recovery-envelope` P1  _(also: recovery-mail)_
 - [x] `rss` P1  _(also: feed)_
+- [ ] `rss-connected` P1
+- [ ] `rss-error` P1
+- [ ] `rss-lock` P1  _(also: rss-locked)_
+- [ ] `sms-code` P1
 - [x] `spam` P1
 - [x] `square-envelope` P1  _(also: envelope-square)_
 - [x] `square-phone` P1  _(also: phone-square)_
 - [x] `square-rss` P1  _(also: rss-square)_
+- [ ] `voice-comment` P1
 - [x] `voicemail` P1
 - [x] `walkie-talkie` P1
+- [ ] `comment-lock-open` P2  _(also: bubble-chat-unlock, chat-unlock)_
 - [x] `envelope-circle-check` P2
+- [ ] `envelope-lock-open` P2  _(also: mail-unlock)_
+- [ ] `envelope-open-heart` P2  _(also: mail-open-love)_
 - [x] `envelope-open-text` P2
 - [x] `inbox-arrow-down` P2
 - [x] `inbox-arrow-up` P2
+- [ ] `message-lock-open` P2  _(also: message-unlock)_
 - [x] `paper-plane-horizontal` P2
+- [ ] `phone-arrow-down` P2
+- [ ] `phone-arrow-up` P2
+- [ ] `phone-developer-mode` P2
+- [ ] `phone-lock-open` P2  _(also: call-unlocked)_
+- [ ] `rss-lock-open` P2  _(also: rss-unlocked)_
 - [x] `square-phone-flip` P2  _(also: phone-square-alt)_
+- [ ] `super-intelligence-chat` P2
 - [x] `tower-broadcast` P3  _(also: broadcast-tower)_
 - [x] `tower-cell` P3
 
-## Design & Shapes (59/59)
+## Design & Shapes (59/247)
 
+- [ ] `3d` P2  _(also: hexagon-3d, three-d)_
+- [ ] `3d-printer` P2  _(also: three-d-printer)_
+- [ ] `3d-scale` P2  _(also: three-d-scale)_
+- [ ] `3d-view` P2  _(also: three-d-view)_
+- [ ] `ad-slash` P2  _(also: ad-off)_
+- [ ] `ai-crop` P2
+- [ ] `ai-magic` P2
+- [ ] `arrange` P2
+- [ ] `arrange-by-letters-az` P2
+- [ ] `arrange-by-letters-za` P2
+- [ ] `arrange-by-numbers-nine-one` P2
+- [ ] `arrange-by-numbers-one-nine` P2
+- [ ] `artboard` P2
+- [ ] `artboard-tool` P2
+- [ ] `axis-3d` P2  _(also: axis-three-d)_
+- [ ] `bean-slash` P2  _(also: bean-off)_
+- [ ] `beef-slash` P2  _(also: beef-off)_
+- [ ] `bend-tool` P2
+- [ ] `between-horizontal-end` P2
+- [ ] `between-horizontal-start` P2
+- [ ] `between-vertical-end` P2
+- [ ] `between-vertical-start` P2
 - [x] `bezier-curve` P2
 - [x] `blend` P2
+- [ ] `blur-slash` P2  _(also: blur-off)_
+- [ ] `blush-brush` P2
+- [ ] `brightness-auto` P2
 - [x] `brush` P2
+- [ ] `brush-cleaning` P2
 - [x] `burst` P2
+- [ ] `cannabis-slash` P2  _(also: cannabis-off)_
+- [ ] `canvas` P2
+- [ ] `cap` P2
+- [ ] `cap-projecting` P2
+- [ ] `cap-round` P2
+- [ ] `cap-straight` P2
+- [ ] `captions-slash` P2  _(also: captions-off)_
+- [ ] `cctv-slash` P2  _(also: cctv-off)_
+- [ ] `centerline-dashed-horizontal` P2
+- [ ] `centerline-dashed-vertical` P2
+- [ ] `cigarette-slash` P2  _(also: cigarette-off)_
 - [x] `circle` P2
 - [x] `circle-dashed` P2
 - [x] `circle-dot` P2  _(also: dot-circle)_
+- [ ] `circle-half-dot-minus` P2  _(also: remove-circle-half-dot)_
+- [ ] `circle-half-dot-plus` P2  _(also: add-circle-half-dot)_
+- [ ] `circle-half-dot-xmark` P2  _(also: cancel-circle-half-dot)_
 - [x] `circle-half-stroke` P2  _(also: adjust)_
+- [ ] `color-picker` P2
 - [x] `cone` P2
 - [x] `crop` P2
+- [ ] `crop-portrait` P2
 - [x] `crop-simple` P2  _(also: crop-alt)_
 - [x] `cube` P2
 - [x] `cubes` P2
+- [ ] `cuboid` P2
 - [x] `cylinder` P2
+- [ ] `dashboard-circle-edit` P2
+- [ ] `dashboard-circle-gear` P2  _(also: dashboard-circle-settings)_
+- [ ] `dashboard-circle-minus` P2  _(also: dashboard-circle-remove)_
+- [ ] `dashboard-circle-plus` P2  _(also: dashboard-circle-add)_
+- [ ] `dashboard-square-edit` P2
+- [ ] `dashboard-square-gear` P2  _(also: dashboard-square-setting)_
+- [ ] `dashboard-square-minus` P2  _(also: dashboard-square-remove)_
+- [ ] `dashboard-square-plus` P2  _(also: dashboard-square-add)_
+- [ ] `dashed` P2
+- [ ] `dashed-bottom` P2
+- [ ] `dashed-line` P2
+- [ ] `dashed-top-solid` P2
+- [ ] `devices-slash` P2  _(also: devices-off)_
+- [ ] `diameter` P2
 - [x] `diamond` P2
+- [ ] `diamond-minus` P2
+- [ ] `diamond-percent` P2
+- [ ] `diamond-plus` P2
 - [x] `diamond-turn-right` P2  _(also: directions)_
+- [ ] `directions-slash` P2  _(also: direction-sign-off, direction-sign-slash, directions-alt-off, directions-off)_
+- [ ] `distribute-horizontal-center` P2
+- [ ] `distribute-vertical-bottom` P2
+- [ ] `distribute-vertical-center` P2
+- [ ] `distribute-vertical-top` P2
+- [ ] `dot-dashed` P2
+- [ ] `ease-curve-control-points` P2
+- [ ] `ease-in` P2
+- [ ] `ease-in-control-point` P2
+- [ ] `ease-in-out` P2
+- [ ] `ease-out` P2
+- [ ] `ease-out-control-point` P2
+- [ ] `edge-style` P2
+- [ ] `edit-slash` P2  _(also: edit-off)_
+- [ ] `ellipse` P2
+- [ ] `ellipse-selection` P2
+- [ ] `energy-rectangle` P2
+- [ ] `engine-slash` P2
 - [x] `eye-dropper-empty` P2  _(also: eye-dropper, eyedropper)_
 - [x] `fill` P2
 - [x] `fill-drip` P2
+- [ ] `flashlight-slash` P2  _(also: flashlight-off)_
+- [ ] `flask-conical-slash` P2  _(also: flask-conical-off)_
+- [ ] `flask-round` P2
 - [x] `flip-horizontal` P2
 - [x] `flip-vertical` P2
 - [x] `frame` P2
+- [ ] `geometric-shapes` P2
+- [ ] `gps-slash` P2  _(also: gps-off)_
+- [ ] `grid-2x2-check` P2  _(also: grid-2-x-2-check)_
+- [ ] `grid-2x2-plus` P2  _(also: grid-2-x-2-plus)_
+- [ ] `grid-2x2-xmark` P2  _(also: grid-2-x-2-x)_
+- [ ] `grid-3x3-slash` P2  _(also: grid-3x3-off)_
+- [ ] `grid-4x4` P2
+- [ ] `grid-goldenratio` P2
+- [ ] `grid-slash` P2  _(also: grid-off)_
+- [ ] `grid-table` P2
+- [ ] `grid-view` P2
 - [x] `heptagon` P2  _(also: septagon)_
 - [x] `hexagon` P2
 - [x] `hexagon-nodes` P2
 - [x] `hexagon-nodes-bolt` P2
+- [ ] `ice-cubes` P2
+- [ ] `join-bevel` P2
+- [ ] `join-round` P2
+- [ ] `join-straight` P2
+- [ ] `keyframe` P2
+- [ ] `keyframe-bottom` P2
+- [ ] `keyframe-top` P2
+- [ ] `keyframes-double` P2
+- [ ] `keyframes-multiple` P2
+- [ ] `label-slash` P2  _(also: label-off)_
 - [x] `lasso` P2
+- [ ] `lasso-select` P2
+- [ ] `lasso-tool` P2
+- [ ] `layer-bring-forward` P2
+- [ ] `layer-bring-to-front` P2
 - [x] `layer-group` P2
+- [ ] `layer-mask` P2
+- [ ] `layer-plus` P2  _(also: layer-add)_
+- [ ] `layer-send-backward` P2
+- [ ] `layer-send-to-back` P2
+- [ ] `line-dot-right-horizontal` P2
+- [ ] `macro-slash` P2  _(also: macro-off)_
+- [ ] `maps-slash` P2  _(also: maps-off)_
+- [ ] `material-and-texture` P2
+- [ ] `mayan-pyramid` P2
+- [ ] `megaphone-slash` P2  _(also: megaphone-off)_
+- [ ] `mirror` P2
+- [ ] `mirror-rectangular` P2
+- [ ] `mirror-round` P2
+- [ ] `network-slash` P2  _(also: network-off)_
+- [ ] `nut-slash` P2  _(also: nut-off)_
 - [x] `object-group` P2
 - [x] `object-ungroup` P2
 - [x] `opacity` P2
+- [ ] `origami` P2
+- [ ] `orthogonal-edge` P2
+- [ ] `oval` P2
+- [ ] `paint-board` P2
 - [x] `paint-brush` P2  _(also: paintbrush)_
+- [ ] `paint-bucket` P2
 - [x] `paint-roller` P2
 - [x] `palette` P2
+- [ ] `parallelogram` P2
+- [ ] `pathfinder-crop` P2
+- [ ] `pathfinder-exclude` P2
+- [ ] `pathfinder-intersect` P2
+- [ ] `pathfinder-merge` P2
+- [ ] `pathfinder-outline` P2
+- [ ] `pathfinder-trim` P2
+- [ ] `pathfinder-unite` P2
+- [ ] `pen-tool-minus` P2
+- [ ] `pen-tool-plus` P2  _(also: pen-tool-add)_
 - [x] `pentagon` P2
+- [ ] `perspective` P2
+- [ ] `picture-in-picture-slash` P2  _(also: picture-in-picture-off)_
+- [ ] `pointer-slash` P2  _(also: pointer-off)_
+- [ ] `printer-slash` P2  _(also: printer-off)_
+- [ ] `prism` P2
 - [x] `pyramid` P2
+- [ ] `pyramid-maslow` P2  _(also: pyramid-maslowo)_
+- [ ] `pyramid-structure` P2
+- [ ] `radius` P2
+- [ ] `rectangle` P2
 - [x] `rectangle-ad` P2  _(also: ad)_
+- [ ] `rectangle-goggles` P2
 - [x] `rectangle-horizontal` P2
 - [x] `rectangle-list` P2  _(also: list-alt)_
 - [x] `rectangle-vertical` P2
 - [x] `rectangle-xmark` P2  _(also: rectangle-times, times-rectangle, window-close)_
+- [ ] `reflex` P2
+- [ ] `refresh-ccw-dot` P2
+- [ ] `refresh-cw-slash` P2  _(also: refresh-cw-off)_
+- [ ] `refresh-dot` P2
+- [ ] `report-slash` P2  _(also: report-off)_
+- [ ] `rhombus` P2
+- [ ] `riyal-rectangle` P2
+- [ ] `round-corner` P2
+- [ ] `rubiks-cube` P2
+- [ ] `save-slash` P2  _(also: save-off)_
+- [ ] `scale-3d` P2  _(also: scale-three-d)_
+- [ ] `shape-collection` P2
+- [ ] `shrink-dot` P2
+- [ ] `skew` P2
 - [x] `slash` P2
 - [x] `sparkle` P2
 - [x] `sparkles` P2
 - [x] `sphere` P2
 - [x] `spiral` P2
+- [ ] `spline-pointer` P2
 - [x] `splotch` P2
 - [x] `spray-can-sparkles` P2  _(also: air-freshener)_
 - [x] `square` P2
 - [x] `square-dashed` P2
+- [ ] `squares-exclude` P2
+- [ ] `squares-intersect` P2
+- [ ] `squares-subtract` P2
+- [ ] `squares-unite` P2
+- [ ] `squircle` P2
+- [ ] `squircle-dashed` P2
+- [ ] `straight-edge` P2
+- [ ] `stroke-bottom` P2
+- [ ] `stroke-center` P2
+- [ ] `stroke-inside` P2
+- [ ] `stroke-outside` P2
+- [ ] `stroke-top` P2
+- [ ] `subtitles-slash` P2  _(also: subtitles-off)_
 - [x] `sun-dim` P2
+- [ ] `swatch` P2
 - [x] `swatchbook` P2
+- [ ] `torus` P2
+- [ ] `transition-bottom` P2
+- [ ] `transition-top` P2
+- [ ] `transparency` P2
+- [ ] `trapezoid-line-horizontal` P2
+- [ ] `trapezoid-line-vertical` P2
 - [x] `triangle` P2
 - [x] `triangle-circle-square` P2  _(also: shapes)_
+- [ ] `triangle-dashed` P2
+- [ ] `union` P2
+- [ ] `union-horizontal` P2
 - [x] `vector-polygon` P2  _(also: draw-polygon)_
+- [ ] `vibrate-slash` P2  _(also: vibrate-off)_
 - [x] `wand-magic` P2  _(also: magic)_
 - [x] `wand-magic-sparkles` P2  _(also: magic-wand-sparkles)_
 - [x] `wand-sparkles` P2
+- [ ] `watch-slash` P2  _(also: device-watch-off, watch-off)_
 - [x] `wave-square` P2
+- [ ] `wave-triangle` P2
+- [ ] `zap-slash` P2  _(also: zap-off)_
 
-## Development (36/36)
+## Development (36/109)
 
 - [x] `api` P2
+- [ ] `api-gateway` P2
+- [ ] `binary-code` P2
 - [x] `blocks` P2
 - [x] `braces` P2
 - [x] `brackets` P2
+- [ ] `brackets-angle` P2
 - [x] `bug` P2
+- [ ] `bug-play` P2  _(also: play-bug, play-bugs)_
 - [x] `bug-slash` P2
 - [x] `code` P2
 - [x] `code-branch` P2
 - [x] `code-commit` P2
 - [x] `code-compare` P2
+- [ ] `code-folder` P2
 - [x] `code-fork` P2
 - [x] `code-merge` P2
 - [x] `code-pull-request` P2
+- [ ] `code-slash` P2  _(also: code-off)_
+- [ ] `code-xml` P2
 - [x] `component` P2
+- [ ] `console` P2
 - [x] `container` P2
+- [ ] `container-truck` P2
+- [ ] `dashed-bottom-code` P2
 - [x] `database` P2
 - [x] `database-backup` P2
+- [ ] `database-check` P2
+- [ ] `database-expand` P2
+- [ ] `database-export` P2
+- [ ] `database-gear` P2  _(also: database-setting)_
+- [ ] `database-import` P2
+- [ ] `database-lightning` P2
 - [x] `database-lock` P2
+- [ ] `database-minus` P2
 - [x] `database-plus` P2
+- [ ] `database-restore` P2
+- [ ] `database-search` P2
+- [ ] `database-slash` P2  _(also: database-off)_
+- [ ] `database-sync` P2
+- [ ] `database-xmark` P2  _(also: database-cancel, database-x)_
 - [x] `database-zap` P2
+- [ ] `dental-braces` P2
+- [ ] `developer` P2
+- [ ] `electricity-stack` P2
+- [ ] `frameworks` P2
+- [ ] `git-branch-minus` P2
+- [ ] `git-branch-plus` P2
+- [ ] `git-commit-horizontal` P2
+- [ ] `git-commit-vertical` P2
+- [ ] `git-compare-arrows` P2
 - [x] `git-graph` P2
+- [ ] `git-merge-conflict` P2
+- [ ] `git-pull-request-arrow` P2
+- [ ] `git-pull-request-closed` P2
+- [ ] `git-pull-request-create` P2
+- [ ] `git-pull-request-create-arrow` P2
+- [ ] `git-pull-request-draft` P2
+- [ ] `global` P2
+- [ ] `global-editing` P2
+- [ ] `global-education` P2
+- [ ] `global-refresh` P2
+- [ ] `hotspot` P2
+- [ ] `hotspot-offline` P2
+- [ ] `inspect-code` P2
+- [ ] `installing-updates` P2
+- [ ] `internet` P2
 - [x] `laptop-code` P2
+- [ ] `machine-robot` P2
 - [x] `memory` P2
+- [ ] `memory-stick` P2
 - [x] `microchip` P2
+- [ ] `microchip-charge` P2  _(also: cpu-charge)_
+- [ ] `microchip-gear` P2  _(also: cpu-settings)_
 - [x] `network-wired` P2
+- [ ] `neural-network` P2
+- [ ] `no-internet` P2
+- [ ] `open-source` P2
+- [ ] `pipeline` P2
 - [x] `puzzle-piece` P2
+- [ ] `ram-memory` P2
+- [ ] `repository` P2
 - [x] `robot` P2
+- [ ] `script` P2
+- [ ] `seo` P2
 - [x] `server` P2
 - [x] `server-cog` P2
 - [x] `server-crash` P2
 - [x] `server-network` P2
 - [x] `server-slash` P2
+- [ ] `server-stack` P2
+- [ ] `shared-drive` P2
 - [x] `sitemap` P2
+- [ ] `software` P2
+- [ ] `software-license` P2
+- [ ] `software-uninstall` P2
+- [ ] `source-code` P2
+- [ ] `stack` P2
+- [ ] `super-intelligence-robot` P2
+- [ ] `system-update` P2
 - [x] `terminal` P2
 - [x] `terminal-square` P2
+- [ ] `web-design` P2
+- [ ] `web-programming` P2
+- [ ] `web-protection` P2
+- [ ] `web-security` P2
+- [ ] `web-validation` P2
 - [x] `webhook` P2
+- [ ] `webhook-slash` P2  _(also: webhook-off)_
 
-## Devices & Hardware (70/70)
+## Devices & Hardware (70/254)
 
+- [ ] `3g-signal` P1  _(also: three-g-signal)_
+- [ ] `4g-signal` P1  _(also: four-g-signal)_
+- [ ] `5g-signal` P1  _(also: five-g-signal)_
+- [ ] `ai-computer` P1
+- [ ] `ai-laptop` P1
+- [ ] `ai-smartwatch` P1
 - [x] `airplay` P1
 - [x] `antenna` P1
+- [ ] `automotive-battery` P1
 - [x] `battery-car` P1  _(also: car-battery)_
 - [x] `battery-charging` P1
 - [x] `battery-empty` P1  _(also: battery-0)_
 - [x] `battery-full` P1  _(also: battery, battery-5)_
 - [x] `battery-half` P1  _(also: battery-3)_
+- [ ] `battery-medium` P1
+- [ ] `battery-plus` P1
 - [x] `battery-quarter` P1  _(also: battery-2)_
 - [x] `battery-warning` P1
+- [ ] `bluetooth-connected` P1
+- [ ] `bluetooth-search` P1
+- [ ] `bluetooth-searching` P1
+- [ ] `bluetooth-slash` P1  _(also: bluetooth-off)_
 - [x] `bluetooth-symbol` P1
+- [ ] `bluetooth-xmark` P1  _(also: bluetooth-x)_
 - [x] `cast` P1
+- [ ] `cctv` P1
+- [ ] `cellular-network` P1
 - [x] `computer` P1
 - [x] `desktop` P1  _(also: desktop-alt)_
+- [ ] `desktop-activity` P1  _(also: computer-activity)_
+- [ ] `desktop-check` P1  _(also: computer-check)_
+- [ ] `desktop-cloud` P1  _(also: computer-cloud)_
+- [ ] `desktop-desk` P1  _(also: computer-desk)_
+- [ ] `desktop-dollar` P1  _(also: computer-dollar)_
+- [ ] `desktop-ethernet` P1  _(also: computer-ethernet)_
+- [ ] `desktop-gear` P1  _(also: computer-settings)_
+- [ ] `desktop-minus` P1  _(also: computer-remove)_
+- [ ] `desktop-plus` P1  _(also: computer-add)_
+- [ ] `desktop-programming` P1  _(also: computer-programming)_
+- [ ] `desktop-protection` P1  _(also: computer-protection)_
+- [ ] `desktop-terminal` P1  _(also: computer-terminal)_
+- [ ] `desktop-user` P1  _(also: computer-user)_
+- [ ] `desktop-video` P1  _(also: computer-video)_
+- [ ] `desktop-xmark` P1  _(also: computer-cancel, device-desktop-cancel, device-desktop-x)_
 - [x] `display` P1
+- [ ] `display-check` P1  _(also: monitor-check)_
+- [ ] `display-cloud` P1  _(also: monitor-cloud)_
+- [ ] `display-dot` P1  _(also: monitor-dot)_
+- [ ] `display-down` P1  _(also: monitor-down)_
+- [ ] `display-gear` P1  _(also: monitor-cog)_
+- [ ] `display-mobile` P1  _(also: monitor-smartphone)_
+- [ ] `display-pause` P1  _(also: monitor-pause)_
+- [ ] `display-play` P1  _(also: monitor-play)_
+- [ ] `display-slash` P1  _(also: monitor-off)_
+- [ ] `display-speaker` P1  _(also: monitor-speaker)_
+- [ ] `display-stop` P1  _(also: monitor-stop)_
+- [ ] `display-up` P1  _(also: monitor-up)_
+- [ ] `display-xmark` P1  _(also: monitor-x)_
+- [ ] `drone` P1
+- [ ] `dual-screen` P1
+- [ ] `electric-plugs` P1
+- [ ] `electric-wire` P1
 - [x] `ethernet` P1
+- [ ] `ethernet-port` P1
+- [ ] `external-drive` P1
+- [ ] `full-signal` P1
 - [x] `gamepad` P1
+- [ ] `gamepad-directional` P1
+- [ ] `gps-signal` P1
+- [ ] `gpu` P1
+- [ ] `graphic-card` P1
 - [x] `hard-drive` P1  _(also: hdd)_
 - [x] `hdmi` P1
+- [ ] `hdmi-port` P1
 - [x] `headphones` P1  _(also: headphones-alt, headphones-simple)_
 - [x] `headphones-slash` P1
 - [x] `headset` P1
+- [ ] `headset-connected` P1
+- [ ] `headset-slash` P1  _(also: headset-off)_
+- [ ] `internet-antenna` P1
 - [x] `joystick` P1
 - [x] `keyboard` P1
+- [ ] `keyboard-hide` P1
+- [ ] `keyboard-slash` P1  _(also: keyboard-off)_
 - [x] `laptop` P1
+- [ ] `laptop-charging` P1
+- [ ] `laptop-check` P1
+- [ ] `laptop-cloud` P1
 - [x] `laptop-file` P1
+- [ ] `laptop-gear` P1  _(also: laptop-settings)_
+- [ ] `laptop-issue` P1
 - [x] `laptop-medical` P1
+- [ ] `laptop-minimal` P1
+- [ ] `laptop-minus` P1  _(also: laptop-remove)_
+- [ ] `laptop-performance` P1
+- [ ] `laptop-plus` P1  _(also: laptop-add)_
+- [ ] `laptop-programming` P1
+- [ ] `laptop-video` P1
+- [ ] `mirroring-screen` P1
 - [x] `mobile` P1  _(also: mobile-android, mobile-phone)_
 - [x] `mobile-button` P1
+- [ ] `mobile-camera` P1  _(also: device-mobile-camera)_
+- [ ] `mobile-charging` P1  _(also: smartphone-charging)_
+- [ ] `mobile-check` P1  _(also: device-mobile-check)_
+- [ ] `mobile-code` P1  _(also: device-mobile-code)_
+- [ ] `mobile-gear` P1  _(also: device-mobile-cog)_
+- [ ] `mobile-landscape` P1  _(also: smart-phone-landscape)_
+- [ ] `mobile-navigator` P1
+- [ ] `mobile-nfc` P1  _(also: smartphone-nfc)_
+- [ ] `mobile-programming` P1
+- [ ] `mobile-protection` P1
+- [ ] `mobile-question` P1  _(also: device-mobile-question)_
 - [x] `mobile-retro` P1
 - [x] `mobile-screen` P1  _(also: mobile-android-alt)_
+- [ ] `mobile-security` P1
+- [ ] `mobile-share` P1  _(also: device-mobile-share)_
+- [ ] `mobile-slash` P1  _(also: device-mobile-off, device-mobile-slash, mobile-off)_
+- [ ] `mobile-speaker` P1  _(also: device-mobile-speaker)_
 - [x] `mobile-vibrate` P1
+- [ ] `mobile-wifi` P1  _(also: smartphone-wifi)_
+- [ ] `mobile-xmark` P1  _(also: device-mobile-cancel, device-mobile-x, mobile-cancel)_
 - [x] `modem` P1
+- [ ] `modern-tv` P1
+- [ ] `mouse-left` P1
+- [ ] `mouse-right` P1
+- [ ] `mouse-scroll` P1
+- [ ] `mouse-slash` P1  _(also: mouse-off)_
 - [x] `nfc` P1
+- [ ] `nfc-slash` P1  _(also: nfc-off)_
+- [ ] `no-signal` P1
 - [x] `plug` P1
+- [ ] `plug-connected` P1  _(also: plugs-connected)_
+- [ ] `plug-socket` P1
+- [ ] `plug-zap` P1
 - [x] `print` P1
 - [x] `radar` P1
+- [ ] `remote-control` P1
 - [x] `router` P1
+- [ ] `router-slash` P1  _(also: router-off)_
 - [x] `satellite` P1
 - [x] `satellite-dish` P1
 - [x] `scanner` P1
+- [ ] `screen-rotation` P1
 - [x] `screen-share` P1
 - [x] `sd-card` P1
+- [ ] `security-wifi` P1
+- [ ] `shared-wifi` P1
 - [x] `signal` P1  _(also: signal-5, signal-perfect)_
+- [ ] `signal-full` P1
+- [ ] `signal-high` P1
 - [x] `signal-low` P1
 - [x] `signal-medium` P1
+- [ ] `signal-no` P1
 - [x] `signal-slash` P1
+- [ ] `signal-zero` P1
 - [x] `sim-card` P1
 - [x] `smartwatch` P1
 - [x] `tablet-android` P1  _(also: tablet)_
 - [x] `tablet-button` P1
+- [ ] `tablet-camera` P1  _(also: device-tablet-camera)_
+- [ ] `tablet-mobile` P1  _(also: tablet-smartphone)_
+- [ ] `tablet-pen` P1
 - [x] `touchpad` P1
+- [ ] `touchpad-slash` P1  _(also: touchpad-off)_
 - [x] `tv` P1  _(also: television, tv-alt)_
+- [ ] `tv-fix` P1
+- [ ] `tv-issue` P1
+- [ ] `tv-minimal` P1
+- [ ] `tv-slash` P1  _(also: device-tv-off, tv-off)_
+- [ ] `tv-smart` P1
+- [ ] `tv-table` P1  _(also: television-table)_
 - [x] `usb` P1
+- [ ] `usb-bugs` P1
+- [ ] `usb-connected` P1
+- [ ] `usb-error` P1
+- [ ] `usb-memory` P1
 - [x] `webcam` P1
+- [ ] `webcam-slash` P1  _(also: webcam-off)_
 - [x] `wifi` P1  _(also: wifi-3, wifi-strong)_
+- [ ] `wifi-connected` P1
+- [ ] `wifi-disconnected` P1
+- [ ] `wifi-error` P1
+- [ ] `wifi-gear` P1  _(also: wifi-cog)_
+- [ ] `wifi-high` P1
+- [ ] `wifi-location` P1
+- [ ] `wifi-lock` P1
 - [x] `wifi-low` P1
+- [ ] `wifi-pen` P1
 - [x] `wifi-slash` P1
+- [ ] `wifi-sync` P1
+- [ ] `wifi-zero` P1
+- [ ] `augmented-reality-ar` P2
+- [ ] `battery-eco-charging` P2
 - [x] `battery-three-quarters` P2  _(also: battery-4)_
+- [ ] `battery-vertical-charging` P2  _(also: battery-charging-vertical, battery-vertical-charging-2)_
+- [ ] `bluetooth-not-connected` P2
+- [ ] `cell-signal-slash` P2  _(also: cell-signal-off)_
+- [ ] `cellular-network-offline` P2
+- [ ] `change-screen-mode` P2
+- [ ] `dashed-mouse-pointer` P2
+- [ ] `desktop-arrow-down` P2  _(also: computer-arrow-down)_
+- [ ] `desktop-arrow-up` P2  _(also: computer-arrow-up)_
+- [ ] `desktop-chart-down` P2  _(also: computer-chart-down)_
+- [ ] `desktop-chart-up` P2  _(also: computer-chart-up)_
+- [ ] `desktop-phone-sync` P2  _(also: computer-phone-sync)_
+- [ ] `desktop-screen-share` P2  _(also: computer-screen-share)_
+- [ ] `desktop-video-call` P2  _(also: computer-video-call)_
+- [ ] `fit-to-screen` P2
 - [x] `hard-drive-download` P2
 - [x] `hard-drive-upload` P2
+- [ ] `laptop-minimal-check` P2
+- [ ] `laptop-phone-sync` P2
+- [ ] `mobile-lost-wifi` P2  _(also: smartphone-lost-wifi)_
 - [x] `mobile-screen-button` P2  _(also: mobile-alt)_
+- [ ] `modern-tv-4k` P2  _(also: modern-tv-four-k)_
+- [ ] `modern-tv-issue` P2
+- [ ] `mouse-left-click` P2
+- [ ] `mouse-pointer-ban` P2
+- [ ] `mouse-pointer-click` P2
+- [ ] `mouse-pointer-slash` P2  _(also: mouse-pointer-off)_
+- [ ] `mouse-right-click` P2
 - [x] `plug-circle-bolt` P2
 - [x] `plug-circle-check` P2
 - [x] `plug-circle-exclamation` P2
 - [x] `plug-circle-minus` P2
 - [x] `plug-circle-plus` P2
 - [x] `plug-circle-xmark` P2
+- [ ] `screen-lock-rotation` P2
 - [x] `screen-share-slash` P2
+- [ ] `send-to-mobile` P2
+- [ ] `signal-low-medium` P2
+- [ ] `sim-card-dual` P2  _(also: simcard-dual)_
+- [ ] `tablet-connected-bluetooth` P2
+- [ ] `tablet-connected-usb` P2
+- [ ] `tablet-connected-wifi` P2
 - [x] `tablet-screen-button` P2  _(also: tablet-alt)_
+- [ ] `tv-minimal-play` P2
+- [ ] `usb-not-connected` P2
+- [ ] `virtual-reality-vr` P2
+- [ ] `wifi-full-signal` P2
+- [ ] `wifi-lock-open` P2  _(also: wifi-unlock)_
+- [ ] `wifi-low-signal` P2
+- [ ] `wifi-medium-signal` P2
+- [ ] `wifi-no-signal` P2
+- [ ] `airport-tower` P3
+- [ ] `berlin-tower` P3
+- [ ] `cayan-tower` P3
+- [ ] `crane-tower` P3
+- [ ] `eiffel-tower` P3
+- [ ] `electric-tower` P3
+- [ ] `pisa-tower` P3
+- [ ] `tower-control` P3
 - [x] `tower-observation` P3
+- [ ] `twin-tower` P3
 
-## Education & Office (58/58)
+## Education & Office (58/127)
 
+- [ ] `agreement` P2
+- [ ] `ai-book` P2
 - [x] `apple-whole` P2  _(also: apple-alt)_
 - [x] `backpack` P2
 - [x] `book` P2
+- [ ] `book-a` P2
+- [ ] `book-alert` P2
 - [x] `book-atlas` P2  _(also: atlas)_
 - [x] `book-bible` P2  _(also: bible)_
 - [x] `book-bookmark` P2
 - [x] `book-check` P2
+- [ ] `book-copy` P2
+- [ ] `book-dashed` P2
+- [ ] `book-down` P2
+- [ ] `book-download` P2
+- [ ] `book-edit` P2
+- [ ] `book-headphones` P2
 - [x] `book-heart` P2
+- [ ] `book-image` P2
 - [x] `book-journal-whills` P2  _(also: journal-whills)_
+- [ ] `book-key` P2
 - [x] `book-lock` P2
+- [ ] `book-marked` P2
 - [x] `book-medical` P2
+- [ ] `book-minus` P2
 - [x] `book-open` P2
+- [ ] `book-open-check` P2
 - [x] `book-open-reader` P2  _(also: book-reader)_
+- [ ] `book-open-text` P2
 - [x] `book-plus` P2
 - [x] `book-quran` P2  _(also: quran)_
+- [ ] `book-search` P2
 - [x] `book-skull` P2  _(also: book-dead)_
 - [x] `book-tanakh` P2  _(also: tanakh)_
+- [ ] `book-text` P2
+- [ ] `book-type` P2
+- [ ] `book-up` P2
+- [ ] `book-upload` P2
+- [ ] `book-user` P2
+- [ ] `book-xmark` P2  _(also: book-x)_
 - [x] `briefcase` P2
+- [ ] `briefcase-business` P2
 - [x] `briefcase-clock` P2  _(also: business-time)_
+- [ ] `briefcase-conveyor-belt` P2
+- [ ] `briefcase-dollar` P2
 - [x] `briefcase-medical` P2
 - [x] `building` P2
 - [x] `building-circle-arrow-right` P2
@@ -654,209 +1809,480 @@
 - [x] `chalkboard-teacher` P2  _(also: chalkboard-user)_
 - [x] `city` P2
 - [x] `compass-drafting` P2  _(also: drafting-compass)_
+- [ ] `conference` P2
+- [ ] `contracts` P2
+- [ ] `cook-book` P2
+- [ ] `course` P2
+- [ ] `diploma` P2
+- [ ] `document-attachment` P2
+- [ ] `document-validation` P2
 - [x] `glasses` P2
 - [x] `graduation-cap` P2  _(also: mortar-board)_
+- [ ] `graduation-scroll` P2
+- [ ] `important-book` P2
 - [x] `industry` P2
+- [ ] `knowledge` P2
+- [ ] `legal-document` P2
+- [ ] `libraries` P2
 - [x] `library-books` P2
+- [ ] `library-photo` P2  _(also: photo-library)_
+- [ ] `library-plus` P2  _(also: library-add)_
+- [ ] `meeting-room` P2
+- [ ] `new-job` P2
+- [ ] `new-office` P2
+- [ ] `no-meeting-room` P2
 - [x] `notebook` P2
 - [x] `notebook-pen` P2
+- [ ] `notebook-tabs` P2
+- [ ] `notebook-text` P2
+- [ ] `office` P2
+- [ ] `online-learning` P2
 - [x] `paperclip` P2
+- [ ] `paperclip-slash` P2  _(also: attachment-off)_
 - [x] `pen-nib` P2
+- [ ] `permanent-job` P2
 - [x] `presentation` P2
+- [ ] `presentation-bar-chart` P2
+- [ ] `presentation-line-chart` P2
+- [ ] `presentation-online` P2
+- [ ] `presentation-podium` P2
+- [ ] `printer` P2
+- [ ] `printer-3d` P2  _(also: printer-three-d)_
 - [x] `ruler` P2
 - [x] `ruler-combined` P2
+- [ ] `ruler-dimension-line` P2
 - [x] `ruler-horizontal` P2
 - [x] `ruler-vertical` P2
 - [x] `school` P2
+- [ ] `school-bell` P2
+- [ ] `school-bus` P2
 - [x] `school-circle-check` P2
 - [x] `school-circle-exclamation` P2
 - [x] `school-circle-xmark` P2
 - [x] `school-flag` P2
 - [x] `school-lock` P2
+- [ ] `school-report-card` P2
+- [ ] `school-tie` P2
 - [x] `stamp` P2
+- [ ] `stationery` P2
+- [ ] `study-desk` P2
+- [ ] `task-daily` P2
+- [ ] `task-edit` P2
 - [x] `user-graduate` P2
+- [ ] `vr-glasses` P2
+- [ ] `whiteboard` P2
+- [ ] `work` P2
+- [ ] `work-update` P2
 
-## Files & Folders (76/76)
+## Files & Folders (76/204)
 
+- [ ] `ai-file` P1
+- [ ] `ai-folder` P1
+- [ ] `archive-restore` P1
+- [ ] `archive-slash` P1  _(also: archive-off)_
+- [ ] `archive-xmark` P1  _(also: archive-x)_
 - [x] `box-archive` P1  _(also: archive)_
 - [x] `clipboard` P1
 - [x] `clipboard-check` P1
+- [ ] `clipboard-clock` P1
+- [ ] `clipboard-copy` P1
 - [x] `clipboard-list` P1
+- [ ] `clipboard-minus` P1
+- [ ] `clipboard-paste` P1
+- [ ] `clipboard-pen` P1
+- [ ] `clipboard-plus` P1
 - [x] `clipboard-question` P1
+- [ ] `clipboard-text` P1
+- [ ] `clipboard-type` P1
 - [x] `clipboard-user` P1
+- [ ] `clipboard-xmark` P1  _(also: clipboard-x)_
 - [x] `clone` P1
 - [x] `copy` P1
+- [ ] `copy-check` P1
+- [ ] `copy-link` P1
+- [ ] `copy-minus` P1
+- [ ] `copy-plus` P1
+- [ ] `copy-slash` P1
+- [ ] `copy-xmark` P1  _(also: copy-x)_
+- [ ] `css-file` P1
 - [x] `file` P1
 - [x] `file-archive` P1  _(also: file-zipper)_
+- [ ] `file-attachment` P1
 - [x] `file-audio` P1
+- [ ] `file-badge` P1
+- [ ] `file-bitcoin` P1
+- [ ] `file-block` P1
+- [ ] `file-bookmark` P1
+- [ ] `file-box` P1
+- [ ] `file-braces` P1
 - [x] `file-chart` P1
 - [x] `file-check` P1
 - [x] `file-clipboard` P1  _(also: paste)_
 - [x] `file-clock` P1
+- [ ] `file-cloud` P1
 - [x] `file-code` P1
 - [x] `file-contract` P1
+- [ ] `file-corrupt` P1
 - [x] `file-csv` P1
+- [ ] `file-database` P1
 - [x] `file-diff` P1
+- [ ] `file-digit` P1
+- [ ] `file-empty` P1
+- [ ] `file-euro` P1
 - [x] `file-excel` P1
 - [x] `file-fragment` P1
+- [ ] `file-gear` P1  _(also: file-cog)_
+- [ ] `file-headphone` P1
 - [x] `file-heart` P1
 - [x] `file-image` P1
+- [ ] `file-input` P1
 - [x] `file-invoice` P1
 - [x] `file-json` P1
 - [x] `file-key` P1
 - [x] `file-lines` P1  _(also: file-alt, file-text)_
+- [ ] `file-link` P1
 - [x] `file-lock` P1
+- [ ] `file-management` P1
 - [x] `file-medical` P1
 - [x] `file-minus` P1
+- [ ] `file-output` P1
+- [ ] `file-paste` P1
 - [x] `file-pdf` P1
 - [x] `file-pen` P1  _(also: file-edit)_
+- [ ] `file-pin` P1
+- [ ] `file-play` P1
 - [x] `file-plus` P1
+- [ ] `file-png` P1
+- [ ] `file-pound` P1
 - [x] `file-powerpoint` P1
 - [x] `file-prescription` P1
 - [x] `file-question` P1
+- [ ] `file-scan` P1
+- [ ] `file-script` P1
 - [x] `file-search` P1
+- [ ] `file-security` P1
 - [x] `file-shield` P1
+- [ ] `file-shredder` P1
+- [ ] `file-signal` P1
 - [x] `file-signature` P1
+- [ ] `file-sliders` P1
+- [ ] `file-spreadsheet` P1
+- [ ] `file-stack` P1
 - [x] `file-star` P1
 - [x] `file-symlink` P1
+- [ ] `file-sync` P1
 - [x] `file-terminal` P1
+- [ ] `file-type` P1
+- [ ] `file-unknown` P1
+- [ ] `file-user` P1
+- [ ] `file-validation` P1
+- [ ] `file-verified` P1
 - [x] `file-video` P1
+- [ ] `file-view` P1
+- [ ] `file-volume` P1
 - [x] `file-warning` P1
 - [x] `file-waveform` P1  _(also: file-medical-alt)_
 - [x] `file-word` P1
 - [x] `file-xmark` P1
+- [ ] `file-yen` P1
+- [ ] `file-zip` P1
 - [x] `files` P1
 - [x] `floppy-disk` P1  _(also: save)_
 - [x] `folder` P1  _(also: folder-blank)_
+- [ ] `folder-archive` P1
+- [ ] `folder-attachment` P1
+- [ ] `folder-audio` P1
+- [ ] `folder-block` P1
 - [x] `folder-check` P1
+- [ ] `folder-clock` P1
 - [x] `folder-closed` P1
+- [ ] `folder-cloud` P1
+- [ ] `folder-code` P1
+- [ ] `folder-details` P1
+- [ ] `folder-dot` P1
 - [x] `folder-down` P1
+- [ ] `folder-download` P1
+- [ ] `folder-edit` P1
+- [ ] `folder-export` P1
+- [ ] `folder-gear` P1  _(also: folder-cog)_
 - [x] `folder-git` P1
 - [x] `folder-heart` P1
+- [ ] `folder-import` P1
+- [ ] `folder-input` P1
+- [ ] `folder-kanban` P1
+- [ ] `folder-key` P1
+- [ ] `folder-library` P1
+- [ ] `folder-links` P1
 - [x] `folder-lock` P1
+- [ ] `folder-management` P1
 - [x] `folder-minus` P1
+- [ ] `folder-music` P1
 - [x] `folder-open` P1
+- [ ] `folder-output` P1
+- [ ] `folder-pen` P1
+- [ ] `folder-pin` P1
 - [x] `folder-plus` P1
+- [ ] `folder-root` P1
 - [x] `folder-search` P1
+- [ ] `folder-security` P1
+- [ ] `folder-shared` P1
+- [ ] `folder-slash` P1  _(also: folder-off)_
 - [x] `folder-star` P1
+- [ ] `folder-symlink` P1
+- [ ] `folder-sync` P1
+- [ ] `folder-transfer` P1
 - [x] `folder-tree` P1
+- [ ] `folder-unknown` P1
 - [x] `folder-up` P1
+- [ ] `folder-upload` P1
+- [ ] `folder-user` P1  _(also: folder-simple-user, folder-users)_
+- [ ] `folder-video` P1
+- [ ] `folder-view` P1
 - [x] `folder-xmark` P1
+- [ ] `folder-zip` P1
 - [x] `folders` P1
+- [ ] `hierarchy-files` P1
+- [ ] `html-file` P1
+- [ ] `note-check` P1  _(also: note-done)_
+- [ ] `note-edit` P1
+- [ ] `note-minus` P1  _(also: note-remove)_
+- [ ] `note-plus` P1  _(also: note-add)_
 - [x] `note-sticky` P1  _(also: sticky-note)_
+- [ ] `structure-folder` P1
+- [ ] `archive-arrow-down` P2
+- [ ] `archive-arrow-up` P2
+- [ ] `clipboard-pen-line` P2
 - [x] `file-arrow-down` P2  _(also: file-download)_
 - [x] `file-arrow-up` P2  _(also: file-upload)_
+- [ ] `file-axis-3d` P2  _(also: file-axis-three-d)_
+- [ ] `file-braces-corner` P2
+- [ ] `file-chart-column` P2
+- [ ] `file-chart-column-increasing` P2
+- [ ] `file-chart-pie` P2
 - [x] `file-circle-check` P2
 - [x] `file-circle-exclamation` P2
 - [x] `file-circle-minus` P2
 - [x] `file-circle-plus` P2
 - [x] `file-circle-question` P2
 - [x] `file-circle-xmark` P2
+- [ ] `file-exclamation-point` P2
 - [x] `file-half-dashed` P2
 - [x] `file-invoice-dollar` P2
+- [ ] `file-lock-open` P2  _(also: file-unlocked)_
+- [ ] `file-not-found` P2
+- [ ] `file-type-corner` P2
+- [ ] `file-video-camera` P2
+- [ ] `folder-details-reference` P2
+- [ ] `folder-file-storage` P2
+- [ ] `folder-lock-open` P2  _(also: folder-unlocked)_
+- [ ] `folder-move-in` P2
+- [ ] `folder-move-to` P2
+- [ ] `folder-open-dot` P2
+- [ ] `super-intelligence-file` P2
+- [ ] `super-intelligence-folder` P2
 
-## Food & Drink (62/62)
+## Food & Drink (62/129)
 
+- [ ] `apple-pie` P3
 - [x] `avocado` P3
 - [x] `bacon` P3
 - [x] `banana` P3
 - [x] `beer-mug-empty` P3  _(also: beer)_
+- [ ] `beer-slash` P3  _(also: beer-off)_
+- [ ] `biscuit` P3
 - [x] `blender` P3
 - [x] `blender-phone` P3
 - [x] `bottle-droplet` P3
 - [x] `bottle-water` P3
+- [ ] `bowl-chopsticks` P3
 - [x] `bowl-food` P3
 - [x] `bowl-rice` P3
 - [x] `bread-slice` P3
+- [ ] `bubble-tea` P3
 - [x] `burger` P3  _(also: hamburger)_
 - [x] `cake-candles` P3  _(also: birthday-cake, cake)_
+- [ ] `cake-slice` P3
+- [ ] `candy` P3
 - [x] `candy-cane` P3
+- [ ] `candy-slash` P3  _(also: candy-off)_
 - [x] `carrot` P3
 - [x] `cheese` P3
+- [ ] `cheese-cake` P3
 - [x] `chef-hat` P3
 - [x] `cherry` P3
+- [ ] `chocolate` P3
+- [ ] `chopsticks` P3
 - [x] `citrus` P3
 - [x] `coffee-bean` P3
 - [x] `cookie` P3
 - [x] `cookie-bite` P3
+- [ ] `cookie-slash` P3  _(also: cookie-off)_
+- [ ] `cooking-pot` P3
+- [ ] `cotton-candy` P3
 - [x] `croissant` P3
 - [x] `cup-soda` P3
 - [x] `cupcake` P3
+- [ ] `dessert` P3
 - [x] `donut` P3
+- [ ] `drink` P3
 - [x] `drumstick-bite` P3
 - [x] `egg` P3
+- [ ] `egg-fried` P3
+- [ ] `egg-slash` P3  _(also: egg-off)_
 - [x] `fish` P3
 - [x] `fish-fins` P3
+- [ ] `fish-food` P3
+- [ ] `fish-slash` P3  _(also: fish-off)_
+- [ ] `french-fries` P3
 - [x] `glass-martini` P3  _(also: martini-glass-empty)_
 - [x] `glass-water` P3
 - [x] `glass-water-droplet` P3
 - [x] `glass-whiskey` P3  _(also: whiskey-glass)_
 - [x] `grape` P3
+- [ ] `halal` P3
+- [ ] `halal-lab` P3
+- [ ] `ham` P3
+- [ ] `honey` P3
 - [x] `hotdog` P3
 - [x] `ice-cream` P3
+- [ ] `ice-cream-bowl` P3
+- [ ] `ice-cream-cone` P3
 - [x] `jar` P3
 - [x] `jar-wheat` P3
 - [x] `kitchen-set` P3
+- [ ] `kitchen-utensils` P3
+- [ ] `knife` P3
+- [ ] `knife-bread` P3
+- [ ] `knives` P3
 - [x] `lemon` P3
+- [ ] `lollipop` P3
 - [x] `martini-glass` P3  _(also: glass-martini-alt)_
 - [x] `martini-glass-citrus` P3  _(also: cocktail)_
+- [ ] `medicine-bottle` P3
 - [x] `milk` P3
+- [ ] `milk-bottle` P3
+- [ ] `milk-carton` P3
+- [ ] `milk-coconut` P3
+- [ ] `milk-oat` P3
+- [ ] `milk-slash` P3  _(also: milk-off)_
+- [ ] `mochi` P3
 - [x] `mortar-pestle` P3
 - [x] `mug-hot` P3
 - [x] `mug-saucer` P3  _(also: coffee)_
+- [ ] `napkins` P3
+- [ ] `natural-food` P3
 - [x] `noodles` P3
+- [ ] `organic-food` P3
+- [ ] `paella` P3
+- [ ] `pan` P3
+- [ ] `pan-zoom` P3  _(also: zoom-pan)_
 - [x] `pepper-hot` P3
+- [ ] `pizza-cutter` P3
 - [x] `pizza-slice` P3
 - [x] `plate-wheat` P3
 - [x] `popcorn` P3
+- [ ] `popsicle` P3
+- [ ] `pot` P3
+- [ ] `restaurant` P3
 - [x] `salad` P3
 - [x] `sandwich` P3
+- [ ] `sausage` P3
+- [ ] `serving-food` P3
 - [x] `shrimp` P3
+- [ ] `soda-can` P3
+- [ ] `soft-drink` P3
 - [x] `soup` P3
+- [ ] `spatula` P3
+- [ ] `spoon-and-fork` P3
+- [ ] `spoon-and-knife` P3
+- [ ] `steak` P3
+- [ ] `street-food` P3
+- [ ] `sushi` P3
 - [x] `taco` P3
+- [ ] `tea` P3
+- [ ] `tea-pod` P3
+- [ ] `tip-jar` P3
 - [x] `utensil-spoon` P3  _(also: spoon)_
 - [x] `utensils` P3  _(also: cutlery)_
+- [ ] `utensils-crossed` P3
+- [ ] `vegan` P3
+- [ ] `vegetarian-food` P3
+- [ ] `whisk` P3
 - [x] `wine-bottle` P3
 - [x] `wine-glass` P3
 - [x] `wine-glass-empty` P3  _(also: wine-glass-alt)_
+- [ ] `yogurt` P3
 
-## Health & Medical (58/58)
+## Health & Medical (58/92)
 
+- [ ] `ai-brain` P3
+- [ ] `ai-dna` P3
+- [ ] `aids` P3
 - [x] `bacteria` P3
 - [x] `bacterium` P3
 - [x] `bandage` P3  _(also: band-aid)_
 - [x] `bandage-cross` P3
+- [ ] `blood-bag` P3
+- [ ] `blood-bottle` P3
 - [x] `blood-drop` P3
+- [ ] `blood-pressure` P3
+- [ ] `blood-type` P3
 - [x] `bone` P3
 - [x] `brain` P3
+- [ ] `brain-circuit` P3
+- [ ] `brain-gear` P3  _(also: brain-cog)_
+- [ ] `breast-pump` P3
+- [ ] `broken-bone` P3
 - [x] `capsules` P3
+- [ ] `cardiogram` P3
+- [ ] `clinic` P3
 - [x] `crutch` P3
+- [ ] `dental-broken-tooth` P3
+- [ ] `dental-care` P3
+- [ ] `dental-tooth` P3
+- [ ] `diaper` P3
+- [ ] `digestion` P3
 - [x] `disease` P3
 - [x] `dna` P3
+- [ ] `dna-slash` P3  _(also: dna-off)_
 - [x] `first-aid-cross` P3
+- [ ] `first-aid-kit` P3
 - [x] `flask-vial` P3
+- [ ] `give-blood` P3
+- [ ] `give-pill` P3
 - [x] `head-side-cough` P3
 - [x] `head-side-cough-slash` P3
 - [x] `head-side-mask` P3
 - [x] `head-side-virus` P3
 - [x] `heart-pulse` P3  _(also: heartbeat)_
 - [x] `hospital-bed` P3
+- [ ] `hospital-location` P3
 - [x] `hospital-symbol` P3  _(also: circle-h)_
 - [x] `hospital-user` P3
 - [x] `hospital-wide` P3  _(also: hospital, hospital-alt)_
+- [ ] `injection` P3
+- [ ] `kidneys` P3
 - [x] `kit-medical` P3  _(also: first-aid)_
+- [ ] `liver` P3
 - [x] `lungs` P3
 - [x] `lungs-virus` P3
 - [x] `medical-cross` P3
+- [ ] `medical-mask` P3
+- [ ] `medicine` P3
+- [ ] `medicine-syrup` P3
 - [x] `microscope` P3
+- [ ] `nose` P3
 - [x] `notes-medical` P3
 - [x] `pill` P3
 - [x] `pill-bottle` P3
+- [ ] `pill-slash` P3  _(also: pill-off)_
 - [x] `pills` P3
+- [ ] `pills-tablet` P3
 - [x] `prescription` P3
 - [x] `prescription-bottle` P3
 - [x] `prescription-bottle-medical` P3  _(also: prescription-bottle-alt)_
 - [x] `pump-medical` P3
+- [ ] `sperm` P3
 - [x] `square-virus` P3
 - [x] `stethoscope` P3
 - [x] `syringe` P3
@@ -864,6 +2290,7 @@
 - [x] `teeth` P3
 - [x] `teeth-open` P3
 - [x] `tooth` P3
+- [ ] `treatment` P3
 - [x] `truck-medical` P3  _(also: ambulance)_
 - [x] `user-doctor` P3  _(also: user-md)_
 - [x] `user-nurse` P3
@@ -881,26 +2308,58 @@
 - [x] `wheelchair` P3
 - [x] `x-ray` P3
 
-## Home & Living (85/85)
+## Home & Living (85/163)
 
 - [x] `air-vent` P2
+- [ ] `apartment` P2
 - [x] `bathtub` P2  _(also: bath)_
 - [x] `bed` P2
+- [ ] `bed-bunk` P2
+- [ ] `bed-double` P2
+- [ ] `bed-single` P2
+- [ ] `body-soap` P2
 - [x] `broom` P2
+- [ ] `bulletproof-vest` P2
+- [ ] `cabinet` P2
+- [ ] `cardigan` P2
 - [x] `chair` P2
+- [ ] `chair-barber` P2
+- [ ] `clean` P2
+- [ ] `clothes` P2
+- [ ] `cottage` P2
 - [x] `couch` P2
+- [ ] `court-house` P2
+- [ ] `curtains` P2
+- [ ] `dish` P2
+- [ ] `dish-washer` P2
 - [x] `door-closed` P2
+- [ ] `door-closed-lock` P2  _(also: door-closed-locked)_
+- [ ] `door-lock` P2
 - [x] `door-open` P2
+- [ ] `duplex` P2
+- [ ] `electric-home` P2
 - [x] `elevator` P2
+- [ ] `entrance-stairs` P2
 - [x] `fan` P2
 - [x] `faucet` P2
 - [x] `faucet-drip` P2
+- [ ] `garage` P2
 - [x] `gem` P2
 - [x] `gem-slash` P2
+- [ ] `green-house` P2
+- [ ] `guest-house` P2
+- [ ] `hair-clips` P2
+- [ ] `hair-dryer` P2
 - [x] `hard-hat` P2  _(also: hat-hard, helmet-safety)_
+- [ ] `hat` P2
 - [x] `hat-cowboy` P2
 - [x] `hat-cowboy-side` P2
+- [ ] `hat-glasses` P2
 - [x] `hat-wizard` P2
+- [ ] `heater` P2
+- [ ] `hijab` P2
+- [ ] `home-screen-plus` P2  _(also: screen-add-to-home)_
+- [ ] `hoodie` P2
 - [x] `house` P2  _(also: home, home-alt, home-lg-alt)_
 - [x] `house-chimney` P2  _(also: home-lg)_
 - [x] `house-chimney-crack` P2  _(also: house-damage)_
@@ -915,6 +2374,7 @@
 - [x] `house-flag` P2
 - [x] `house-flood-water` P2
 - [x] `house-flood-water-circle-arrow-right` P2
+- [ ] `house-gear` P2  _(also: home-cog, house-cog)_
 - [x] `house-heart` P2
 - [x] `house-laptop` P2  _(also: laptop-house)_
 - [x] `house-lock` P2
@@ -923,130 +2383,379 @@
 - [x] `house-medical-circle-exclamation` P2
 - [x] `house-medical-circle-xmark` P2
 - [x] `house-medical-flag` P2
+- [ ] `house-pin` P2  _(also: home-pin)_
+- [ ] `house-plug` P2
 - [x] `house-plus` P2
+- [ ] `house-shield` P2  _(also: home-shield, shield-house)_
 - [x] `house-signal` P2
+- [ ] `house-solar-panel` P2
 - [x] `house-tsunami` P2
 - [x] `house-user` P2  _(also: home-user)_
 - [x] `house-wifi` P2
+- [ ] `jogger-pants` P2
+- [ ] `jumpers` P2
+- [ ] `keffiyeh` P2
+- [ ] `kettle` P2
+- [ ] `kurta` P2
 - [x] `lamp` P2
+- [ ] `lamp-ceiling` P2
 - [x] `lamp-desk` P2
+- [ ] `lamp-floor` P2
+- [ ] `lamp-wall-down` P2
+- [ ] `lamp-wall-up` P2
 - [x] `life-ring` P2
 - [x] `lightbulb` P2
+- [ ] `lightbulb-charging` P2  _(also: bulb-charging)_
+- [ ] `lightbulb-slash` P2  _(also: lightbulb-off)_
+- [ ] `long-sleeve-shirt` P2
 - [x] `mattress-pillow` P2
 - [x] `microwave` P2
 - [x] `mitten` P2
+- [ ] `necklace` P2
+- [ ] `niqab` P2
+- [ ] `office-chair` P2
 - [x] `oven` P2
+- [ ] `patio` P2
+- [ ] `perfume` P2
+- [ ] `prayer-rug` P2
 - [x] `pump-soap` P2
 - [x] `quidditch-broom-ball` P2  _(also: broom-ball, quidditch)_
 - [x] `recycle` P2
 - [x] `refrigerator` P2
 - [x] `restroom` P2
 - [x] `ring` P2
+- [ ] `rocking-chair` P2
 - [x] `rug` P2
+- [ ] `sandals` P2
+- [ ] `shelving-unit` P2
+- [ ] `shoes` P2
+- [ ] `shorts-pants` P2
 - [x] `shower` P2
+- [ ] `shower-head` P2
 - [x] `sink` P2
+- [ ] `sleeveless` P2
+- [ ] `sneaker` P2
 - [x] `soap` P2
+- [ ] `soap-dispenser-droplet` P2
 - [x] `socks` P2
 - [x] `sofa` P2
+- [ ] `sofa-single` P2
+- [ ] `sport-shoe` P2
 - [x] `stairs` P2
+- [ ] `study-lamp` P2
+- [ ] `suit` P2
 - [x] `t-shirt` P2  _(also: shirt, tshirt)_
+- [ ] `terrace` P2
 - [x] `thermostat` P2
 - [x] `toilet` P2
 - [x] `toilet-paper-blank` P2  _(also: toilet-paper, toilet-paper-alt)_
 - [x] `toilet-paper-slash` P2
 - [x] `toilet-portable` P2
 - [x] `toilets-portable` P2
+- [ ] `towel-rack` P2
+- [ ] `towels` P2
 - [x] `trash` P2
 - [x] `trash-arrow-up` P2  _(also: trash-restore)_
 - [x] `trash-can` P2  _(also: trash-alt)_
 - [x] `trash-can-arrow-up` P2  _(also: trash-restore-alt)_
+- [ ] `trash-slash` P2  _(also: trash-off)_
 - [x] `umbrella-beach` P2
+- [ ] `underpants` P2
+- [ ] `vacuum-cleaner` P2
 - [x] `vest` P2
 - [x] `vest-patches` P2
+- [ ] `villa` P2
+- [ ] `wall-lamp` P2
+- [ ] `wardrobe` P2
 - [x] `washing-machine` P2
+- [ ] `window` P2  _(also: new-window)_
 - [x] `window-maximize` P2
 - [x] `window-minimize` P2
 - [x] `window-restore` P2
 - [x] `person-shelter` P3
 
-## Interface (95/95)
+## Interface (95/357)
 
+- [ ] `account-gear` P1  _(also: account-setting)_
+- [ ] `account-recovery` P1
+- [ ] `ai-art` P1
+- [ ] `ai-background` P1
+- [ ] `ai-beautify` P1
+- [ ] `ai-browser` P1
+- [ ] `ai-chemistry` P1
+- [ ] `ai-chip` P1
+- [ ] `ai-clothes` P1
+- [ ] `ai-concert` P1
+- [ ] `ai-drawing` P1
+- [ ] `ai-editing` P1
+- [ ] `ai-elements` P1
+- [ ] `ai-game` P1
+- [ ] `ai-gear` P1  _(also: ai-setting)_
+- [ ] `ai-generate` P1
+- [ ] `ai-generative` P1
+- [ ] `ai-idea` P1
+- [ ] `ai-imagine` P1
+- [ ] `ai-innovation` P1
+- [ ] `ai-learning` P1
+- [ ] `ai-mic` P1
+- [ ] `ai-network` P1
+- [ ] `ai-paintbrush` P1
+- [ ] `ai-programming` P1
+- [ ] `ai-replace` P1
+- [ ] `ai-scheduling` P1
+- [ ] `ai-search` P1
+- [ ] `ai-security` P1
+- [ ] `ai-sheets` P1
+- [ ] `ai-sketch` P1
+- [ ] `ai-speech` P1
+- [ ] `ai-swap` P1
+- [ ] `ai-template` P1
+- [ ] `ai-translate` P1
+- [ ] `ai-view` P1
+- [ ] `ai-voice` P1
+- [ ] `ai-watermark` P1
+- [ ] `ai-wiper` P1
+- [ ] `all-bookmark` P1
 - [x] `app-window` P1
 - [x] `arrow-pointer` P1  _(also: mouse-pointer)_
+- [ ] `artificial-intelligence` P1
+- [ ] `atomic-power` P1
 - [x] `bars` P1  _(also: navicon)_
 - [x] `bars-progress` P1  _(also: tasks-alt)_
 - [x] `bars-staggered` P1  _(also: reorder, stream)_
 - [x] `bookmark` P1
+- [ ] `bookmark-block` P1
 - [x] `bookmark-check` P1
+- [ ] `bookmark-heart` P1
 - [x] `bookmark-minus` P1
 - [x] `bookmark-plus` P1
 - [x] `bookmark-slash` P1
+- [ ] `bookmark-star` P1
+- [ ] `bookmark-xmark` P1  _(also: bookmark-x)_
 - [x] `border-all` P1
+- [ ] `border-bottom` P1
+- [ ] `border-full` P1
+- [ ] `border-horizontal` P1
+- [ ] `border-inner` P1
+- [ ] `border-left` P1
 - [x] `border-none` P1
+- [ ] `border-outer` P1
+- [ ] `border-right` P1
+- [ ] `border-top` P1
+- [ ] `border-vertical` P1
+- [ ] `bot-slash` P1  _(also: bot-off)_
+- [ ] `carousel-horizontal` P1
+- [ ] `carousel-vertical` P1
+- [ ] `collections-bookmark` P1
+- [ ] `column-minus` P1  _(also: column-delete, delete-column)_
 - [x] `columns-2` P1
 - [x] `columns-3` P1
 - [x] `command` P1
 - [x] `computer-mouse` P1  _(also: mouse)_
+- [ ] `configuration` P1
 - [x] `crosshairs` P1
+- [ ] `crown-minus` P1
+- [ ] `crown-plus` P1
+- [ ] `custom-field` P1
+- [ ] `customize` P1
+- [ ] `dashboard-browsing` P1
+- [ ] `dashboard-speed` P1
+- [ ] `dashed-kanban` P1
+- [ ] `dashed-plus` P1  _(also: circle-dashed-plus, square-dashed-plus)_
 - [x] `download` P1
+- [ ] `drag` P1
+- [ ] `drag-drop` P1
+- [ ] `eco-power` P1
 - [x] `ellipsis` P1  _(also: ellipsis-h)_
 - [x] `ellipsis-vertical` P1  _(also: ellipsis-v)_
 - [x] `enter-key` P1
 - [x] `escape-key` P1
+- [ ] `expander` P1
+- [ ] `exposure-plus` P1  _(also: exposure-plus-1, exposure-plus-2)_
 - [x] `eye` P1
+- [ ] `eye-closed` P1
 - [x] `eye-slash` P1
+- [ ] `eye-table` P1  _(also: table-eye)_
+- [ ] `fading-plus` P1
 - [x] `filter` P1
+- [ ] `filter-edit` P1
+- [ ] `filter-envelope` P1  _(also: filter-mail)_
+- [ ] `filter-horizontal` P1
+- [ ] `filter-minus` P1  _(also: filter-remove)_
+- [ ] `filter-plus` P1  _(also: filter-add)_
+- [ ] `filter-reset` P1
+- [ ] `filter-slash` P1  _(also: filter-alt-off, filter-off)_
+- [ ] `filter-vertical` P1
+- [ ] `filter-xmark` P1  _(also: filter-cancel, filter-x)_
+- [ ] `fold-horizontal` P1
+- [ ] `fold-vertical` P1
+- [ ] `form` P1
+- [ ] `formatting-minus` P1  _(also: remove-formatting)_
+- [ ] `funnel-plus` P1
+- [ ] `gallery-horizontal` P1
+- [ ] `gallery-thumbnails` P1
+- [ ] `gallery-vertical` P1
 - [x] `gear` P1  _(also: cog)_
+- [ ] `gear-check` P1  _(also: setting-done)_
+- [ ] `gear-error` P1  _(also: setting-error)_
+- [ ] `gear-heart` P1  _(also: heart-cog, heart-gear, settings-heart)_
 - [x] `gears` P1  _(also: cogs)_
+- [ ] `global-search` P1
 - [x] `grip-horizontal` P1  _(also: grid-horizontal, grip)_
 - [x] `grip-lines` P1
 - [x] `grip-vertical` P1  _(also: grid-vertical)_
 - [x] `heart` P1
 - [x] `heart-crack` P1  _(also: heart-broken)_
+- [ ] `heart-handshake` P1
 - [x] `heart-minus` P1
 - [x] `heart-plus` P1
 - [x] `heart-slash` P1
+- [ ] `heart-xmark` P1  _(also: heart-cancel, heart-x)_
+- [ ] `hydro-power` P1
+- [ ] `in-heart` P1  _(also: in-love)_
+- [ ] `input-numeric` P1
+- [ ] `input-search` P1
+- [ ] `inspection-panel` P1
+- [ ] `job-link` P1
+- [ ] `job-search` P1
 - [x] `kanban` P1
+- [ ] `keyframe-minus` P1  _(also: keyframe-remove)_
+- [ ] `keyframe-plus` P1  _(also: keyframe-add)_
+- [ ] `layers-plus` P1
+- [ ] `layout-bottom` P1
 - [x] `layout-dashboard` P1
 - [x] `layout-grid` P1
+- [ ] `layout-left` P1
 - [x] `layout-list` P1
+- [ ] `layout-right` P1
+- [ ] `layout-table` P1
+- [ ] `layout-template` P1
+- [ ] `layout-top` P1
+- [ ] `license-pin` P1
 - [x] `link` P1  _(also: chain)_
+- [ ] `link-backward` P1
+- [ ] `link-forward` P1
 - [x] `link-plus` P1
 - [x] `link-slash` P1  _(also: chain-broken, chain-slash, unlink)_
+- [ ] `loading` P1
+- [ ] `login-method` P1
+- [ ] `look-bottom` P1
+- [ ] `look-top` P1
 - [x] `magnifying-glass` P1  _(also: search)_
+- [ ] `maps-search` P1
+- [ ] `menu-collapse` P1
 - [x] `menu-fold` P1
+- [ ] `menu-restaurant` P1
 - [x] `menu-unfold` P1
 - [x] `minus` P1  _(also: subtract)_
+- [ ] `mood-heart` P1
+- [ ] `more` P1
+- [ ] `node-minus` P1  _(also: node-remove)_
+- [ ] `node-plus` P1  _(also: node-add)_
+- [ ] `notification-block` P1
+- [ ] `notification-bubble` P1
+- [ ] `notification-snooze` P1
+- [ ] `nuclear-power` P1
 - [x] `option-key` P1
+- [ ] `options-call` P1
 - [x] `pager` P1
 - [x] `panel-bottom` P1
 - [x] `panel-left` P1
 - [x] `panel-right` P1
 - [x] `panel-top` P1
+- [ ] `pin-code` P1
 - [x] `plus` P1  _(also: add)_
+- [ ] `pocket` P1
+- [ ] `pocket-knife` P1
 - [x] `power-off` P1
+- [ ] `power-service` P1
+- [ ] `power-socket` P1
+- [ ] `preference-horizontal` P1
+- [ ] `preference-vertical` P1
+- [ ] `property-minus` P1  _(also: property-delete)_
+- [ ] `property-plus` P1  _(also: property-add)_
+- [ ] `property-search` P1
+- [ ] `property-view` P1
+- [ ] `radial` P1
+- [ ] `resources-minus` P1  _(also: resources-remove)_
+- [ ] `resources-plus` P1  _(also: resources-add)_
+- [ ] `row-minus` P1  _(also: delete-row, row-delete)_
 - [x] `rows-2` P1
 - [x] `rows-3` P1
+- [ ] `safety-pin` P1
+- [ ] `scroll-horizontal` P1
+- [ ] `scroll-vertical` P1
+- [ ] `segment` P1
+- [ ] `separator-horizontal` P1
+- [ ] `separator-vertical` P1
+- [ ] `setup` P1
 - [x] `shift-key` P1
 - [x] `shuttle-space` P1  _(also: space-shuttle)_
 - [x] `sidebar` P1
+- [ ] `sidebar-bottom` P1
+- [ ] `sidebar-top` P1
+- [ ] `slide` P1
 - [x] `sliders` P1  _(also: sliders-h)_
+- [ ] `sliders-horizontal` P1
+- [ ] `sliders-vertical` P1
 - [x] `solar-panel` P1
+- [ ] `solar-power` P1
 - [x] `space-key` P1
+- [ ] `split-horizontal` P1
+- [ ] `split-vertical` P1
 - [x] `split-view` P1
+- [ ] `stack-minus` P1
+- [ ] `stack-plus` P1
+- [ ] `status` P1
+- [ ] `structure-plus` P1  _(also: structure-add)_
+- [ ] `subnode-minus` P1  _(also: subnode-delete)_
+- [ ] `subnode-plus` P1  _(also: subnode-add)_
+- [ ] `super-intelligence` P1
+- [ ] `switch` P1  _(also: letter-switch, switch-2, switch-3)_
+- [ ] `tab-close` P1
 - [x] `tab-key` P1
 - [x] `table-cells` P1  _(also: th)_
 - [x] `table-list` P1  _(also: th-list)_
+- [ ] `task-minus` P1  _(also: task-remove)_
+- [ ] `task-plus` P1  _(also: task-add)_
+- [ ] `throw-minus` P1  _(also: delete-throw)_
 - [x] `thumbs-down` P1
 - [x] `thumbs-up` P1
 - [x] `thumbtack` P1  _(also: thumb-tack)_
 - [x] `thumbtack-slash` P1  _(also: thumb-tack-slash)_
+- [ ] `tips` P1
+- [ ] `toggle-left` P1
 - [x] `toggle-off` P1
 - [x] `toggle-on` P1
+- [ ] `toggle-right` P1
+- [ ] `unfold-horizontal` P1
+- [ ] `unfold-less` P1
+- [ ] `unfold-more` P1
+- [ ] `unfold-vertical` P1
 - [x] `upload` P1
+- [ ] `view-agenda` P1
+- [ ] `zoom` P1
+- [ ] `ai-co-editing` P2
+- [ ] `ai-collage-template` P2
+- [ ] `ai-content-generator` P2
+- [ ] `ai-hd-resolution` P2
+- [ ] `ai-search-lines` P2
+- [ ] `ai-vision-recognition` P2
+- [ ] `ai-voice-generator` P2
+- [ ] `ai-web-browsing` P2
+- [ ] `app-window-mac` P2
 - [x] `border-top-left` P2  _(also: border-style)_
+- [ ] `columns-3-gear` P2  _(also: columns-3-cog)_
+- [ ] `diagonal-scroll-point` P2
+- [ ] `drag-drop-horizontal` P2
+- [ ] `drag-drop-vertical` P2
+- [ ] `dropdown-field-type` P2
 - [x] `filter-circle-dollar` P2  _(also: funnel-dollar)_
 - [x] `filter-circle-xmark` P2
+- [ ] `filter-envelope-edit` P2  _(also: filter-mail-edit)_
+- [ ] `filter-envelope-minus` P2  _(also: filter-mail-remove)_
+- [ ] `gallery-horizontal-end` P2
+- [ ] `gallery-vertical-end` P2
 - [x] `grip-lines-vertical` P2
 - [x] `heart-circle-bolt` P2
 - [x] `heart-circle-check` P2
@@ -1054,17 +2763,75 @@
 - [x] `heart-circle-minus` P2
 - [x] `heart-circle-plus` P2
 - [x] `heart-circle-xmark` P2
+- [ ] `heart-korean-finger` P2  _(also: love-korean-finger)_
 - [x] `heart-music-camera-bolt` P2  _(also: icons)_
+- [ ] `horizontal-scroll-point` P2  _(also: horizonal-scroll-point)_
+- [ ] `keyframes-double-minus` P2  _(also: keyframes-double-remove)_
+- [ ] `keyframes-double-plus` P2  _(also: keyframes-double-add)_
+- [ ] `keyframes-multiple-minus` P2  _(also: keyframes-multiple-remove)_
+- [ ] `keyframes-multiple-plus` P2  _(also: keyframes-multiple-add)_
+- [ ] `layout-2-column` P2
+- [ ] `layout-2-row` P2
+- [ ] `layout-3-column` P2
+- [ ] `layout-3-row` P2
+- [ ] `layout-align-bottom` P2
+- [ ] `layout-align-left` P2
+- [ ] `layout-align-right` P2
+- [ ] `layout-align-top` P2
+- [ ] `layout-grid-plus` P2  _(also: layout-grid-add)_
+- [ ] `layout-panel-left` P2
+- [ ] `layout-panel-top` P2
+- [ ] `magnifying-glass-alert` P2  _(also: search-alert)_
+- [ ] `magnifying-glass-area` P2  _(also: search-area)_
 - [x] `magnifying-glass-arrow-right` P2
 - [x] `magnifying-glass-chart` P2
+- [ ] `magnifying-glass-check` P2  _(also: search-check)_
+- [ ] `magnifying-glass-code` P2  _(also: search-code)_
 - [x] `magnifying-glass-dollar` P2  _(also: search-dollar)_
+- [ ] `magnifying-glass-focus` P2  _(also: search-focus)_
+- [ ] `magnifying-glass-list` P2  _(also: search-list)_
 - [x] `magnifying-glass-location` P2  _(also: search-location)_
 - [x] `magnifying-glass-minus` P2  _(also: search-minus)_
+- [ ] `magnifying-glass-minus-area` P2  _(also: zoom-out-area)_
 - [x] `magnifying-glass-plus` P2  _(also: search-plus)_
+- [ ] `magnifying-glass-plus-area` P2  _(also: zoom-in-area)_
+- [ ] `magnifying-glass-replace` P2  _(also: search-replace)_
+- [ ] `magnifying-glass-slash` P2  _(also: search-slash)_
+- [ ] `magnifying-glass-visual` P2  _(also: search-visual)_
+- [ ] `magnifying-glass-xmark` P2  _(also: search-x)_
+- [ ] `menu-two-line` P2
+- [ ] `more-or-less` P2
+- [ ] `panel-bottom-close` P2
+- [ ] `panel-bottom-dashed` P2
+- [ ] `panel-bottom-open` P2
+- [ ] `panel-left-close` P2
+- [ ] `panel-left-dashed` P2
+- [ ] `panel-left-open` P2
+- [ ] `panel-left-right-dashed` P2
+- [ ] `panel-right-close` P2
+- [ ] `panel-right-dashed` P2
+- [ ] `panel-right-open` P2
+- [ ] `panel-top-bottom-dashed` P2
+- [ ] `panel-top-close` P2
+- [ ] `panel-top-dashed` P2
+- [ ] `panel-top-open` P2
+- [ ] `pathfinder-minus-back` P2
+- [ ] `pathfinder-minus-front` P2
+- [ ] `put-back-minus` P2  _(also: delete-put-back)_
+- [ ] `super-intelligence-gear` P2  _(also: super-intelligence-setting)_
+- [ ] `super-intelligence-search` P2
+- [ ] `super-intelligence-speech` P2
+- [ ] `super-intelligence-voice` P2
 - [x] `table-cells-column-lock` P2
 - [x] `table-cells-large` P2  _(also: th-large)_
+- [ ] `table-cells-merge` P2
 - [x] `table-cells-row-lock` P2
 - [x] `table-cells-row-unlock` P2
+- [ ] `table-cells-split` P2
+- [ ] `thumbs-up-down` P2
+- [ ] `vertical-scroll-point` P2
+- [ ] `view-sidebar-left` P2
+- [ ] `view-sidebar-right` P2
 - [x] `hand-pointer` P3
 
 ## Letters & Numbers (36/36)
@@ -1106,16 +2873,21 @@
 - [x] `y` P2
 - [x] `z` P2
 
-## Maps & Travel (114/114)
+## Maps & Travel (114/233)
 
+- [ ] `adventure` P2
+- [ ] `airport` P2
 - [x] `anchor` P2
 - [x] `anchor-circle-check` P2
 - [x] `anchor-circle-exclamation` P2
 - [x] `anchor-circle-xmark` P2
 - [x] `anchor-lock` P2
+- [ ] `anchor-point` P2
 - [x] `archway` P2
 - [x] `bed-pulse` P2  _(also: procedures)_
 - [x] `bicycle` P2
+- [ ] `boat` P2
+- [ ] `borobudur` P2
 - [x] `bridge` P2
 - [x] `bridge-circle-check` P2
 - [x] `bridge-circle-exclamation` P2
@@ -1123,55 +2895,130 @@
 - [x] `bridge-lock` P2
 - [x] `bridge-water` P2
 - [x] `bus` P2
+- [ ] `bus-front` P2
 - [x] `bus-side` P2
 - [x] `bus-simple` P2  _(also: bus-alt)_
 - [x] `cable-car` P2  _(also: tram)_
+- [ ] `camper` P2
 - [x] `campground` P2
 - [x] `car` P2  _(also: automobile)_
+- [ ] `car-alert` P2
 - [x] `car-burst` P2  _(also: car-crash)_
+- [ ] `car-front` P2
 - [x] `car-on` P2
+- [ ] `car-parking` P2
 - [x] `car-rear` P2  _(also: car-alt)_
 - [x] `car-side` P2
+- [ ] `car-signal` P2
+- [ ] `car-taxi-front` P2
+- [ ] `car-time` P2
+- [ ] `car-transmission` P2
 - [x] `car-tunnel` P2
 - [x] `caravan` P2
+- [ ] `cargo-ship` P2
+- [ ] `castle` P2
 - [x] `charging-station` P2
+- [ ] `china-temple` P2
+- [ ] `colosseum` P2
 - [x] `compass` P2
 - [x] `compass-rose` P2
+- [ ] `crane` P2
+- [ ] `drawing-compass` P2
 - [x] `earth-africa` P2  _(also: globe-africa)_
 - [x] `earth-americas` P2  _(also: earth, earth-america, globe-americas)_
 - [x] `earth-asia` P2  _(also: globe-asia)_
 - [x] `earth-europe` P2  _(also: globe-europe)_
+- [ ] `earth-lock` P2
 - [x] `earth-oceania` P2  _(also: globe-oceania)_
+- [ ] `edit-road` P2
+- [ ] `entering-geo-fence` P2
+- [ ] `ev-charger` P2
+- [ ] `ev-charging` P2
+- [ ] `excavator` P2
 - [x] `ferry` P2
+- [ ] `ferry-boat` P2
 - [x] `flag` P2
+- [ ] `flag-check` P2
 - [x] `flag-checkered` P2
+- [ ] `flag-slash` P2  _(also: flag-off)_
+- [ ] `flag-triangle-left` P2
+- [ ] `flag-triangle-right` P2
 - [x] `flag-usa` P2
+- [ ] `forklift` P2
+- [ ] `fortress` P2
+- [ ] `fuel` P2
+- [ ] `fuel-station` P2
 - [x] `gas-pump` P2
 - [x] `globe` P2
+- [ ] `globe-clock` P2
 - [x] `globe-lock` P2
 - [x] `globe-pin` P2
+- [ ] `globe-slash` P2  _(also: globe-off)_
+- [ ] `globe-xmark` P2  _(also: globe-x)_
+- [ ] `gps` P2
+- [ ] `gps-disconnected` P2
 - [x] `helicopter` P2
 - [x] `helicopter-symbol` P2
 - [x] `hotel` P2
+- [ ] `hotel-bell` P2
+- [ ] `hut` P2
+- [ ] `leaving-geo-fence` P2
+- [ ] `locate-fixed` P2
 - [x] `location-arrow` P2
 - [x] `location-crosshairs` P2  _(also: location)_
 - [x] `location-dot` P2  _(also: map-marker-alt)_
+- [ ] `location-dot-check` P2  _(also: location-check)_
+- [ ] `location-dot-heart` P2  _(also: location-favourite)_
+- [ ] `location-dot-minus` P2  _(also: location-remove)_
+- [ ] `location-dot-offline` P2  _(also: location-offline)_
+- [ ] `location-dot-plus` P2  _(also: location-add)_
+- [ ] `location-dot-share` P2  _(also: location-share)_
+- [ ] `location-dot-slash` P2  _(also: location-off)_
+- [ ] `location-dot-star` P2  _(also: location-star)_
+- [ ] `location-dot-update` P2  _(also: location-update)_
+- [ ] `location-dot-user` P2  _(also: location-user)_
 - [x] `location-pin` P2  _(also: map-marker)_
 - [x] `location-pin-lock` P2
 - [x] `map` P2
 - [x] `map-location` P2  _(also: map-marked)_
 - [x] `map-location-dot` P2  _(also: map-marked-alt)_
+- [ ] `map-minus` P2
 - [x] `map-pin` P2
 - [x] `map-pin-check` P2
+- [ ] `map-pin-heart` P2
+- [ ] `map-pin-house` P2
+- [ ] `map-pin-minus` P2
+- [ ] `map-pin-minus-inside` P2
+- [ ] `map-pin-pen` P2
 - [x] `map-pin-plus` P2
+- [ ] `map-pin-search` P2
 - [x] `map-pin-slash` P2
+- [ ] `map-pin-xmark` P2  _(also: map-pin-x)_
+- [ ] `map-pin-xmark-inside` P2  _(also: map-pin-x-inside)_
+- [ ] `map-pinned` P2
+- [ ] `map-pinpoint` P2
+- [ ] `map-plus` P2
+- [ ] `maps-editing` P2
+- [ ] `maps-global` P2
+- [ ] `maps-refresh` P2
+- [ ] `metro` P2
 - [x] `milestone` P2
 - [x] `monument` P2
 - [x] `motorcycle` P2
 - [x] `mountain` P2
 - [x] `mountain-city` P2
+- [ ] `mountain-snow` P2
 - [x] `mountain-sun` P2
+- [ ] `navigation-2-slash` P2  _(also: navigation-2-off)_
+- [ ] `parking-area` P2
+- [ ] `parking-meter` P2
+- [ ] `parking-slash` P2  _(also: parking-off)_
 - [x] `passport` P2
+- [ ] `passport-expired` P2
+- [ ] `passport-valid` P2
+- [ ] `pavilion` P2  _(also: pavilon)_
+- [ ] `petrol-pump` P2
+- [ ] `pine-tree` P2
 - [x] `place-of-worship` P2
 - [x] `plane` P2
 - [x] `plane-arrival` P2
@@ -1180,158 +3027,664 @@
 - [x] `plane-circle-xmark` P2
 - [x] `plane-departure` P2
 - [x] `plane-lock` P2
+- [ ] `plane-mode` P2  _(also: airplane-mode)_
+- [ ] `plane-mode-slash` P2  _(also: airplane-mode-off)_
+- [ ] `plane-seat` P2  _(also: airplane-seat)_
 - [x] `plane-slash` P2
+- [ ] `plane-tilt` P2  _(also: airplane-tilt)_
 - [x] `plane-up` P2
+- [ ] `plaza` P2
+- [ ] `police-car` P2
+- [ ] `programming-flag` P2
+- [ ] `racing-flag` P2
 - [x] `road` P2
 - [x] `road-barrier` P2
 - [x] `road-bridge` P2
 - [x] `road-circle-check` P2
 - [x] `road-circle-exclamation` P2
 - [x] `road-circle-xmark` P2
+- [ ] `road-location` P2
 - [x] `road-lock` P2
 - [x] `road-spikes` P2
+- [ ] `road-wayside` P2
 - [x] `rocket` P2
 - [x] `route` P2
+- [ ] `route-block` P2
+- [ ] `route-slash` P2  _(also: route-off)_
 - [x] `sailboat` P2
+- [ ] `sailboat-coastal` P2
+- [ ] `sailboat-offshore` P2
 - [x] `scooter` P2
+- [ ] `scooter-electric` P2
 - [x] `ship` P2
+- [ ] `ship-wheel` P2
 - [x] `shuttle-van` P2  _(also: van-shuttle)_
+- [ ] `signpost` P2
+- [ ] `signpost-big` P2
 - [x] `signs-post` P2  _(also: map-signs)_
+- [ ] `speed-train` P2
 - [x] `square-parking` P2  _(also: parking)_
 - [x] `suitcase` P2
 - [x] `suitcase-medical` P2  _(also: medkit)_
 - [x] `suitcase-rolling` P2
+- [ ] `taj-mahal` P2
 - [x] `taxi` P2  _(also: cab)_
 - [x] `tent` P2
 - [x] `tent-arrow-down-to-line` P2
 - [x] `tent-arrow-left-right` P2
 - [x] `tent-arrow-turn-left` P2
 - [x] `tent-arrows-down` P2
+- [ ] `tent-tree` P2
+- [ ] `tickets-plane` P2
+- [ ] `tire` P2
+- [ ] `toy-train` P2
+- [ ] `traffic-cone` P2
+- [ ] `traffic-incident` P2
+- [ ] `traffic-jam` P2
 - [x] `traffic-light` P2
 - [x] `train` P2
+- [ ] `train-front` P2
+- [ ] `train-front-tunnel` P2
 - [x] `train-subway` P2  _(also: subway)_
+- [ ] `train-track` P2
 - [x] `train-tram` P2
+- [ ] `tram-front` P2
 - [x] `tree` P2
 - [x] `tree-city` P2
+- [ ] `tree-deciduous` P2
+- [ ] `tree-palm` P2
 - [x] `trees` P2
 - [x] `truck-pickup` P2
+- [ ] `trulli` P2
+- [ ] `washington-monument` P2
+- [ ] `yurt` P2
+- [ ] `al-aqsa-mosque` P3
 - [x] `church` P3
 - [x] `gopuram` P3
 - [x] `kaaba` P3
 - [x] `mosque` P3
+- [ ] `mosque-location` P3
 - [x] `synagogue` P3
+- [ ] `the-prophets-mosque` P3
 - [x] `torii-gate` P3
 - [x] `vihara` P3
 
-## Media (57/57)
+## Media (57/144)
 
+- [ ] `ai-audio` P1
+- [ ] `ai-camera` P1
+- [ ] `ai-image` P1
+- [ ] `ai-video` P1
+- [ ] `album` P1
 - [x] `aperture` P1
+- [ ] `audio-book` P1
+- [ ] `audio-lines` P1
+- [ ] `audio-wave` P1
 - [x] `audio-waveform` P1
 - [x] `backward` P1
 - [x] `backward-fast` P1  _(also: fast-backward)_
 - [x] `backward-step` P1  _(also: step-backward)_
+- [ ] `broken-image` P1  _(also: image-broken)_
 - [x] `camera` P1  _(also: camera-alt)_
+- [ ] `camera-ai` P1
+- [ ] `camera-automatically` P1
+- [ ] `camera-lens` P1
+- [ ] `camera-microphone` P1
+- [ ] `camera-plus` P1  _(also: camera-add)_
 - [x] `camera-retro` P1
 - [x] `camera-rotate` P1
+- [ ] `camera-rotated` P1
 - [x] `camera-slash` P1
+- [ ] `camera-smile` P1
+- [ ] `camera-tripod` P1
 - [x] `cassette-tape` P1
+- [ ] `cctv-camera` P1
+- [ ] `center-focus` P1
 - [x] `circle-pause` P1  _(also: pause-circle)_
 - [x] `circle-play` P1  _(also: play-circle)_
 - [x] `circle-stop` P1  _(also: stop-circle)_
 - [x] `clapperboard` P1
 - [x] `closed-captioning` P1
 - [x] `compact-disc` P1
+- [ ] `disc-album` P1
 - [x] `drum` P1
 - [x] `drum-steelpan` P1
 - [x] `fast-forward` P1  _(also: forward-fast)_
+- [ ] `film-roll` P1
 - [x] `film-simple` P1  _(also: film, film-alt)_
 - [x] `film-slash` P1
+- [ ] `film-slate` P1  _(also: flim-slate)_
 - [x] `focus` P1
+- [ ] `focus-point` P1
 - [x] `forward` P1
 - [x] `forward-step` P1  _(also: step-forward)_
 - [x] `guitar` P1
 - [x] `image` P1
 - [x] `image-check` P1
+- [ ] `image-composition` P1
+- [ ] `image-crop` P1
+- [ ] `image-down` P1
+- [ ] `image-download` P1
 - [x] `image-minus` P1
+- [ ] `image-play` P1
 - [x] `image-plus` P1
 - [x] `image-portrait` P1  _(also: portrait)_
 - [x] `image-slash` P1
+- [ ] `image-up` P1
+- [ ] `image-upload` P1
+- [ ] `image-upscale` P1
 - [x] `images` P1
+- [ ] `live-streaming` P1
+- [ ] `mic-vocal` P1
 - [x] `microphone` P1
 - [x] `microphone-lines` P1  _(also: microphone-alt)_
 - [x] `microphone-slash` P1
 - [x] `music` P1
+- [ ] `music-plus` P1  _(also: music-note-add)_
 - [x] `music-slash` P1
+- [ ] `octagon-pause` P1
 - [x] `pause` P1
 - [x] `photo-video` P1  _(also: photo-film)_
 - [x] `play` P1
+- [ ] `play-pause` P1
 - [x] `playlist` P1
 - [x] `projector` P1
 - [x] `radio` P1
+- [ ] `radio-button` P1
+- [ ] `radio-receiver` P1
+- [ ] `radio-slash` P1  _(also: radio-off)_
+- [ ] `record` P1
 - [x] `record-vinyl` P1
+- [ ] `replay` P1
+- [ ] `rewind` P1
 - [x] `speaker` P1
+- [ ] `speech` P1
 - [x] `stop` P1
+- [ ] `switch-camera` P1
+- [ ] `turntable` P1
 - [x] `video` P1  _(also: video-camera)_
+- [ ] `video-ai` P1
+- [ ] `video-console` P1
 - [x] `video-plus` P1
+- [ ] `video-replay` P1
 - [x] `video-slash` P1
+- [ ] `videotape` P1
+- [ ] `vinyl` P1  _(also: vynil)_
+- [ ] `voice` P1
+- [ ] `voice-id` P1
 - [x] `volume-high` P1  _(also: volume-up)_
 - [x] `volume-low` P1  _(also: volume-down)_
 - [x] `volume-medium` P1  _(also: volume)_
+- [ ] `volume-minus` P1
 - [x] `volume-off` P1
 - [x] `volume-xmark` P1  _(also: volume-mute, volume-times)_
+- [ ] `ai-image-edit` P2
+- [ ] `ai-transcribe-audio` P2
+- [ ] `album-not-found` P2
+- [ ] `backward-10-seconds` P2  _(also: go-backward-10-sec)_
+- [ ] `backward-15-seconds` P2  _(also: go-backward-15-sec)_
+- [ ] `backward-30-seconds` P2  _(also: go-backward-30-sec)_
+- [ ] `backward-5-seconds` P2  _(also: go-backward-5-sec)_
+- [ ] `backward-60-seconds` P2  _(also: go-backward-60-sec)_
+- [ ] `camera-night-mode` P2
 - [x] `closed-captioning-slash` P2
+- [ ] `forward-10-seconds` P2  _(also: go-forward-10-sec)_
+- [ ] `forward-15-seconds` P2  _(also: go-forward-15-sec)_
+- [ ] `forward-30-seconds` P2  _(also: go-forward-30-sec)_
+- [ ] `forward-5-seconds` P2  _(also: go-forward-5-sec)_
+- [ ] `forward-60-seconds` P2  _(also: go-forward-60-sec)_
+- [ ] `image-actual-size` P2
+- [ ] `image-composition-oval` P2
+- [ ] `image-counter-clockwise` P2
+- [ ] `image-flip-horizontal` P2
+- [ ] `image-flip-vertical` P2
+- [ ] `image-not-found` P2
+- [ ] `image-rotation-clockwise` P2
+- [ ] `image-to-video` P2
+- [ ] `insert-bottom-image` P2
+- [ ] `insert-center-image` P2
+- [ ] `insert-top-image` P2
 - [x] `microphone-lines-slash` P2  _(also: microphone-alt-slash)_
+- [ ] `orientation-image-landscape-to-portrait` P2  _(also: orientation-image-landscape-to-potrait)_
+- [ ] `orientation-image-portrait-to-landscape` P2  _(also: orientation-image-potrait-to-landscape)_
+- [ ] `play-list-heart` P2  _(also: play-list-favourite)_
+- [ ] `play-list-minus` P2  _(also: play-list-remove)_
+- [ ] `play-list-plus` P2  _(also: play-list-add)_
+- [ ] `stop-loss-order` P2
+- [ ] `super-intelligence-video` P2
+- [ ] `video-camera-ai` P2
 - [x] `volume-control-phone` P2  _(also: phone-volume)_
+- [ ] `radio-tower` P3
 
-## Objects & Misc (66/66)
+## Objects & Misc (66/534)
 
+- [ ] `4k` P2  _(also: four-k)_
+- [ ] `a-large-small` P2
+- [ ] `abacus` P2
+- [ ] `abc` P2
+- [ ] `absolute` P2
+- [ ] `acceleration` P2
+- [ ] `accessibility` P2
+- [ ] `accident` P2
+- [ ] `acorn` P2
+- [ ] `adjust-position` P2
+- [ ] `advertisement` P2  _(also: advertisiment)_
+- [ ] `affiliate` P2
+- [ ] `alpha` P2
+- [ ] `ammo` P2
+- [ ] `ampersand` P2
+- [ ] `ampersands` P2
+- [ ] `amphora` P2
+- [ ] `ampoule` P2
+- [ ] `annoyed` P2
+- [ ] `appointment` P2
+- [ ] `apps` P2
+- [ ] `apricot` P2
+- [ ] `apron` P2
+- [ ] `archer` P2
+- [ ] `armchair` P2
+- [ ] `armored-boot` P2
+- [ ] `article` P2
+- [ ] `aspect-ratio` P2
+- [ ] `assignments` P2
+- [ ] `atm` P2
 - [x] `atom` P2
+- [ ] `audit` P2
+- [ ] `auto-conversations` P2
+- [ ] `automation` P2
+- [ ] `background` P2
+- [ ] `baggage-claim` P2
 - [x] `balloon` P2
+- [ ] `barbell` P2
+- [ ] `barns` P2
+- [ ] `barrel` P2
+- [ ] `bbq-grill` P2
+- [ ] `beaker` P2
+- [ ] `bean` P2
+- [ ] `beater` P2
+- [ ] `beef` P2
+- [ ] `belt` P2
+- [ ] `berlin` P2
+- [ ] `beta` P2
+- [ ] `biceps-flexed` P2
+- [ ] `billiard` P2
+- [ ] `binary` P2
 - [x] `binoculars` P2
+- [ ] `birdhouse` P2
+- [ ] `black-hole` P2
+- [ ] `blockchain` P2
+- [ ] `blocked` P2
 - [x] `blog` P2
+- [ ] `blueprint` P2
+- [ ] `blur` P2
 - [x] `bomb` P2
 - [x] `bong` P2
+- [ ] `bookshelf` P2
+- [ ] `bow-tie` P2
 - [x] `boxes-packing` P2
+- [ ] `bring-to-front` P2
+- [ ] `broccoli` P2
+- [ ] `brochure` P2
+- [ ] `browser` P2
+- [ ] `bubbles` P2
+- [ ] `bulldozer` P2
+- [ ] `bullet` P2
+- [ ] `burj-al-arab` P2
+- [ ] `burning-cd` P2
 - [x] `cable` P2
+- [ ] `caduceus` P2
+- [ ] `cafe` P2
+- [ ] `calculate` P2
+- [ ] `campfire` P2
+- [ ] `candle` P2
 - [x] `cannabis` P2
+- [ ] `capture` P2
+- [ ] `caring` P2
+- [ ] `cashier` P2
+- [ ] `catalogue` P2
+- [ ] `category` P2  _(also: category-2)_
+- [ ] `celsius` P2
+- [ ] `central-shaheed-minar` P2
+- [ ] `centralized` P2
 - [x] `certificate` P2
+- [ ] `chandelier` P2  _(also: candelier)_
+- [ ] `character-phonetic` P2
+- [ ] `charity` P2
+- [ ] `chatting` P2
+- [ ] `cheer` P2  _(also: cheers)_
+- [ ] `chemistry` P2
+- [ ] `cigarette` P2
+- [ ] `cinnamon-roll` P2
 - [x] `circle-notch` P2
 - [x] `circle-radiation` P2  _(also: radiation-alt)_
+- [ ] `circuit-board` P2
+- [ ] `clear-all` P2
+- [ ] `cliparts` P2
+- [ ] `cloudy` P2
+- [ ] `club` P2
+- [ ] `clubs` P2
+- [ ] `co-present` P2
+- [ ] `collapse` P2
+- [ ] `column-insert` P2
+- [ ] `combine` P2
+- [ ] `coming-soon` P2
+- [ ] `complaint` P2
+- [ ] `confused` P2
+- [ ] `connect` P2
+- [ ] `conversation` P2
+- [ ] `coordinate` P2
+- [ ] `copyleft` P2
+- [ ] `corn` P2
+- [ ] `corporate` P2
+- [ ] `court-law` P2
+- [ ] `crazy` P2
+- [ ] `creative-commons` P2
+- [ ] `crowdfunding` P2
 - [x] `crown` P2
+- [ ] `crying` P2
+- [ ] `dam` P2
+- [ ] `danger` P2
+- [ ] `data-recovery` P2
+- [ ] `date-time` P2
+- [ ] `dates` P2
+- [ ] `dead` P2
+- [ ] `delivered-sent` P2
 - [x] `delivery-return` P2
+- [ ] `department` P2  _(also: departement)_
+- [ ] `deselect` P2
+- [ ] `desk` P2
+- [ ] `details` P2
+- [ ] `devices` P2  _(also: devices-2)_
+- [ ] `dialpad` P2
 - [x] `digital-tachograph` P2  _(also: tachograph-digital)_
+- [ ] `dim-sum` P2
+- [ ] `dimensions` P2  _(also: square-dimensions)_
+- [ ] `disability` P2
+- [ ] `discover` P2
+- [ ] `displeased` P2
+- [ ] `distribution` P2
+- [ ] `doc` P2
+- [ ] `dock` P2
+- [ ] `doughnut` P2
+- [ ] `drama` P2
+- [ ] `drawing-mode` P2
+- [ ] `dress` P2
+- [ ] `dresser` P2
+- [ ] `drooling` P2
 - [x] `dungeon` P2
+- [ ] `earbuds` P2  _(also: earbuds-2)_
+- [ ] `edit-multiple` P2
+- [ ] `eight` P2
+- [ ] `engine` P2
+- [ ] `equalizer` P2
+- [ ] `escalator` P2
+- [ ] `evil` P2
+- [ ] `explicit` P2
 - [x] `explosion` P2
+- [ ] `exposure` P2  _(also: exposure-0)_
+- [ ] `fahrenheit` P2
+- [ ] `ferris-wheel` P2
+- [ ] `fireworks` P2
+- [ ] `first-bracket` P2
+- [ ] `fishing-hook` P2
+- [ ] `fishing-rod` P2
+- [ ] `flare` P2
+- [ ] `flashlight` P2
 - [x] `flask` P2
+- [ ] `flask-conical` P2
+- [ ] `flip-bottom` P2
+- [ ] `flip-top` P2
+- [ ] `flood` P2
+- [ ] `floor-plan` P2
+- [ ] `flying-human` P2
+- [ ] `footprints` P2
+- [ ] `fork` P2
+- [ ] `fry` P2
+- [ ] `garlands` P2
+- [ ] `gas-stove` P2
+- [ ] `geology-crust` P2
+- [ ] `gif` P2
 - [x] `gifts` P2
 - [x] `glass-cheers` P2  _(also: champagne-glasses)_
+- [ ] `goal` P2
+- [ ] `gradient` P2
+- [ ] `grain` P2  _(also: grains)_
+- [ ] `graph` P2  _(also: graph-1, graph-2, graph-3, graph-4, graph-5, graph-6, graph-7, graph-8)_
+- [ ] `gravity` P2
 - [x] `greater-than-equal` P2
+- [ ] `greek-helmet` P2
+- [ ] `grimacing` P2
+- [ ] `group-items` P2
 - [x] `gun` P2
+- [ ] `hanger` P2
+- [ ] `happy` P2
+- [ ] `hd` P2
+- [ ] `hdr` P2
+- [ ] `headphone-mute` P2
+- [ ] `health` P2
+- [ ] `healthcare` P2  _(also: healtcare)_
+- [ ] `heartbreak` P2
 - [x] `helmet-un` P2
+- [ ] `high-heels` P2
 - [x] `holly-berry` P2
+- [ ] `hologram` P2
+- [ ] `hot-air-balloon` P2
+- [ ] `hot-tube` P2
+- [ ] `humidity` P2
+- [ ] `ice-skating` P2
+- [ ] `ico` P2
+- [ ] `identification` P2
+- [ ] `identity-card` P2
 - [x] `igloo` P2
+- [ ] `import` P2
+- [ ] `india-gate` P2
+- [ ] `insert-column` P2
+- [ ] `insert-row` P2
+- [ ] `investigation` P2
+- [ ] `iteration-ccw` P2
+- [ ] `iteration-cw` P2
+- [ ] `jacket` P2
 - [x] `joint` P2
+- [ ] `jpg` P2
 - [x] `jug-detergent` P2
+- [ ] `justice-scale` P2
+- [ ] `kettlebell` P2
+- [ ] `kissing` P2
+- [ ] `kite` P2
+- [ ] `label` P2
+- [ ] `label-important` P2
+- [ ] `labor` P2
+- [ ] `labs` P2
+- [ ] `lambda` P2
 - [x] `land-mine-on` P2
+- [ ] `land-plot` P2
+- [ ] `lantern` P2
+- [ ] `latitude` P2
+- [ ] `laughing` P2
+- [ ] `laurel-wreath` P2
+- [ ] `laurel-wreath-first` P2
+- [ ] `leafy-green` P2
+- [ ] `lectern` P2
+- [ ] `lens-concave` P2
+- [ ] `lens-convex` P2
 - [x] `less-than-equal` P2
 - [x] `life-buoy` P2
+- [ ] `lighthouse` P2
+- [ ] `limitation` P2
+- [ ] `line` P2
+- [ ] `line-squiggle` P2
+- [ ] `line-style` P2
+- [ ] `liner` P2
 - [x] `lines-leaning` P2
+- [ ] `locker` P2
+- [ ] `logs` P2
+- [ ] `longitude` P2
+- [ ] `mailbox` P2
+- [ ] `maping` P2
+- [ ] `margin` P2
+- [ ] `marketing` P2
+- [ ] `massage` P2
+- [ ] `matches` P2
+- [ ] `megaphone` P2
+- [ ] `metronome` P2
+- [ ] `mining` P2
+- [ ] `mist` P2
+- [ ] `mixer` P2
+- [ ] `molecules` P2
+- [ ] `monas` P2
+- [ ] `monocle` P2
+- [ ] `monster` P2
+- [ ] `mop` P2
+- [ ] `moped` P2
+- [ ] `motion` P2
+- [ ] `mushroom` P2
+- [ ] `mute` P2
+- [ ] `nano-technology` P2
+- [ ] `navigator` P2
+- [ ] `needle` P2
+- [ ] `nerd` P2
+- [ ] `neutral` P2
+- [ ] `new-releases` P2
+- [ ] `news` P2
+- [ ] `next` P2
+- [ ] `next-week` P2
+- [ ] `nine` P2
+- [ ] `nut` P2
+- [ ] `olympic-torch` P2
+- [ ] `ophiuchus` P2  _(also: zodiac-ophiuchus)_
+- [ ] `orange` P2
+- [ ] `orientation-landscape-to-portrait` P2  _(also: orientation-landscape-to-potrait)_
+- [ ] `orientation-portrait-to-landscape` P2  _(also: orientation-potrait-to-landscape)_
+- [ ] `outbound` P2
+- [ ] `packaging` P2
+- [ ] `padding` P2  _(also: square-padding)_
+- [ ] `paintbrush-vertical` P2
+- [ ] `panda` P2
 - [x] `panorama` P2
+- [ ] `panorama-horizontal` P2
+- [ ] `panorama-vertical` P2
+- [ ] `parachute` P2
+- [ ] `parentheses` P2
+- [ ] `park` P2
 - [x] `party-popper` P2
+- [ ] `path` P2
+- [ ] `peer-to-peer` P2
+- [ ] `pendulum` P2
+- [ ] `pensive` P2
+- [ ] `pentagram` P2
+- [ ] `periscope` P2
+- [ ] `physics` P2
+- [ ] `piano` P2
 - [x] `picture-in-picture` P2
+- [ ] `picture-in-picture-exit` P2
+- [ ] `picture-in-picture-on` P2
+- [ ] `pile` P2
+- [ ] `pivot` P2
+- [ ] `placeholder` P2
+- [ ] `png` P2
+- [ ] `poker-chip` P2
+- [ ] `policy` P2
+- [ ] `poly-tank` P2
 - [x] `poo` P2
 - [x] `poo-storm` P2  _(also: poo-bolt)_
+- [ ] `pool` P2
 - [x] `poop` P2
+- [ ] `potion` P2
+- [ ] `ppt` P2
+- [ ] `prawn` P2
+- [ ] `previous` P2
+- [ ] `prison` P2
+- [ ] `prison-guard` P2
+- [ ] `property-edit` P2
+- [ ] `property-new` P2
+- [ ] `proportions` P2
+- [ ] `pumpkin` P2
+- [ ] `purse` P2
+- [ ] `queue` P2
+- [ ] `quiz` P2
+- [ ] `rail-symbol` P2
+- [ ] `rar` P2
+- [ ] `ratio` P2
+- [ ] `raw` P2
+- [ ] `real-estate` P2
+- [ ] `rectangular` P2
+- [ ] `refresh-ccw` P2
+- [ ] `refresh-cw` P2
+- [ ] `relieved` P2
+- [ ] `reload` P2
+- [ ] `reminder` P2
+- [ ] `replace-all` P2
+- [ ] `report` P2
+- [ ] `repost` P2
+- [ ] `restore-bin` P2
+- [ ] `return-request` P2
+- [ ] `reverse-withdrawal` P2
 - [x] `ribbon` P2
+- [ ] `ripple` P2
+- [ ] `robotic` P2
+- [ ] `rose` P2
+- [ ] `row-insert` P2
+- [ ] `rub-el-hizb` P2
+- [ ] `safe` P2
+- [ ] `save-all` P2
+- [ ] `scaling` P2
+- [ ] `schema` P2
+- [ ] `scheme` P2
+- [ ] `scoreboard` P2
+- [ ] `scratch-card` P2
+- [ ] `scribble` P2
 - [x] `scroll` P2
 - [x] `scroll-torah` P2  _(also: torah)_
+- [ ] `scuba-diving` P2
+- [ ] `sdk` P2
+- [ ] `seal` P2
+- [ ] `searching` P2
+- [ ] `seat-selector` P2
+- [ ] `second-bracket` P2
+- [ ] `seesaw` P2
+- [ ] `select-all` P2
+- [ ] `self-transfer` P2
+- [ ] `send` P2
+- [ ] `send-horizontal` P2
+- [ ] `send-to-back` P2
+- [ ] `senseless` P2
+- [ ] `sent` P2
+- [ ] `service` P2
+- [ ] `seven` P2
+- [ ] `shadow` P2
+- [ ] `shaka` P2
+- [ ] `shampoo` P2
+- [ ] `sharing` P2
+- [ ] `sheet` P2
+- [ ] `shell` P2
+- [ ] `shellfish` P2
+- [ ] `shocked` P2
 - [x] `shoe-prints` P2
+- [ ] `shoulder` P2
+- [ ] `shredder` P2
+- [ ] `shrink` P2
+- [ ] `silence` P2
+- [ ] `siren` P2
 - [x] `skull` P2
 - [x] `skull-crossbones` P2
+- [ ] `sleeping` P2
 - [x] `sleigh` P2
+- [ ] `slideshow` P2
+- [ ] `slow-winds` P2
+- [ ] `small` P2
+- [ ] `smart-ac` P2
 - [x] `smoking` P2
+- [ ] `solid-line` P2
+- [ ] `sos` P2
 - [x] `spa` P2
+- [ ] `spaceship` P2
+- [ ] `spades` P2
+- [ ] `spartan-helmet` P2
+- [ ] `speed` P2  _(also: circle-speed-lines, speed-0-25, speed-0-5, speed-0-75, speed-1-2, speed-1-25, speed-1-5, speed-1-75, speed-2, speed-3, speed-4, speed-lines)_
+- [ ] `spool` P2
+- [ ] `spotlight` P2
 - [x] `spray-can` P2
+- [ ] `sql` P2
 - [x] `square-binary` P2
 - [x] `square-full` P2
 - [x] `square-h` P2  _(also: h-square)_
@@ -1339,61 +3692,225 @@
 - [x] `square-poll-horizontal` P2  _(also: poll-h)_
 - [x] `square-poll-vertical` P2  _(also: poll)_
 - [x] `staff-aesculapius` P2  _(also: rod-asclepius, rod-snake, staff-snake)_
+- [ ] `stake` P2
+- [ ] `steering` P2
+- [ ] `steering-wheel` P2  _(also: streering-wheel)_
+- [ ] `step-back` P2
+- [ ] `step-into` P2
+- [ ] `step-out` P2
+- [ ] `step-over` P2
+- [ ] `sticker` P2
+- [ ] `stone` P2
+- [ ] `strategy` P2
 - [x] `street-view` P2
+- [ ] `stretch-horizontal` P2
+- [ ] `stretch-vertical` P2
 - [x] `stroopwafel` P2
+- [ ] `submarine` P2
+- [ ] `submerge` P2
+- [ ] `subpoena` P2
+- [ ] `sunglasses` P2
+- [ ] `suspicious` P2
+- [ ] `svg` P2
+- [ ] `swarm` P2
+- [ ] `tabs` P2  _(also: tab)_
+- [ ] `tally` P2
+- [ ] `tank-top` P2
+- [ ] `telescope` P2
 - [x] `tents` P2
+- [ ] `test-tube` P2
+- [ ] `test-tube-diagonal` P2
+- [ ] `test-tubes` P2
+- [ ] `third-bracket` P2
+- [ ] `thought-bubble` P2
+- [ ] `thread` P2
+- [ ] `tic-tac-toe` P2
+- [ ] `tiff` P2
+- [ ] `tilde` P2
+- [ ] `time-half-pass` P2
+- [ ] `time-management` P2
+- [ ] `time-quarter` P2
+- [ ] `time-quarter-pass` P2
+- [ ] `time-schedule` P2
+- [ ] `time-zone` P2
+- [ ] `tissue-paper` P2
+- [ ] `token` P2
+- [ ] `tooltip` P2  _(also: tooltip-2)_
 - [x] `trailer` P2
+- [ ] `transform` P2
+- [ ] `transmission` P2
+- [ ] `treasure-chest` P2
+- [ ] `triangle-dash` P2
+- [ ] `trolley` P2
 - [x] `tty` P2  _(also: teletype)_
+- [ ] `txt` P2
+- [ ] `ufo` P2
+- [ ] `unamused` P2
+- [ ] `unavailable` P2
+- [ ] `ungroup-items` P2
+- [ ] `ungroup-layers` P2
+- [ ] `unhappy` P2
+- [ ] `unplug` P2
+- [ ] `utility-pole` P2
+- [ ] `versus` P2
+- [ ] `vignette` P2  _(also: vignette-2)_
+- [ ] `vomiting` P2
+- [ ] `vote` P2
 - [x] `vr-cardboard` P2
+- [ ] `wallpaper` P2  _(also: walpaper)_
+- [ ] `wanted` P2
+- [ ] `wash` P2
+- [ ] `waste` P2
+- [ ] `waste-restore` P2
+- [ ] `watch` P2
+- [ ] `watermelon` P2
+- [ ] `wav` P2
+- [ ] `waypoints` P2
+- [ ] `wedding` P2
+- [ ] `weight-tilde` P2
+- [ ] `wellness` P2
+- [ ] `windmill` P2
+- [ ] `winking` P2
+- [ ] `wireless` P2
+- [ ] `worry` P2
+- [ ] `xls` P2
 - [x] `xmarks-lines` P2
+- [ ] `xml` P2
+- [ ] `xsl` P2
+- [ ] `yarn` P2
+- [ ] `zeppelin` P2
+- [ ] `zero` P2
+- [ ] `zip` P2
+- [ ] `zzz` P2
+- [ ] `grinning` P3
+- [ ] `handbag` P3
 - [x] `handcuffs` P3
 - [x] `jet-fighter` P3  _(also: fighter-jet)_
 - [x] `masks-theater` P3  _(also: theater-masks)_
 - [x] `mound` P3
+- [ ] `oil-barrel` P3
+- [ ] `omega` P3
+- [ ] `spaghetti` P3
 - [x] `spaghetti-monster-flying` P3  _(also: pastafarianism)_
 
-## Security (30/30)
+## Security (30/95)
 
+- [ ] `ai-lock` P1
+- [ ] `anonymous` P1
+- [ ] `authorized` P1
+- [ ] `biometric-access` P1
+- [ ] `biometric-device` P1
+- [ ] `device-access` P1
+- [ ] `encrypt` P1
+- [ ] `fencing-mask` P1
 - [x] `fingerprint` P1
+- [ ] `fingerprint-check` P1  _(also: finger-print-check)_
+- [ ] `fingerprint-minus` P1  _(also: finger-print-minus, finger-print-remove)_
+- [ ] `fingerprint-pattern` P1
+- [ ] `fingerprint-plus` P1  _(also: finger-print-add)_
+- [ ] `fingerprint-scan` P1  _(also: finger-print-scan)_
+- [ ] `fingerprint-slash` P1  _(also: fingerprint-off)_
+- [ ] `firewall` P1
+- [ ] `forgot-password` P1
+- [ ] `hold-lock` P1  _(also: hold-locked)_
+- [ ] `incognito` P1
 - [x] `key` P1
+- [ ] `key-slash` P1  _(also: key-off)_
+- [ ] `knight-shield` P1
+- [ ] `license` P1
+- [ ] `license-draft` P1
+- [ ] `license-maintenance` P1
+- [ ] `license-no` P1
 - [x] `lock` P1
+- [ ] `lock-check` P1
+- [ ] `lock-computer` P1
+- [ ] `lock-key` P1
 - [x] `lock-keyhole` P1
+- [ ] `lock-minus` P1  _(also: lock-remove)_
 - [x] `lock-open` P1
+- [ ] `lock-password` P1
+- [ ] `lock-plus` P1  _(also: lock-add)_
+- [ ] `lock-sync` P1
 - [x] `mask` P1
+- [ ] `mask-heart` P1  _(also: mask-love)_
 - [x] `mask-ventilator` P1
 - [x] `otp-code` P1
 - [x] `passkey` P1
+- [ ] `password` P1
+- [ ] `password-validation` P1
+- [ ] `protection-mask` P1
+- [ ] `reset-password` P1
+- [ ] `secured-network` P1
+- [ ] `security` P1
+- [ ] `security-block` P1
+- [ ] `security-lock` P1
+- [ ] `security-password` P1
+- [ ] `security-validation` P1
 - [x] `shield` P1  _(also: shield-blank)_
 - [x] `shield-alert` P1
+- [ ] `shield-ban` P1
+- [ ] `shield-blockchain` P1
 - [x] `shield-cat` P1
 - [x] `shield-check` P1
+- [ ] `shield-checkered` P1
+- [ ] `shield-chevron` P1
 - [x] `shield-dog` P1
+- [ ] `shield-ellipsis` P1
+- [ ] `shield-energy` P1
+- [ ] `shield-gear` P1  _(also: shield-cog)_
+- [ ] `shield-half` P1
 - [x] `shield-halved` P1  _(also: shield-alt)_
 - [x] `shield-heart` P1
+- [ ] `shield-key` P1
+- [ ] `shield-lock` P1  _(also: shield-locked)_
+- [ ] `shield-minus` P1
 - [x] `shield-plus` P1
 - [x] `shield-question` P1
 - [x] `shield-slash` P1
+- [ ] `shield-star` P1
 - [x] `shield-sword` P1
 - [x] `shield-virus` P1
 - [x] `shield-xmark` P1
+- [ ] `touch-lock` P1  _(also: touch-locked)_
 - [x] `two-factor` P1
 - [x] `unlock` P1
 - [x] `unlock-keyhole` P1  _(also: unlock-alt)_
 - [x] `user-secret` P1
+- [ ] `validation` P1
+- [ ] `validation-approval` P1
+- [ ] `venetian-mask` P1
+- [ ] `brick-wall-shield` P2
+- [ ] `key-generator-fob` P2
+- [ ] `license-third-party` P2
 - [x] `lock-open-keyhole` P2
+- [ ] `security-key-usb` P2
+- [ ] `shield-gear-corner` P2  _(also: shield-cog-corner)_
+- [ ] `super-intelligence-shield` P2
+- [ ] `two-factor-access` P2
 - [x] `face-id` P3
 - [x] `mask-face` P3
 - [x] `scan-face` P3
 
-## Sports & Games (50/50)
+## Sports & Games (50/109)
 
+- [ ] `aircraft-game` P3
 - [x] `award` P3
+- [ ] `badminton` P3
+- [ ] `badminton-shuttle` P3
 - [x] `baseball-ball` P3  _(also: baseball)_
 - [x] `baseball-bat-ball` P3
+- [ ] `baseball-helmet` P3
 - [x] `basketball-ball` P3  _(also: basketball)_
+- [ ] `basketball-hoop` P3
+- [ ] `block-game` P3
 - [x] `bowling-ball` P3
+- [ ] `bowling-pins` P3
+- [ ] `boxer` P3
+- [ ] `boxing-bag` P3
 - [x] `boxing-glove` P3
 - [x] `bullseye` P3
+- [ ] `cards` P3
+- [ ] `champion` P3
 - [x] `chess` P3
 - [x] `chess-bishop` P3
 - [x] `chess-board` P3
@@ -1402,6 +3919,9 @@
 - [x] `chess-pawn` P3
 - [x] `chess-queen` P3
 - [x] `chess-rook` P3
+- [ ] `cricket` P3
+- [ ] `cricket-helmet` P3
+- [ ] `curling` P3
 - [x] `dart` P3
 - [x] `dice` P3
 - [x] `dice-d20` P3
@@ -1412,13 +3932,35 @@
 - [x] `dice-six` P3
 - [x] `dice-three` P3
 - [x] `dice-two` P3
+- [ ] `domino` P3
 - [x] `dumbbell` P3
+- [ ] `equipment-bench-press` P3
+- [ ] `equipment-chest-press` P3
+- [ ] `equipment-gym` P3
+- [ ] `equipment-weightlifting` P3
+- [ ] `fencing` P3
 - [x] `football-ball` P3  _(also: football)_
+- [ ] `football-pitch` P3
+- [ ] `frisbee` P3
 - [x] `futbol-ball` P3  _(also: futbol, soccer-ball)_
+- [ ] `game` P3
 - [x] `ghost` P3
 - [x] `golf-ball-tee` P3  _(also: golf-ball)_
+- [ ] `golf-bat` P3
+- [ ] `golf-cart` P3
+- [ ] `golf-hole` P3
+- [ ] `gymnastic` P3
+- [ ] `gymnastic-rings` P3
 - [x] `hockey-puck` P3
+- [ ] `ice-hockey` P3
+- [ ] `joker` P3
+- [ ] `kayak` P3
+- [ ] `maze` P3
 - [x] `medal` P3
+- [ ] `medal-first-place` P3
+- [ ] `medal-second-place` P3
+- [ ] `medal-third-place` P3
+- [ ] `paragliding` P3
 - [x] `person-biking` P3  _(also: biking)_
 - [x] `person-running` P3  _(also: running)_
 - [x] `person-skiing` P3  _(also: skiing)_
@@ -1426,25 +3968,52 @@
 - [x] `person-snowboarding` P3  _(also: snowboarding)_
 - [x] `person-swimming` P3  _(also: swimmer)_
 - [x] `playing-cards` P3
+- [ ] `podium` P3
+- [ ] `punch` P3
+- [ ] `punching-ball` P3
 - [x] `racket` P3
+- [ ] `roller-coaster` P3
+- [ ] `roller-skate` P3
+- [ ] `running-shoes` P3
 - [x] `skateboard` P3
 - [x] `ski` P3
+- [ ] `skipping-rope` P3
 - [x] `surfboard` P3
+- [ ] `swimming-cap` P3
 - [x] `sword` P3
+- [ ] `table-tennis-bat` P3
 - [x] `table-tennis-paddle-ball` P3  _(also: ping-pong-paddle-ball, table-tennis)_
 - [x] `target-arrow` P3
+- [ ] `target-dollar` P3
 - [x] `tennis-ball` P3
+- [ ] `tennis-racket` P3
+- [ ] `trampoline` P3
+- [ ] `treadmill` P3
 - [x] `trophy` P3
 - [x] `volleyball-ball` P3  _(also: volleyball)_
 - [x] `whistle` P3
+- [ ] `workout-battle-ropes` P3
+- [ ] `workout-gymnastics` P3
+- [ ] `workout-kicking` P3
+- [ ] `workout-run` P3
+- [ ] `workout-sport` P3
+- [ ] `workout-squats` P3
+- [ ] `workout-stretching` P3
+- [ ] `yoga` P3
+- [ ] `yoga-ball` P3
+- [ ] `yoga-mat` P3
 
-## Symbols (59/59)
+## Symbols (59/78)
 
+- [ ] `adzan` P3
+- [ ] `allah` P3
+- [ ] `alms` P3
 - [x] `ankh` P3
 - [x] `aquarius` P3
 - [x] `aries` P3
 - [x] `asterisk` P3
 - [x] `at` P3
+- [ ] `bedug` P3
 - [x] `biohazard` P3
 - [x] `cancer` P3
 - [x] `capricorn` P3
@@ -1452,15 +4021,19 @@
 - [x] `cross` P3
 - [x] `dharmachakra` P3
 - [x] `divide` P3
+- [ ] `dua` P3
+- [ ] `eid-mubarak` P3
 - [x] `equals` P3
 - [x] `gemini` P3
 - [x] `genderless` P3
 - [x] `greater-than` P3
+- [ ] `haji` P3
 - [x] `hamsa` P3
 - [x] `hanukiah` P3
 - [x] `hashtag` P3
 - [x] `haykal` P3  _(also: bahai)_
 - [x] `infinity` P3
+- [ ] `ketupat` P3
 - [x] `khanda` P3
 - [x] `leo` P3
 - [x] `less-than` P3
@@ -1474,6 +4047,8 @@
 - [x] `mars-stroke-up` P3  _(also: mars-stroke-v)_
 - [x] `menorah` P3
 - [x] `mercury` P3
+- [ ] `muhammad` P3
+- [ ] `muslim` P3
 - [x] `neuter` P3
 - [x] `non-binary` P3
 - [x] `not-equal` P3
@@ -1484,13 +4059,20 @@
 - [x] `pisces` P3
 - [x] `plus-minus` P3
 - [x] `radiation` P3
+- [ ] `ramadhan` P3
+- [ ] `ramadhan-month` P3
 - [x] `registered` P3
+- [ ] `ruku` P3
 - [x] `sagittarius` P3
+- [ ] `salah` P3
+- [ ] `salah-time` P3
 - [x] `scorpio` P3
 - [x] `section` P3
 - [x] `square-root-variable` P3  _(also: square-root-alt)_
 - [x] `star-and-crescent` P3
 - [x] `star-of-david` P3
+- [ ] `sujood` P3
+- [ ] `tasbih` P3
 - [x] `taurus` P3
 - [x] `trademark` P3
 - [x] `transgender` P3  _(also: transgender-alt)_
@@ -1498,19 +4080,52 @@
 - [x] `venus-double` P3
 - [x] `venus-mars` P3
 - [x] `virgo` P3
+- [ ] `wudu` P3
 - [x] `yin-yang` P3
+- [ ] `zakat` P3
 
-## Text & Editing (61/61)
+## Text & Editing (61/227)
 
+- [ ] `ai-eraser` P1
+- [ ] `align-bottom` P1
 - [x] `align-center` P1
 - [x] `align-justify` P1
 - [x] `align-left` P1
 - [x] `align-right` P1
+- [ ] `align-selection` P1
+- [ ] `align-top` P1
+- [ ] `alphabet-arabic` P1
+- [ ] `alphabet-bangla` P1
+- [ ] `alphabet-chinese` P1
+- [ ] `alphabet-greek` P1
+- [ ] `alphabet-hebrew` P1
+- [ ] `alphabet-hindi` P1
+- [ ] `alphabet-japanese` P1
+- [ ] `alphabet-korean` P1
+- [ ] `alphabet-thai` P1
 - [x] `baseline` P1
 - [x] `bold` P1
+- [ ] `captions` P1
+- [ ] `case-lower` P1
 - [x] `case-sensitive` P1
+- [ ] `case-upper` P1
+- [ ] `closed-caption` P1
 - [x] `code-block` P1
+- [ ] `content-writing` P1
+- [ ] `cursor-disabled` P1
+- [ ] `cursor-edit` P1
+- [ ] `cursor-hold` P1
+- [ ] `cursor-info` P1
+- [ ] `cursor-loading` P1
+- [ ] `cursor-move` P1
+- [ ] `cursor-pointer` P1
+- [ ] `cursor-progress` P1
+- [ ] `dining-table` P1
+- [ ] `dressing-table` P1
+- [ ] `edit-table` P1
 - [x] `eraser` P1
+- [ ] `eraser-auto` P1
+- [ ] `eraser-plus` P1  _(also: eraser-add)_
 - [x] `find-replace` P1
 - [x] `font` P1
 - [x] `heading` P1  _(also: header)_
@@ -1521,138 +4136,388 @@
 - [x] `highlighter` P1
 - [x] `i-cursor` P1
 - [x] `indent` P1
+- [ ] `input-text` P1
 - [x] `italic` P1
 - [x] `language` P1
+- [ ] `language-skill` P1
+- [ ] `language-slash` P1  _(also: language-off, sign-language-off, sign-language-slash)_
 - [x] `letter-spacing` P1
+- [ ] `ligature` P1
 - [x] `line-height` P1
 - [x] `list` P1  _(also: list-squares)_
 - [x] `list-check` P1  _(also: tasks)_
+- [ ] `list-collapse` P1
+- [ ] `list-end` P1
+- [ ] `list-filter` P1
+- [ ] `list-gear` P1  _(also: list-setting)_
+- [ ] `list-minus` P1
+- [ ] `list-music` P1
 - [x] `list-ol` P1  _(also: list-1-2, list-numeric)_
+- [ ] `list-ordered` P1
+- [ ] `list-plus` P1  _(also: add-to-list)_
+- [ ] `list-restart` P1
+- [ ] `list-start` P1
+- [ ] `list-todo` P1
 - [x] `list-tree` P1
 - [x] `list-ul` P1  _(also: list-dots)_
+- [ ] `list-video` P1
+- [ ] `list-view` P1
+- [ ] `list-xmark` P1  _(also: list-x)_
 - [x] `marker` P1
+- [ ] `notepad-text` P1
+- [ ] `open-caption` P1
 - [x] `outdent` P1  _(also: dedent)_
 - [x] `paragraph` P1
+- [ ] `paragraph-spacing` P1
+- [ ] `pc-case` P1
 - [x] `pen` P1
 - [x] `pen-clip` P1  _(also: pen-alt)_
 - [x] `pen-fancy` P1
 - [x] `pen-line` P1
+- [ ] `pen-slash` P1  _(also: pen-off)_
 - [x] `pencil` P1  _(also: pencil-alt)_
+- [ ] `pencil-edit` P1
 - [x] `pencil-ruler` P1  _(also: pen-ruler)_
+- [ ] `pencil-slash` P1  _(also: pencil-off)_
+- [ ] `picnic-table` P1
+- [ ] `pilcrow` P1
+- [ ] `pool-table` P1
+- [ ] `quill-write` P1
 - [x] `quote-left` P1  _(also: quote-left-alt)_
 - [x] `quote-right` P1  _(also: quote-right-alt)_
+- [ ] `reduce-paragraph` P1
 - [x] `regex` P1
+- [ ] `restaurant-table` P1
+- [ ] `scroll-text` P1
 - [x] `signature` P1
 - [x] `spell-check` P1
 - [x] `square-pen` P1  _(also: pen-square, pencil-square)_
 - [x] `strikethrough` P1
 - [x] `subscript` P1
+- [ ] `subtitle` P1
 - [x] `superscript` P1
 - [x] `table` P1
 - [x] `table-columns` P1  _(also: columns)_
+- [ ] `table-lamp` P1
+- [ ] `table-properties` P1
+- [ ] `table-round` P1
+- [ ] `table-row` P1  _(also: table-rows)_
+- [ ] `text-clear` P1
 - [x] `text-color` P1
+- [ ] `text-creation` P1
+- [ ] `text-decrease` P1
+- [ ] `text-footnote` P1
 - [x] `text-height` P1
+- [ ] `text-increase` P1
+- [ ] `text-initial` P1
+- [ ] `text-kerning` P1
 - [x] `text-replace` P1
 - [x] `text-select` P1
+- [ ] `text-selection` P1
 - [x] `text-size` P1
 - [x] `text-slash` P1  _(also: remove-format)_
+- [ ] `text-smallcaps` P1
+- [ ] `text-tracking` P1
 - [x] `text-width` P1
+- [ ] `tool-case` P1
+- [ ] `translate` P1
+- [ ] `translation` P1
+- [ ] `type` P1
+- [ ] `type-cursor` P1
+- [ ] `type-outline` P1
 - [x] `underline` P1
 - [x] `whole-word` P1
 - [x] `wrap-text` P1
+- [ ] `ai-background-eraser` P2
+- [ ] `align-box-bottom-center` P2
+- [ ] `align-box-bottom-left` P2
+- [ ] `align-box-bottom-right` P2
+- [ ] `align-box-middle-center` P2
+- [ ] `align-box-middle-left` P2
+- [ ] `align-box-middle-right` P2
+- [ ] `align-box-top-center` P2
+- [ ] `align-box-top-left` P2
+- [ ] `align-box-top-right` P2
+- [ ] `align-end-horizontal` P2
+- [ ] `align-end-vertical` P2
+- [ ] `align-horizontal-center` P2
+- [ ] `align-horizontal-distribute-center` P2
+- [ ] `align-horizontal-distribute-end` P2
+- [ ] `align-horizontal-distribute-start` P2
+- [ ] `align-horizontal-justify-center` P2
+- [ ] `align-horizontal-justify-end` P2
+- [ ] `align-horizontal-justify-start` P2
+- [ ] `align-horizontal-space-around` P2
+- [ ] `align-horizontal-space-between` P2
+- [ ] `align-key-object` P2
+- [ ] `align-start-horizontal` P2
+- [ ] `align-start-vertical` P2
+- [ ] `align-vertical-center` P2
+- [ ] `align-vertical-distribute-center` P2
+- [ ] `align-vertical-distribute-end` P2
+- [ ] `align-vertical-distribute-start` P2
+- [ ] `align-vertical-justify-center` P2
+- [ ] `align-vertical-justify-end` P2
+- [ ] `align-vertical-justify-start` P2
+- [ ] `align-vertical-space-around` P2
+- [ ] `align-vertical-space-between` P2
+- [ ] `analysis-text-link` P2
+- [ ] `closed-caption-alt` P2
+- [ ] `cursor-circle-selection` P2
+- [ ] `cursor-in-window` P2
+- [ ] `cursor-magic-selection` P2
+- [ ] `cursor-minus-selection` P2  _(also: cursor-remove-selection)_
+- [ ] `cursor-plus-selection` P2  _(also: cursor-add-selection)_
+- [ ] `cursor-rectangle-selection` P2
+- [ ] `input-cursor-text` P2
+- [ ] `input-long-text` P2
+- [ ] `input-short-text` P2
+- [ ] `keyframe-align-center` P2
+- [ ] `keyframe-align-horizontal` P2
+- [ ] `keyframe-align-vertical` P2
+- [ ] `list-chevrons-down-up` P2
+- [ ] `list-filter-plus` P2
+- [ ] `list-indent-decrease` P2
+- [ ] `list-indent-increase` P2
+- [ ] `list-ordered-az` P2
+- [ ] `notepad-text-dashed` P2
+- [ ] `paragraph-bullets-point` P2
+- [ ] `pen-connect-bluetooth` P2
+- [ ] `pen-connect-usb` P2
+- [ ] `pen-connect-wifi` P2
 - [x] `pen-to-square` P2  _(also: edit)_
 - [x] `single-quote-left` P2
 - [x] `single-quote-right` P2
+- [ ] `speech-to-text` P2  _(also: speach-to-text)_
+- [ ] `table-columns-split` P2
+- [ ] `table-of-contents` P2
+- [ ] `table-rows-split` P2
+- [ ] `text-align-end` P2
+- [ ] `text-align-justify-center` P2
+- [ ] `text-align-justify-left` P2
+- [ ] `text-align-justify-right` P2
+- [ ] `text-align-start` P2
+- [ ] `text-all-caps` P2
+- [ ] `text-centerline-center-top` P2
+- [ ] `text-centerline-left` P2
+- [ ] `text-centerline-middle` P2
+- [ ] `text-centerline-right` P2
+- [ ] `text-firstline-left` P2
+- [ ] `text-firstline-right` P2
+- [ ] `text-indent-less` P2
+- [ ] `text-indent-more` P2
+- [ ] `text-italic-slash` P2
+- [ ] `text-number-sign` P2
+- [ ] `text-to-image` P2
+- [ ] `text-to-speech` P2  _(also: text-to-speach)_
+- [ ] `text-variable-front` P2
+- [ ] `text-vertical-alignment` P2
+- [ ] `voice-to-text` P2
 
-## Time & Calendar (27/27)
+## Time & Calendar (27/65)
 
 - [x] `alarm-check` P1
 - [x] `alarm-clock` P1
 - [x] `alarm-plus` P1
+- [ ] `alarm-slash` P1  _(also: alarm-off)_
+- [ ] `alarm-smoke` P1
 - [x] `calendar` P1
+- [ ] `calendar-analysis` P1
+- [ ] `calendar-block` P1
 - [x] `calendar-check` P1
 - [x] `calendar-clock` P1
+- [ ] `calendar-date` P1
 - [x] `calendar-day` P1
 - [x] `calendar-days` P1  _(also: calendar-alt)_
 - [x] `calendar-dot` P1
+- [ ] `calendar-download` P1
+- [ ] `calendar-fold` P1
+- [ ] `calendar-gear` P1  _(also: calendar-cog, calendar-setting)_
 - [x] `calendar-heart` P1
+- [ ] `calendar-lock` P1
 - [x] `calendar-minus` P1
+- [ ] `calendar-month` P1
+- [ ] `calendar-mortarboard` P1
 - [x] `calendar-plus` P1
 - [x] `calendar-range` P1
 - [x] `calendar-search` P1
+- [ ] `calendar-slash` P1  _(also: calendar-off)_
 - [x] `calendar-star` P1
+- [ ] `calendar-sync` P1
+- [ ] `calendar-upload` P1
+- [ ] `calendar-user` P1
 - [x] `calendar-week` P1
 - [x] `calendar-xmark` P1  _(also: calendar-times)_
 - [x] `clock` P1  _(also: clock-four)_
 - [x] `clock-alert` P1
 - [x] `clock-check` P1
+- [ ] `clock-fading` P1
+- [ ] `clock-gear` P1  _(also: time-setting)_
+- [ ] `clock-hour` P1
 - [x] `clock-plus` P1
+- [ ] `digital-clock` P1
+- [ ] `hanging-clock` P1
+- [ ] `history-slash` P1  _(also: history-off)_
 - [x] `hourglass` P1  _(also: hourglass-empty)_
 - [x] `hourglass-end` P1  _(also: hourglass-3)_
 - [x] `hourglass-half` P1  _(also: hourglass-2)_
+- [ ] `hourglass-high` P1  _(also: hourglass-simple-high)_
+- [ ] `hourglass-low` P1  _(also: hourglass-simple-low)_
+- [ ] `hourglass-slash` P1  _(also: hourglass-off)_
 - [x] `hourglass-start` P1  _(also: hourglass-1)_
 - [x] `stopwatch` P1
+- [ ] `transaction-history` P1
+- [ ] `vintage-clock` P1
+- [ ] `work-history` P1
+- [ ] `alarm-clock-check` P2
+- [ ] `alarm-clock-minus` P2
+- [ ] `alarm-clock-plus` P2
+- [ ] `alarm-clock-slash` P2  _(also: alarm-clock-off)_
+- [ ] `calendar-arrow-down` P2
+- [ ] `calendar-arrow-up` P2
+- [ ] `calendar-check-in` P2
+- [ ] `calendar-check-out` P2
+- [ ] `clock-arrow-down` P2
+- [ ] `clock-arrow-up` P2
 - [x] `clock-rotate-left` P2  _(also: history)_
+- [ ] `twenty-four-hours-clock` P2
 
-## Tools & Construction (31/31)
+## Tools & Construction (31/50)
 
+- [ ] `anvil` P2
+- [ ] `axe` P2
+- [ ] `bottom-dashed-scissors` P2
 - [x] `boxes-stacked` P2  _(also: boxes, boxes-alt)_
+- [ ] `brick-wall` P2
 - [x] `bucket` P2
+- [ ] `cleaning-bucket` P2
 - [x] `construction` P2
 - [x] `cubes-stacked` P2
+- [ ] `drill` P2
+- [ ] `ds-3-tool` P2
 - [x] `dumpster` P2
 - [x] `dumpster-fire` P2
+- [ ] `fence` P2
+- [ ] `gas-pipe` P2
 - [x] `gavel` P2  _(also: legal)_
 - [x] `hammer` P2
+- [ ] `ladder` P2  _(also: ladder-simple)_
+- [ ] `legal-hammer` P2
 - [x] `magnet` P2
 - [x] `pallet` P2
+- [ ] `pickaxe` P2
+- [ ] `pulley` P2
+- [ ] `repair` P2
 - [x] `scale-balanced` P2  _(also: balance-scale)_
 - [x] `scale-unbalanced` P2  _(also: balance-scale-left)_
 - [x] `scale-unbalanced-flip` P2  _(also: balance-scale-right)_
 - [x] `scissors` P2  _(also: cut)_
+- [ ] `scissors-line-dashed` P2
 - [x] `screwdriver` P2
 - [x] `screwdriver-wrench` P2  _(also: tools)_
 - [x] `sheet-plastic` P2
+- [ ] `shovel` P2
 - [x] `snowplow` P2
 - [x] `stapler` P2
 - [x] `tape` P2
+- [ ] `tape-measure` P2
 - [x] `tarp` P2
 - [x] `tarp-droplet` P2
 - [x] `toolbox` P2
+- [ ] `toy-brick` P2
 - [x] `tractor` P2
 - [x] `trowel` P2
 - [x] `trowel-bricks` P2
+- [ ] `waves-ladder` P2
 - [x] `weight-hanging` P2
 - [x] `wrench` P2
 - [x] `bore-hole` P3
 - [x] `oil-can` P3
 - [x] `oil-well` P3
 
-## Users & People (158/158)
+## Users & People (158/252)
 
+- [ ] `ai-user` P1
+- [ ] `alien` P1
+- [ ] `angel` P1
 - [x] `baby` P1
+- [ ] `baby-bed` P1
+- [ ] `baby-bottle` P1
 - [x] `baby-carriage` P1  _(also: carriage-baby)_
+- [ ] `body-armor` P1
+- [ ] `body-weight` P1
 - [x] `circle-user` P1  _(also: user-circle)_
+- [ ] `customer-service` P1
+- [ ] `customer-support` P1
+- [ ] `elder` P1
+- [ ] `finger-access` P1
+- [ ] `four-finger` P1
+- [ ] `graduate-female` P1
+- [ ] `graduate-male` P1
+- [ ] `hold` P1
 - [x] `id-card` P1  _(also: drivers-license)_
+- [ ] `infant` P1
+- [ ] `judge` P1
+- [ ] `kid` P1
+- [ ] `man` P1
+- [ ] `man-woman` P1
+- [ ] `manager` P1
+- [ ] `mentor` P1
+- [ ] `mentoring` P1
+- [ ] `ok-finger` P1
+- [ ] `patient` P1
+- [ ] `police-cap` P1
+- [ ] `police-station` P1
+- [ ] `prisoner` P1
+- [ ] `rolling-pin` P1
+- [ ] `sad-dizzy` P1
+- [ ] `sheriff` P1
+- [ ] `smile-dizzy` P1
+- [ ] `smile-plus` P1
+- [ ] `student` P1
+- [ ] `student-card` P1
+- [ ] `students` P1
+- [ ] `swipe` P1
+- [ ] `tap` P1
+- [ ] `teaching` P1
+- [ ] `team-plus` P1  _(also: add-team)_
+- [ ] `team-work` P1
+- [ ] `technician` P1
+- [ ] `three-finger` P1
+- [ ] `touch` P1
+- [ ] `touch-interaction` P1
+- [ ] `two-finger` P1
 - [x] `user` P1  _(also: user-alt, user-large)_
+- [ ] `user-account` P1
+- [ ] `user-ai` P1
 - [x] `user-astronaut` P1
+- [ ] `user-block` P1
 - [x] `user-check` P1
 - [x] `user-clock` P1
+- [ ] `user-dollar` P1
 - [x] `user-gear` P1  _(also: user-cog)_
 - [x] `user-group` P1  _(also: user-friends)_
 - [x] `user-heart` P1
 - [x] `user-injured` P1
 - [x] `user-key` P1
+- [ ] `user-list` P1
 - [x] `user-lock` P1
 - [x] `user-minus` P1
 - [x] `user-ninja` P1
 - [x] `user-pen` P1  _(also: user-edit)_
 - [x] `user-plus` P1
+- [ ] `user-question` P1
+- [ ] `user-roadside` P1
 - [x] `user-search` P1
+- [ ] `user-sharing` P1
 - [x] `user-shield` P1
 - [x] `user-star` P1
+- [ ] `user-status` P1
+- [ ] `user-story` P1
+- [ ] `user-switch` P1
 - [x] `user-tag` P1
 - [x] `user-tie` P1
+- [ ] `user-warning` P1
 - [x] `user-xmark` P1  _(also: user-times)_
 - [x] `users` P1
 - [x] `users-gear` P1  _(also: users-cog)_
@@ -1662,12 +4527,32 @@
 - [x] `users-rectangle` P1
 - [x] `users-slash` P1
 - [x] `users-viewfinder` P1
+- [ ] `victory-finger` P1
+- [ ] `waiter` P1
+- [ ] `waiters` P1
+- [ ] `woman` P1
+- [ ] `baby-boy-dress` P2
+- [ ] `baby-girl-dress` P2
+- [ ] `back-muscle-body` P2
+- [ ] `body-part-leg` P2
+- [ ] `body-part-muscle` P2
+- [ ] `body-part-six-pack` P2
+- [ ] `do-not-touch` P2
 - [x] `id-card-clip` P2  _(also: id-card-alt)_
+- [ ] `id-card-lanyard` P2
+- [ ] `user-arrow-left-right` P2
 - [x] `user-circle-check` P2
 - [x] `user-circle-minus` P2
 - [x] `user-circle-plus` P2
 - [x] `user-circle-xmark` P2
+- [ ] `user-female-minus` P2  _(also: remove-female)_
+- [ ] `user-female-plus` P2  _(also: add-female)_
+- [ ] `user-full-view` P2
+- [ ] `user-id-verification` P2
 - [x] `user-large-slash` P2  _(also: user-alt-slash, user-slash)_
+- [ ] `user-lock-open` P2  _(also: user-unlock)_
+- [ ] `user-male-minus` P2  _(also: remove-male)_
+- [ ] `user-male-plus` P2  _(also: add-male)_
 - [x] `users-between-lines` P2
 - [x] `child` P3
 - [x] `child-combatant` P3  _(also: child-rifle)_
@@ -1702,6 +4587,7 @@
 - [x] `face-laugh-wink` P3  _(also: laugh-wink)_
 - [x] `face-meh` P3  _(also: meh)_
 - [x] `face-meh-blank` P3  _(also: meh-blank)_
+- [ ] `face-mimic` P3
 - [x] `face-rolling-eyes` P3  _(also: meh-rolling-eyes)_
 - [x] `face-sad-cry` P3  _(also: sad-cry)_
 - [x] `face-sad-tear` P3  _(also: sad-tear)_
@@ -1712,8 +4598,13 @@
 - [x] `face-tired` P3  _(also: tired)_
 - [x] `hand` P3  _(also: hand-paper)_
 - [x] `hand-back-fist` P3  _(also: hand-rock)_
+- [ ] `hand-bag` P3
+- [ ] `hand-beater` P3
+- [ ] `hand-coins` P3
 - [x] `hand-dots` P3  _(also: allergies)_
 - [x] `hand-fist` P3  _(also: fist-raised)_
+- [ ] `hand-grab` P3
+- [ ] `hand-grip` P3
 - [x] `hand-holding` P3
 - [x] `hand-holding-dollar` P3  _(also: hand-holding-usd)_
 - [x] `hand-holding-droplet` P3  _(also: hand-holding-water)_
@@ -1721,12 +4612,19 @@
 - [x] `hand-holding-heart` P3
 - [x] `hand-holding-medical` P3
 - [x] `hand-lizard` P3
+- [ ] `hand-metal` P3
 - [x] `hand-middle-finger` P3
 - [x] `hand-peace` P3
+- [ ] `hand-platter` P3
 - [x] `hand-point-down` P3
 - [x] `hand-point-left` P3
 - [x] `hand-point-right` P3
 - [x] `hand-point-up` P3
+- [ ] `hand-pointing-down` P3
+- [ ] `hand-pointing-left` P3
+- [ ] `hand-pointing-right` P3
+- [ ] `hand-prayer` P3
+- [ ] `hand-sanitizer` P3
 - [x] `hand-scissors` P3
 - [x] `hand-sparkles` P3
 - [x] `hand-spock` P3
@@ -1750,6 +4648,7 @@
 - [x] `people-robbery` P3
 - [x] `people-roof` P3
 - [x] `person` P3  _(also: male)_
+- [ ] `person-arms-spread` P3  _(also: circle-person-arms-spread)_
 - [x] `person-arrow-down-to-line` P3
 - [x] `person-arrow-up-from-line` P3
 - [x] `person-booth` P3
@@ -1780,6 +4679,7 @@
 - [x] `person-rays` P3
 - [x] `person-rifle` P3
 - [x] `person-skating` P3  _(also: skating)_
+- [ ] `person-standing` P3
 - [x] `person-through-window` P3
 - [x] `person-walking` P3  _(also: walking)_
 - [x] `person-walking-arrow-loop-left` P3
@@ -1788,54 +4688,144 @@
 - [x] `person-walking-luggage` P3
 - [x] `person-walking-with-cane` P3  _(also: blind)_
 - [x] `square-person-confined` P3
+- [ ] `waving-hand` P3
 
-## Weather & Nature (81/81)
+## Weather & Nature (81/194)
 
+- [ ] `ai-cloud` P2
+- [ ] `asteroid` P2
+- [ ] `batteries-energy` P2
+- [ ] `bio-energy` P2
+- [ ] `biomass-energy` P2
 - [x] `bolt` P2  _(also: zap)_
 - [x] `bolt-lightning` P2
+- [ ] `bolt-slash` P2  _(also: bolt-off, lightning-slash)_
+- [ ] `brick-wall-fire` P2
+- [ ] `cactus` P2
 - [x] `cloud` P2
+- [ ] `cloud-alert` P2
+- [ ] `cloud-angled-rain` P2
+- [ ] `cloud-angled-rain-zap` P2
+- [ ] `cloud-angled-zap` P2
 - [x] `cloud-arrow-down` P2  _(also: cloud-download, cloud-download-alt)_
 - [x] `cloud-arrow-up` P2  _(also: cloud-upload, cloud-upload-alt)_
+- [ ] `cloud-backup` P2
 - [x] `cloud-bolt` P2  _(also: thunderstorm)_
 - [x] `cloud-check` P2
 - [x] `cloud-cog` P2
 - [x] `cloud-drizzle` P2
+- [ ] `cloud-fast-wind` P2
 - [x] `cloud-fog` P2
 - [x] `cloud-hail` P2
+- [ ] `cloud-hailstone` P2
+- [ ] `cloud-lightning` P2
+- [ ] `cloud-little-rain` P2
+- [ ] `cloud-little-snow` P2
+- [ ] `cloud-loading` P2
 - [x] `cloud-lock` P2
 - [x] `cloud-meatball` P2
+- [ ] `cloud-mid-rain` P2
+- [ ] `cloud-mid-snow` P2
 - [x] `cloud-moon` P2
+- [ ] `cloud-moon-angled-rain` P2  _(also: moon-cloud-angled-rain)_
+- [ ] `cloud-moon-angled-zap` P2  _(also: moon-cloud-angled-zap)_
+- [ ] `cloud-moon-fast-wind` P2  _(also: moon-cloud-fast-wind)_
+- [ ] `cloud-moon-hailstone` P2  _(also: moon-cloud-hailstone)_
+- [ ] `cloud-moon-little-rain` P2  _(also: moon-cloud-little-rain)_
+- [ ] `cloud-moon-little-snow` P2  _(also: moon-cloud-little-snow)_
+- [ ] `cloud-moon-mid-rain` P2  _(also: moon-cloud-mid-rain)_
+- [ ] `cloud-moon-mid-snow` P2  _(also: moon-cloud-mid-snow)_
 - [x] `cloud-moon-rain` P2
+- [ ] `cloud-moon-slow-wind` P2  _(also: moon-cloud-slow-wind)_
+- [ ] `cloud-moon-snow` P2  _(also: moon-cloud-snow)_
 - [x] `cloud-rain` P2
+- [ ] `cloud-rain-wind` P2
+- [ ] `cloud-saving-check` P2  _(also: cloud-saving-done)_
+- [ ] `cloud-server` P2
 - [x] `cloud-slash` P2
+- [ ] `cloud-slow-wind` P2
 - [x] `cloud-snow` P2
 - [x] `cloud-sun` P2
+- [ ] `cloud-sun-angled-rain` P2  _(also: sun-cloud-angled-rain)_
+- [ ] `cloud-sun-angled-rain-zap` P2  _(also: sun-cloud-angled-rain-zap)_
+- [ ] `cloud-sun-angled-zap` P2  _(also: sun-cloud-angled-zap)_
+- [ ] `cloud-sun-fast-wind` P2  _(also: sun-cloud-fast-wind)_
+- [ ] `cloud-sun-hailstone` P2  _(also: sun-cloud-hailstone)_
+- [ ] `cloud-sun-little-rain` P2  _(also: sun-cloud-little-rain)_
+- [ ] `cloud-sun-little-snow` P2  _(also: sun-cloud-little-snow)_
+- [ ] `cloud-sun-mid-rain` P2  _(also: sun-cloud-mid-rain)_
+- [ ] `cloud-sun-mid-snow` P2  _(also: sun-cloud-mid-snow)_
 - [x] `cloud-sun-rain` P2
+- [ ] `cloud-sun-slow-wind` P2  _(also: sun-cloud-slow-wind)_
+- [ ] `cloud-sun-snow` P2  _(also: sun-cloud-snow)_
 - [x] `cloud-sync` P2
+- [ ] `cloud-xmark` P2  _(also: cloud-cancel, cloud-x)_
 - [x] `clover` P2
+- [ ] `comet` P2
+- [ ] `constellation` P2
+- [ ] `desert` P2
 - [x] `droplet` P2  _(also: tint)_
+- [ ] `droplet-half` P2  _(also: drop-half, droplet-half-2)_
 - [x] `droplet-slash` P2  _(also: tint-slash)_
 - [x] `eclipse` P2
+- [ ] `eco-energy` P2
+- [ ] `eco-lab` P2
+- [ ] `energy` P2
+- [ ] `energy-ellipse` P2
+- [ ] `falling-star` P2
+- [ ] `fast-wind` P2
 - [x] `fire` P2
 - [x] `fire-burner` P2
 - [x] `fire-extinguisher` P2
 - [x] `fire-flame-curved` P2  _(also: fire-alt)_
 - [x] `fire-flame-simple` P2  _(also: burn)_
+- [ ] `fire-hydrant` P2
+- [ ] `fire-pit` P2
+- [ ] `fire-security` P2
+- [ ] `fire-truck` P2
+- [ ] `flame-kindling` P2
 - [x] `flower` P2
+- [ ] `flower-pot` P2
 - [x] `flower-tulip` P2
+- [ ] `galaxy` P2
+- [ ] `gibbous-moon` P2
+- [ ] `honour-star` P2
 - [x] `hurricane` P2
 - [x] `icicles` P2
+- [ ] `island` P2
+- [ ] `jupiter` P2
+- [ ] `lake` P2
 - [x] `leaf` P2
 - [x] `meteor` P2
 - [x] `moon` P2
+- [ ] `moon-angled-rain-zap` P2
+- [ ] `moon-eclipse` P2
+- [ ] `moon-fast-wind` P2
+- [ ] `moon-landing` P2
+- [ ] `moon-slow-wind` P2
 - [x] `moon-star` P2
+- [ ] `moonset` P2
+- [ ] `orbit` P2
+- [ ] `planet` P2
+- [ ] `rain-double-drop` P2
 - [x] `rainbow` P2
 - [x] `ranking-star` P2
+- [ ] `renewable-energy` P2
+- [ ] `sakura` P2
+- [ ] `saturn` P2
+- [ ] `save-energy` P2
 - [x] `seedling` P2  _(also: sprout)_
+- [ ] `shrub` P2
 - [x] `smog` P2
 - [x] `snowflake` P2
 - [x] `snowman` P2
+- [ ] `soil-moisture-field` P2
+- [ ] `soil-moisture-global` P2
+- [ ] `solar-energy` P2
+- [ ] `solar-system` P2
+- [ ] `stack-star` P2
 - [x] `star` P2
+- [ ] `star-award` P2
 - [x] `star-half` P2
 - [x] `star-half-stroke` P2  _(also: star-half-alt)_
 - [x] `star-of-life` P2
@@ -1843,22 +4833,44 @@
 - [x] `star-slash` P2
 - [x] `stars` P2
 - [x] `sun` P2
+- [ ] `sun-medium` P2
+- [ ] `sun-moon` P2
+- [ ] `sun-snow` P2
 - [x] `sunrise` P2
 - [x] `sunset` P2
+- [ ] `super-intelligence-cloud` P2
+- [ ] `sustainable-energy` P2
 - [x] `tornado` P2
+- [ ] `tropical-storm` P2
+- [ ] `tropical-storm-tracks` P2
 - [x] `umbrella` P2
+- [ ] `umbrella-dollar` P2
+- [ ] `umbrella-slash` P2  _(also: umbrella-off)_
 - [x] `uv-index` P2
 - [x] `volcano` P2
 - [x] `water` P2
+- [ ] `water-energy` P2
 - [x] `water-ladder` P2  _(also: ladder-water, swimming-pool)_
+- [ ] `water-polo` P2
+- [ ] `water-pump` P2
 - [x] `wheat-awn` P2  _(also: wheat-alt)_
 - [x] `wheat-awn-circle-exclamation` P2
+- [ ] `wheat-slash` P2  _(also: wheat-off)_
 - [x] `wind` P2
+- [ ] `wind-arrow-down` P2
+- [ ] `wind-power` P2
+- [ ] `wind-surf` P2
+- [ ] `wind-turbine` P2
+- [ ] `wireless-cloud-access` P2
 - [x] `cloud-showers-heavy` P3
 - [x] `cloud-showers-water` P3
 - [x] `hill-avalanche` P3
 - [x] `hill-rockslide` P3
+- [ ] `plant` P3
 - [x] `plant-wilt` P3
+- [ ] `soil-temperature-field` P3
+- [ ] `soil-temperature-global` P3
+- [ ] `star-face` P3
 - [x] `sun-plant-wilt` P3
 - [x] `temperature-arrow-down` P3  _(also: temperature-down)_
 - [x] `temperature-arrow-up` P3  _(also: temperature-up)_
@@ -1870,5 +4882,7 @@
 - [x] `temperature-quarter` P3  _(also: temperature-1, thermometer-1, thermometer-quarter)_
 - [x] `temperature-three-quarters` P3  _(also: temperature-3, thermometer-3, thermometer-three-quarters)_
 - [x] `thermometer` P3
+- [ ] `thermometer-cold` P3
 - [x] `thermometer-snowflake` P3
 - [x] `thermometer-sun` P3
+- [ ] `thermometer-warm` P3

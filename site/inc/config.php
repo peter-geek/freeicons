@@ -15,5 +15,16 @@ const GIFT_NOTE = 'freeicons is an AI-generated icon library, hosted by an indiv
 const GIFT_QUOTE = "It's a gift... please take it.";
 const DONATE_WHATSAPP = '+256703396923';
 const DONATE_EMAIL = 'coderscave1@gmail.com';
-define('STORE_DIR', rtrim((string)(getenv('FREEICONS_STORE_DIR') ?: dirname(__DIR__, 2) . '/storage'), '/'));
-define('GEO_DIR', rtrim((string)(getenv('FREEICONS_GEO_DIR') ?: dirname(__DIR__, 2) . '/storage/geo'), '/'));
+function nn_pick_store_dir(): string
+{
+    $env = rtrim(str_replace('\\', '/', (string)getenv('FREEICONS_STORE_DIR')), '/');
+    if ($env !== '') return $env;
+    $outside = str_replace('\\', '/', dirname(__DIR__, 2)) . '/storage';
+    $inside = str_replace('\\', '/', dirname(__DIR__)) . '/storage';
+    foreach ([$outside, $inside] as $dir) {
+        if (is_dir($dir) ? is_writable($dir) : is_writable(dirname($dir))) return $dir;
+    }
+    return $inside;
+}
+define('STORE_DIR', nn_pick_store_dir());
+define('GEO_DIR', rtrim(str_replace('\\', '/', (string)(getenv('FREEICONS_GEO_DIR') ?: STORE_DIR . '/geo')), '/'));
